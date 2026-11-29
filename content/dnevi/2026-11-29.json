@@ -1,0 +1,133 @@
+{
+  "date": "2026-11-29",
+  "naslov_dneva": "Surovi zadetki (brez sintaze)",
+  "recap": "Tedenski recap watchlista:\nZapadle napovedi: Starship Flight 14 poleti najkasneje 30. 9. 2026 (NET 15. 9. drži kot tla, ne ko; TCMV 6. 10. 2026 ne bo dal FSD Supervised za vseh 27 držav (premalo prebivalstva",
+  "kartice": [
+    {
+      "id": "2026-11-29-phytohormone-dynamics-during-dormancy-progression-in-apricot",
+      "date": "2026-11-29",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "Phytohormone dynamics during dormancy progression in apricot (Prunus armeniaca L.): responses to chilling deficiency",
+      "povzetek_sl": "Adequate fulfilment of the chilling requirement (CR) is essential for synchronized flowering and stable fruit production in temperate fruit trees, but hormonal responses to insufficient chilling remain poorly understood. We characterized phytohormone dynamics in apricot (Prunus armeniaca L.) floral buds through two experiments over consecutive seasons: three cultivars with contrasting CRs evaluated at warm and mild/cold sites, and a high-chill cultivar exposed to ambient conditions or warming-induced chill deprivation within one orchard. Profiling of up to 25 phytohormones around CR fulfilment revealed broadly conserved temporal trajectories, with differences in response magnitude and timing. Abscisic acid (ABA) declined under both adequate and insufficient chilling, indicating that its decline alone may not distinguish successful dormancy progression from impaired development. Gibberellin A (GA) remained low before CR fulfilment and increased during subsequent growth. Increases in selected cytokinins, jasmonic acid (JA), auxins, and GA accompanied growth resumption under adequate chilling. N-({Delta}2-isopentenyl)adenine (iP) showed the most reproducible increase around or after e",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Phytohormone dynamics during dormancy progression in apricot (Prunus armeniaca L.): responses to chilling deficiency",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769669v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-vulnerability-segmentation-across-the-fine-root-to-leaf-hydr",
+      "date": "2026-11-29",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "Vulnerability segmentation across the fine root-to-leaf hydraulic pathway: Contrasting embolism resistance and dehydration dynamics in eight temperate tree species",
+      "povzetek_sl": "* Vulnerability segmentation (VS), whereby distal organs embolize at less negative water potentials than proximal organs, may contribute to drought tolerance, yet its variation across species and relationship with isohydricity remain poorly understood. * We characterized VS across eight temperate tree species using optical vulnerability measurements of leaves/twigs, stems, and coarse and fine roots, quantified embolism thresholds (P12, P50, P88) and dehydration times (T12, T50, T88), and tested their relationships with species minimum epidermal conductance. Embolism thresholds and dehydration time varied substantially among organs, with stems typically showing longer dehydration times than leaves and roots (especially at P88). * Four of eight species showed significant segmentation between leaves/fine roots and stems in both embolism thresholds and dehydration time, unrelated to species isohydricity. More negative embolism thresholds did not consistently translate into longer times to hydraulic failure, suggesting decoupling of embolism resistance and dehydration kinetics. Shorter dehydration times were associated with higher minimum conductance, consistent with greater residual wa",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Vulnerability segmentation across the fine root-to-leaf hydraulic pathway: Contrasting embolism resistance and dehydrati",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.11.27.769719v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-apod-2026-november-29-barnard-68-dark-molecular-cloud",
+      "date": "2026-11-29",
+      "teme": [
+        "spacex"
+      ],
+      "naslov": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+      "povzetek_sl": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Barnard 68: Dark [&#8230;]",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+          "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-",
+      "date": "2026-11-29",
+      "teme": [
+        "spacex"
+      ],
+      "naslov": "Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the International Space Station",
+      "povzetek_sl": "The NG-25 mission is the 25th flight of a Cygnus spacecraft to the space station as part of NASA’s Commercial Resupply Services contract. Liftoff from pad 40 at Cape Canaveral Space Force Station is scheduled for Sunday, Nov. 29, at 10:47 a.m. EST (1547 UTC).",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Live coverage: NASA, SpaceX to launch Northrop Grumman Cygnus spacecraft to the International Space Station",
+          "url": "https://spaceflightnow.com/2026/11/28/live-coverage-nasa-spacex-to-launch-northrop-grumman-cygnus-spacecraft-to-the-international-space-station/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-spacex-scrubs-launch-for-u-s-space-forces-data-network",
+      "date": "2026-11-29",
+      "teme": [
+        "spacex"
+      ],
+      "naslov": "SpaceX scrubs launch for U.S. Space Force’s data network",
+      "povzetek_sl": "The USSF-380 mission will be the seventh flight supporting this satellite constellation for the U. Space Force. Liftoff of the Falcon 9 rocket from Vandenberg Space Force Base is scheduled during a four-hour window that opens at 6:26 p.m. PST / 9:26 p.m. EST on Nov. 29 (0226 UTC on Nov. 30).",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "SpaceX scrubs launch for U.S. Space Force’s data network",
+          "url": "https://spaceflightnow.com/2026/11/28/live-coverage-spacex-to-launch-satellites-for-u-s-space-forces-data-network/"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-29-rocket-lab-electron-launch-marks-new-record-for-small-lift-r",
+      "date": "2026-11-29",
+      "teme": [
+        "spacex"
+      ],
+      "naslov": "Rocket Lab Electron launch marks new record for small-lift rocket",
+      "povzetek_sl": "The ‘Night Owls Never Sleep’ mission launched a synthetic aperture radar satellite for Japanese Earth-imaging company, Synspective. Liftoff occurred at 1:15 p.m. NZDT / 0015 UTC on Nov. 27 (7:15 p.m. EST on Nov. 26).",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Rocket Lab Electron launch marks new record for small-lift rocket",
+          "url": "https://spaceflightnow.com/2026/11/28/rocket-lab-electron-launch-marks-new-record-for-small-lift-rocket/"
+        }
+      ]
+    }
+  ]
+}
