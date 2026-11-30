@@ -1,0 +1,263 @@
+{
+  "date": "2026-11-30",
+  "naslov_dneva": "Surovi zadetki (brez sintaze)",
+  "recap": null,
+  "kartice": [
+    {
+      "id": "2026-11-30-toward-social-world-models-emergent-stories-and-playable-cin",
+      "date": "2026-11-30",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+      "povzetek_sl": "arXiv:2611.35062v1 Announce Type: new \nAbstract: We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time. We present Zoooo-WM, a step toward this vision built around three key capabilities: long-horizon social evolution, explicit state control, and multi-agent interaction. These capabilities support continuously unfolding social histories from which meaningful stories can be discovered, experienced from different perspectives, and shaped through user participation. By bringing emergent storytelling, cinematic visual quality, and playability together, Zoooo-WM supports character-driven story development and visualization for filmmaking, evolving social encounters and controllable experiences for games, and interactive cinema in which audiences can enter a story and influence its course.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+          "url": "https://arxiv.org/abs/2611.35062"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-after-15-years-of-a-sleeping-beauty-revitalizing-and-extendi",
+      "date": "2026-11-30",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
+      "povzetek_sl": "arXiv:2611.35069v1 Announce Type: new \nAbstract: CuDPlan was an early GPU planner for cost-optimal classical planning. It combined a compact postfix representation of grounded actions with batched state expansion on the graphics card and hash-based duplicate detection on the CPU. After a long period in which the code no longer compiled on current hardware, we revived it and extended it with a new family of finite-domain potential heuristics. The extension is deliberately non-invasive: the original atomic sidecar format and its default behavior are preserved, while a versioned sidecar carries conjunctions of state-bit literals and two integer weights per feature. Offline, a mixed-integer linear program selects unary and pairwise features and their weights; online, the GPU evaluates the resulting potential in the existing A* loop. On the 1,827 tasks of a recent GPU-planning benchmark suite, the revived planner with unary potentials solves 668 tasks in five minutes, more than the published results of a GPU-accelerated h2 planner in thirty (obtained on different hardware); a portfolio that runs it for five minutes and then hands over to Fast Downward with LM-cut solves 1,003 tasks with",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "After 15 Years of a Sleeping Beauty: Revitalizing and Extending the GPU Planner",
+          "url": "https://arxiv.org/abs/2611.35069"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-trident-a-tri-llm-architecture-for-securing-dynamic-agentic-",
+      "date": "2026-11-30",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+      "povzetek_sl": "arXiv:2611.35150v1 Announce Type: new \nAbstract: AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action. However, indirect prompt injection attacks exploit this dependency. Existing system-level defenses limit these attacks with planning restrictions, information-flow control, tool policies, and human approval. In this paper, we present TRIDENT, a secure agentic AI framework that supports data-dependent replanning, while provably bounding how much untrusted data can influence planning and ensuring that its security policies come only from trusted inputs. TRIDENT splits the agent across three LLMs: a Planner-LLM that never reads raw untrusted text, a Data-LLM that reads it but holds no permissions, and a Policy-LLM that writes the policies. A reference monitor checks every LLM output deterministically. The monitor lets the planner learn from untrusted data only through finite-range answers and feedback, and meters them against an influence budget $\\beta$ and a feedback budget $\\sigma$. For fixed trusted",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+          "url": "https://arxiv.org/abs/2611.35150"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-a-preregistered-replication-of-treeopsd-on-qwen3-4b",
+      "date": "2026-11-30",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
+      "povzetek_sl": "arXiv:2611.35156v1 Announce Type: new \nAbstract: We preregister and run a replication of TreeOPSD (arXiv:2610.23181) on Qwen3-4B-Thinking-2507, training a search agent on HotpotQA and measuring transfer to BrowseComp-Plus (BC+, 830 questions). Against the paper's own control, unclipped TreePO, the pooled question-bootstrap exact-match gaps are +3.76 [+2.81, +4.76] on the four-set multi-hop QA average and +3.45 [+2.17, +4.78] on BC+, which passes our preregistered EM bars. It is not a mechanism pass. The posterior term changes the per-update target by a median 1.05% at the paper's dose, below our preregistered 2% inactivity line. Seed-level intervals at n=3 include zero, and the largest contributor is one control seed that began to destabilise. Against an added control, TreePO with ordinary ratio clipping, the BC+ gap is +0.08 [-1.24, +1.41] and the QA gap is +1.98 [+1.03, +2.94], declining across seeds (3.78, 2.10, 0.05). At 4x dose the unclipped control failed in training on both seeds, while the clipped TreePO and TreeOPSD runs completed. Tree sampling matches GRPO in generated tokens (1.03x) but not in trained tokens (1.48x), in an implementation without Zou et al.'s unique-turn",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "A Preregistered Replication of TreeOPSD on Qwen3-4B",
+          "url": "https://arxiv.org/abs/2611.35156"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-alphabet-sequence-analogical-reasoning-across-large-language",
+      "date": "2026-11-30",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
+      "povzetek_sl": "arXiv:2611.35158v1 Announce Type: new \nAbstract: Recent advances in analogical reasoning by large language models have raised the question of whether these capabilities extend across model families or remain specific to particular models. In this paper, we evaluate five frontier models on counterfactual letter-string analogies in a scrambled alphabet that covers six transformation tasks at two interval sizes, with 1,200 problems per model configuration. Under the evaluated settings, GPT-5.4 at high reasoning effort achieves the highest overall accuracy at both intervals (99.17% and 97.33%), followed by Kimi-K3, DeepSeek-V4-Pro, Qwen3.8-27B, and GLM-5.3. The overall ranking remains stable as interval size increases, but performance declines vary substantially: GLM-5.3 falls from 58.67% to 29.50%, which is below the previously reported interval-2 human baseline of 51.5%. Task-level results highlight sequence correction as a recurring difficulty across several models. Comparisons across GPT-5.4 reasoning-effort settings further demonstrate sensitivity to inference configuration, while longer inference latency across providers does not consistently correspond to higher accuracy. These",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Alphabet-Sequence Analogical Reasoning Across Large Language Models",
+          "url": "https://arxiv.org/abs/2611.35158"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-forecastbench-sim-forecasting-simulated-worlds",
+      "date": "2026-11-30",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "ForecastBench-Sim: Forecasting Simulated Worlds",
+      "povzetek_sl": "arXiv:2611.35160v1 Announce Type: new \nAbstract: Predicting how a complex system will evolve is among the most general tests of reasoning under uncertainty, and among the hardest to benchmark. Real-world forecasting benchmarks often resolve slowly and provide sparse evidence of accuracy in forecasting rare or counterfactual events. We introduce ForecastBench-Sim, a forecasting benchmark that asks models to forecast the outcomes of simulated worlds. We generate questions about rare events, conditional outcomes, and responses to causal interventions. Across 24 models, three simulations, and nine distinct tasks, model scores closely track general measures of model capabilities (Spearman's rho = 0.86, 95% CI [0.69, 0.93]). ForecastBench-Sim provides tasks whose question sets can be refreshed, varied in difficulty, and immediately scored. We discuss potential mechanisms to prevent saturation and avoid benchmark gaming, focusing on the automatable extensibility of our framework to new unseen questions.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "ForecastBench-Sim: Forecasting Simulated Worlds",
+          "url": "https://arxiv.org/abs/2611.35160"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-silicon-formalism-rules-standards-and-judge-ai",
+      "date": "2026-11-30",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Silicon Formalism: Rules, Standards, and Judge AI",
+      "povzetek_sl": "arXiv:2611.35183v1 Announce Type: new \nAbstract: This paper replicates a judicial experiment originally conducted on 61 U.S. federal judges, this time with GPT-5 as the decision-maker. The experiment involves a choice-of-law dispute in a hypothetical automobile accident case, where three variables are manipulated: (1) whether the applicable doctrine is a rule or a standard, (2) whether the plaintiff or defendant is portrayed more sympathetically, and (3) the location of the accident, which affects the legal outcome under different states' choice-of-law rules. Consistent with our prior work, we find that the LLM adheres to the legally correct outcome, as determined by the experimental design, significantly more often than human judges. In fact, the LLM makes no errors at all.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Silicon Formalism: Rules, Standards, and Judge AI",
+          "url": "https://arxiv.org/abs/2611.35183"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-judge-ai-a-case-study-of-large-language-models-as-judges",
+      "date": "2026-11-30",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Judge AI: A Case-Study of Large Language Models as Judges",
+      "povzetek_sl": "arXiv:2611.35187v1 Announce Type: new \nAbstract: Can large language models (LLMs) replace human judges? By replicating a prior 2 x 2 factorial experiment conducted on 31 U.S. federal judges, we evaluate the judicial ability of OpenAI's GPT-4o. The experiment involves a simulated appeal in an international war crimes case, with two altered variables: the degree to which the defendant is sympathetically portrayed and the consistency of the lower court's decision with precedent. We find that GPT-4o is a competent judge who applies precedent correctly. GPT-4o disregards the illegally irrelevant factor of sympathy, similar to students who were subjects in the same experiment but the opposite of the professional judges, who were influenced by sympathy.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Judge AI: A Case-Study of Large Language Models as Judges",
+          "url": "https://arxiv.org/abs/2611.35187"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-vehicle-dynamics-aware-motion-planning-for-pothole-hazard-mi",
+      "date": "2026-11-30",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "Vehicle-Dynamics-Aware Motion Planning for Pothole-Hazard Mitigation",
+      "povzetek_sl": "arXiv:2611.35065v1 Announce Type: new \nAbstract: Potholes, recognized as the second most frequent pre-crash event, compromise traffic safety, vehicle structural integrity, and ride comfort. Existing countermeasures, primarily active suspension control and longitudinal speed regulation, struggle to mitigate structural impacts without increasing multi-vehicle conflict risks, particularly rear-end collisions. Leveraging extended preview information on pothole geometry and location through vehicle-to-everything (V2X) communication, this study proposes a vehicle-dynamics-aware motion planning framework incorporating proactive intra-lane lateral maneuvering to extend conventional mitigation strategies. The framework integrates microscopic tire-pothole impact mechanics, vertical quarter-car dynamics, and car-following behaviors within a unified closed-loop simulation environment. Curriculum learning is incorporated into the Soft Actor-Critic (SAC) algorithm to progressively increase task complexity, mitigating training instability caused by abrupt and sparse physical impact penalties. Comprehensive simulations across diverse pothole geometries, preview distances, speed ranges, and car-fol",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Vehicle-Dynamics-Aware Motion Planning for Pothole-Hazard Mitigation",
+          "url": "https://arxiv.org/abs/2611.35065"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-fdl-foot-ground-distance-layer-for-initial-contact-load-modu",
+      "date": "2026-11-30",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "FDL: Foot-Ground Distance Layer for Initial-Contact Load Modulation in a Lower-Limb Exoskeleton",
+      "povzetek_sl": "arXiv:2611.35073v1 Announce Type: new \nAbstract: In lower-limb exoskeletons, human movement variability can cause a wearer-robot timing mismatch that increases ground impact at initial contact. Existing controllers modulate assistance via estimated terrain, locomotion mode, or gait phase, rarely using foot-ground distance directly in the control law. This paper integrates direct foot-ground distance feedback into a spring-loaded inverted pendulum (SLIP)-based controller through a foot-ground distance layer (FDL). FDL uses a compact foot-mounted module with four time-of-flight sensors and applies a bounded shortening to the reference leg length. A single-participant pilot study was conducted on a tandem force-plate treadmill across successive FDL off, weak-gain, and strong-gain trials. Relative to the off trial, knee flexion at heel contact was 5.1 and 9.6 degrees greater in the weak and strong trials. Peak anterior-plate force over the first 50 ms was 9.0% and 15.9% lower, and impulse over the first 100 ms was 24.7% and 28.9% lower. FDL used foot-ground distance to adjust the reference leg length before contact, and both active trials showed lower early vertical ground reaction for",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "FDL: Foot-Ground Distance Layer for Initial-Contact Load Modulation in a Lower-Limb Exoskeleton",
+          "url": "https://arxiv.org/abs/2611.35073"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-argus-toward-low-drift-human-motion-tracking-with-visual-ine",
+      "date": "2026-11-30",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "Argus: Toward Low-Drift Human Motion Tracking with Visual-Inertial Odometry Modules",
+      "povzetek_sl": "arXiv:2611.35124v1 Announce Type: new \nAbstract: Out-of-lab joint estimation systems primarily rely on IMUs, posing a significant challenge for long-term motion tracking due to drift. To explore this challenge, we present Argus, an open-source wearable for prototyping visual-inertial human motion tracking algorithms. Each Argus module is composed of a Raspberry Pi, battery, camera, and IMU, and can run local visual-inertial odometry (VIO) to estimate pose in real-time. An OpenSim inverse kinematics model is used to convert estimated bone poses to biological joint angles at 50 Hz. We demonstrate the performance of our pipeline with an augmented, off-the-shelf VIO algorithm and camera-based intermittent drift correction through feature matching. In a validation study using optical motion capture, we demonstrate an average angular RMSE of 0.88 degrees with drift rate of 0.19 degrees per minute in single-module tracking using a robot arm. In our initial biomechanical validation, we observed significant error reduction across four of eleven tested upper-limb range of motion exercises due to the ability to recover from poor orientation estimates using visual information. In a lower-limb",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Argus: Toward Low-Drift Human Motion Tracking with Visual-Inertial Odometry Modules",
+          "url": "https://arxiv.org/abs/2611.35124"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-30-what-transfers-from-judging-grasps-graded-action-assessment-",
+      "date": "2026-11-30",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "What Transfers from Judging Grasps? Graded Action Assessment as Pre-Training for Vision-Language-Action Models",
+      "povzetek_sl": "arXiv:2611.35161v1 Announce Type: new \nAbstract: Vision-language-action (VLA) policies inherit their visual and spatial understanding from a pre-trained vision-language backbone, yet further pre-training with descriptive robot objectives such as embodied visual question answering yields little downstream benefit. We ask whether an evaluative objective, judging which of several nearby candidate actions is physically viable, transfers better. We introduce Action Assessment Pre-Training (AAPT), which trains a VLM to assess a scene and a candidate grasp, given as a 6-DoF pose and a gripper width, generate a physical reasoning trace about the contact geometry, and output a graded viability score. Candidates are synthesized around annotated successes, so many comparisons involve near-misses that differ by millimeters or degrees. After pre-training, the assessment interface is discarded and only the backbone initializes the policy. Controls on identical candidates and matched seeds probe what transfers. Graded targets beat a predictive control supervised by simulated collision and stability outcomes on every seed, a ranking reward adds a gain that compute-matched continued training does n",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "What Transfers from Judging Grasps? Graded Action Assessment as Pre-Training for Vision-Language-Action Models",
+          "url": "https://arxiv.org/abs/2611.35161"
+        }
+      ]
+    }
+  ]
+}
