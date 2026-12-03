@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-03",
+  "naslov_dneva": "Surovi zadetki (brez sintaze)",
+  "recap": null,
+  "kartice": [
+    {
+      "id": "2026-12-03-awareness-enabled-physics-for-missing-mechanism-discovery-in",
+      "date": "2026-12-03",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Awareness-Enabled Physics for Missing-Mechanism Discovery in Battery Ageing Dynamics",
+      "povzetek_sl": "arXiv:2612.00004v1 Announce Type: new \nAbstract: Accurate prediction of battery ageing is limited not only by parameter uncertainty, but also by physical mechanisms that are absent from the governing model and progressively emerge during long-term operation. Existing physics-informed learning approaches generally operate within prescribed physical structures and therefore have limited capability to determine when and how those structures should evolve. Here we introduce an Awareness-enabled Associative Physics Network (A2PN), in which model mismatch generates node-wise Awareness across the electrochemical domain. The adaptive dynamics of Awareness provide the fundamental state through which the model senses structural insufficiency and initiates autonomous physical adaptation. On a slower cycle-level timescale, Awareness-induced physical evidence drives autonomous competition among candidate mechanisms and enables cognition of the dominant ageing process, while information accumulated from multiple batteries is progressively consolidated into transferable cross-battery memory. Without prescribing the evolution of the missing degradation source a priori, the resulting electrochemica",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Awareness-Enabled Physics for Missing-Mechanism Discovery in Battery Ageing Dynamics",
+          "url": "https://arxiv.org/abs/2612.00004"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-when-road-ids-do-not-transfer-road-set-adaptive-trajectory-r",
+      "date": "2026-12-03",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "When Road IDs Do Not Transfer: Road-Set-Adaptive Trajectory Recovery Across Cities",
+      "povzetek_sl": "arXiv:2612.00012v1 Announce Type: new \nAbstract: Road-level trajectory recovery reconstructs traversed road segments from sparse GPS observations, supporting location-based Web services. Cross-city recovery remains challenging when the target road network has no reusable road IDs and its attributes and spatial layout differ from those of the source city. Existing approaches face two limitations: road-level transfer models rely on city-specific road IDs and output layers that cannot be directly reused on a new network, whereas transferable coordinate-based models require a separate map-matching stage to obtain road-level trajectories, introducing additional matching errors. We propose Roamer, a road-set-adaptive framework for direct cross-city road-level trajectory recovery. Roamer employs an ID-free road-scoring mechanism that encodes roads from their attributes, geometry, and turn-annotated connectivity using a shared encoder, enabling road recovery over different road sets without rebuilding city-specific output layers. To distinguish roads with similar intrinsic features, it constructs a trip-conditioned road table that augments road representations with their relative spatial r",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "When Road IDs Do Not Transfer: Road-Set-Adaptive Trajectory Recovery Across Cities",
+          "url": "https://arxiv.org/abs/2612.00012"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-from-internal-evidence-to-behavioral-commitment-in-embodied-",
+      "date": "2026-12-03",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "From Internal Evidence to Behavioral Commitment in Embodied Skill Selection",
+      "povzetek_sl": "arXiv:2612.00018v1 Announce Type: new \nAbstract: Agent Skills expose a name and a short description for every skill before any procedure is loaded, and an agent selects a skill from this metadata alone. In this study, we examine where skill selection fails. Across three vision language models and two skill libraries grounded in embodied tasks, selectors choose the correct skill for only 43% of the tasks on average. A wrong selection may arise because the selector misunderstands the task or because it misreads the skill library, and the two failures call for different remedies. To investigate them, we first probe the hidden states before the skill name is written and find the correct skill linearly decodable for 64% to 86% of tasks. Task-relevant information thus remains available even when the selector produces a wrong name. We then test contrastive activation steering, which improves selection accuracy by only 1.6 points on average. Next, we edit the skill library while holding the task and selector fixed. Removing the skills that can never be correct raises accuracy by 13 to 24 points. Swapping the names of the correct skill and a closely related skill makes selectors follow the",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "From Internal Evidence to Behavioral Commitment in Embodied Skill Selection",
+          "url": "https://arxiv.org/abs/2612.00018"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-relational-state-memory-remembering-what-relationships-becom",
+      "date": "2026-12-03",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Relational State Memory: Remembering What Relationships Become",
+      "povzetek_sl": "arXiv:2612.00020v1 Announce Type: new \nAbstract: A social agent may recall every interaction with a collaborator and still face a consequential question: should this person be entrusted with the next important deadline? Answering requires interpreting what repeated cooperation, conflict, and repair have made of the relationship. Motivated by cross-session collaboration through Web assistants, we introduce Relational State Memory (RSM), a persistent relationship layer that updates trust, respect, dependence, and conflict while retaining access to episodic evidence. To compare the behavioral consequences of two implemented construction routes, we evaluate online RSM against one-shot reconstruction under the same state schema, alongside full-history, retrieval, and summary memories. Across 30 constructed dyads, six relationship patterns, and three model families, the two routes differ on 32-40% of categorical decisions, with paired willingness differences of -12.26, -8.07, and -6.98 points. The contrast is particularly pronounced for gradual shifts in dependence and authority, rather than only salient breaches. In a three-annotator human reference, reconstruction has the lowest decisi",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Relational State Memory: Remembering What Relationships Become",
+          "url": "https://arxiv.org/abs/2612.00020"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-when-to-speculate-when-to-learn-workload-aware-control-for-o",
+      "date": "2026-12-03",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "When to Speculate, When to Learn: Workload-Aware Control for Online Self-Evolving Speculative Decoding",
+      "povzetek_sl": "arXiv:2612.00081v1 Announce Type: new \nAbstract: Online training can help a speculative decoding drafter adapt to serving traffic, but each update on a shared GPU consumes capacity that could serve current requests. Whether an update repays its cost depends on load, attainable draft acceptance, and how long the workload persists. We present a controller that jointly decides when to speculate, how much GPU time to allocate to training, and when to stop training under a latency target. It combines a load-dependent performance frontier with calibrated learning curves to map attainable acceptance to serving throughput and express both future gains and immediate training costs in output tokens. At light load, the controller uses spare capacity to train. Under contention, it forecasts net token gains over the estimated remaining workload duration, accounting for training-data availability and the time needed to complete an update. We implement the controller in vLLM and port it to SGLang. Across 81 runs with EAGLE-3 drafters, three workloads, and nine policies, the controller improves saturated throughput over static speculation by 18.0% on Qwen3-8B code, 87.7% on Qwen3-8B Chinese genera",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "When to Speculate, When to Learn: Workload-Aware Control for Online Self-Evolving Speculative Decoding",
+          "url": "https://arxiv.org/abs/2612.00081"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-a-multi-criteria-decision-support-framework-for-agricultural",
+      "date": "2026-12-03",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "A Multi-Criteria Decision Support Framework for Agricultural Fuel Demand Forecasting: Comparative Analysis of Machine Learning Approaches with Domain-Specific Feature Engineering",
+      "povzetek_sl": "arXiv:2612.00095v1 Announce Type: new Abstract: This study presents a comprehensive multi-criteria decision support framework for agricultural fuel demand prediction using machine learning algorithms. The research utilizes real operational data from Tarnet A.S., comprising 21,187 daily transaction records collected from agricultural cooperatives in Antalya, T\\\"urkiye, spanning from 2019 to 2021. A novel Agricultural Fuel Demand Feature Taxonomy (AFDFT) is proposed, organizing 844 features into five hierarchical categories: temporal, agricultural activity, operational, environmental, and economic factors. Eight machine learning algorithms were systematically evaluated using a multi-criteria approach that considers accuracy, statistical significance, effect size, and performance stability. The XGBoost algorithm emerged as the optimal solution, achieving 78.01% classification accuracy with statistically significant superiority (Friedman test chi(7)= 23.15, P<0.01) and small to large effect sizes (Cohen's d ranging from 0.42 to 12.84). The framework demonstrates practical applicability for decision support in agricultural fuel management, providing actionable insights for resource opti",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "A Multi-Criteria Decision Support Framework for Agricultural Fuel Demand Forecasting: Comparative Analysis of Machine Le",
+          "url": "https://arxiv.org/abs/2612.00095"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-beyond-theorem-proving-how-hard-are-mathematical-conjectures",
+      "date": "2026-12-03",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Beyond Theorem-Proving: How Hard Are Mathematical Conjectures for AI?",
+      "povzetek_sl": "arXiv:2612.00126v1 Announce Type: new \nAbstract: In 2026, the field of mathematics was completely transformed by AI. We believe that the systematic study of AI progress in mathematics will greatly enhance our understanding of both mathematics and AI itself. We make a first attempt at formalizing the AI-difficulty of a conjecture, ask about the distribution of AI-difficulty within and across various fields of pure and applied mathematics, and discuss the difference between problems that need a stronger model and problems that need only more compute. Since mathematics is one of the most reliable benchmarks of AI progress, we expect this study to have applications well beyond mathematics, in particular to the study of AI progress more generally. Importantly, it gives human mathematical expertise a role to play in understanding AI.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Beyond Theorem-Proving: How Hard Are Mathematical Conjectures for AI?",
+          "url": "https://arxiv.org/abs/2612.00126"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-scaling-proactive-compute-when-agents-anticipate-the-task",
+      "date": "2026-12-03",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Scaling Proactive Compute: When Agents Anticipate the Task",
+      "povzetek_sl": "arXiv:2612.00191v1 Announce Type: new \nAbstract: Agents often have access to the context of their environment, like a code repository or a company's filesystem, even before the task arrives. Yet they spend much of their time waiting for the task to arrive and for each tool call to return. Agents can use this time to anticipate the task and prepare for it, spending what we call proactive compute. We scale proactive compute at the token level using budget forcing and measure how performance, computational cost, and test-time efficiency change with it, evaluating four model families over nine benchmarks spanning software engineering, legal work, algorithmic reasoning, and mathematics. Before the task arrives (offline case), a 128k-token study lets a solver at T=64 reach accuracy that otherwise takes a 15x larger test budget on SWE-QA-Pro and 7x on StudyBench. Proactive studying reduces the test-time work the solver needs: on SWE-QA-Pro, a 16k-token study more than halves test-time reasoning and cuts tool calls tenfold at matched performance. When the context outgrows one context window, as in Harvey LAB's 112M-token legal filesystem, we design structured and multi-agent studying metho",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Scaling Proactive Compute: When Agents Anticipate the Task",
+          "url": "https://arxiv.org/abs/2612.00191"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-neuro-symbolic-robotics-capabilities-limitations-and-challen",
+      "date": "2026-12-03",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "Neuro-Symbolic Robotics: Capabilities, Limitations, and Challenges",
+      "povzetek_sl": "arXiv:2612.00082v1 Announce Type: new \nAbstract: This paper examines the emerging field of Neuro-Symbolic Robotics by systematically mapping the strengths and limitations of existing neuro-symbolic robotic systems onto a novel taxonomy. Our taxonomy is motivated by a core question in cognitive and developmental robotics: how should neural and symbolic processes be organized to produce robots that can learn, develop, and reason as intelligent agents do, given that symbols are not passively received but actively constructed through embodied sensorimotor experience. With this we aim to identify open challenges and promising research directions toward robust, fully autonomous, and reasoning-capable robots. In this paper, by examining the robotic works that combine, in a variety of patterns, neural networks with symbolic systems, we classify them into four main categories of intertwined (A), coupled (B), neuro-symbolic translation (C), and non-uniform neuro-robotic systems (D), and provide an in-depth analysis to elicit their potential for the future of robotics. Based on this analysis, we conclude that coupled neuro-symbolic robotic approaches offer the strongest capabilities for robot",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Neuro-Symbolic Robotics: Capabilities, Limitations, and Challenges",
+          "url": "https://arxiv.org/abs/2612.00082"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-swapbot-in-the-wild-learning-complex-robot-manipulation-with",
+      "date": "2026-12-03",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "SwapBot In The Wild: Learning Complex Robot Manipulation with Sensorized Tool-Centric End-Effectors",
+      "povzetek_sl": "arXiv:2612.00125v1 Announce Type: new \nAbstract: Complex robot manipulation in real-world tasks such as cooking, assembly, and surgery often relies on interaction through end-effectors with diverse geometries, contact modes, and actuation mechanisms. These complex and contact-rich tasks remain challenging for robots and often require learning from human demonstrations. Sensorized hand-held end-effectors provide an intuitive interface for demonstration collection and multimodal policy learning, but existing systems primarily focus on gripper-centric embodiments, leaving everyday tools with diverse geometries and actuation mechanisms less explored. In this work, we introduce a unified sensorized interface for tool-centric end-effectors, instantiated across both passive tools, such as spoons, knives, and forks, and articulated tools, such as chopsticks and tongs. Each end-effector is integrated with multimodal sensing to capture image, motion, and tactile interaction while preserving natural usability and supporting efficient, high-quality multimodal demonstration collection in unstructured environments. We further address the limitation of pose-only action labels in existing hand-hel",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "SwapBot In The Wild: Learning Complex Robot Manipulation with Sensorized Tool-Centric End-Effectors",
+          "url": "https://arxiv.org/abs/2612.00125"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-arise-augmented-reality-intervention-with-action-preview-and",
+      "date": "2026-12-03",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "ARISE: Augmented-Reality Intervention with Action Preview and Spatial Editing for Robot Policy Adaptation",
+      "povzetek_sl": "arXiv:2612.00146v1 Announce Type: new \nAbstract: Imitation learning policies usually suffer from covariate shift at deployment---the policy-induced state distribution might drift from the expert training distribution, causing unexpected failures. Human corrections at learner-visited states can help adapt the policy. Traditional takeover-based human intervention, however, often reveals errors only after they unfold and can force operators to replace the policy's predicted actions. We present ARISE, a policy-aware augmented-reality human-in-the-loop correction system that, after each policy inference, renders the active action chunk as a spatially registered end-effector trajectory. Before execution resumes, an operator can locally edit future waypoints to correct anticipated errors while retaining useful proposed motion. These edits yield executed corrections for data-efficient policy fine-tuning (FT for short) and aligned original--corrected action pairs that support a compact residual predictor over a frozen base policy, enabling parameter-efficient adaptation. Across three real-robot tasks, including long-horizon and precise manipulation tasks, ARISE improves mean task success fr",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "ARISE: Augmented-Reality Intervention with Action Preview and Spatial Editing for Robot Policy Adaptation",
+          "url": "https://arxiv.org/abs/2612.00146"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-03-towards-adaptive-whole-body-control-for-humanoid-loco-manipu",
+      "date": "2026-12-03",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "Towards Adaptive Whole-Body Control for Humanoid Loco-Manipulation of Coupled Loads",
+      "povzetek_sl": "arXiv:2612.00188v1 Announce Type: new \nAbstract: Humanoids sent to disaster sites, remote facilities, or space habitats will need to move equipment and clear paths. This can mean walking while pushing or pulling an object such as a cart, a trolley, or a chair. A common design pairs a learned locomotion policy with a separate upper-body controller, which is convenient as long as the hands carry nothing. Once the hands close on such an object, the arms stay in a posture the locomotion policy may never have seen, and the object pushes back with forces that depend on how the robot moves. We study this coupling in simulation on the Fauna Sprout humanoid, which pulls a wheeled frame while walking backward. We keep the robot, the policy family, and the frame's geometry fixed and change one ingredient at a time. A velocity policy that tracks backward commands well with its arms free stops walking backward when its arms are held in the grasp pose. Fine-tuning it for the grasp posture recovers 87% of the commanded speed. Pulling a 2.5 kg frame lowers this to 75%, and a 10 kg frame on the same floor stalls the robot. Forces that oppose the hands' motion slow the robot toward a stall, as the f",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Towards Adaptive Whole-Body Control for Humanoid Loco-Manipulation of Coupled Loads",
+          "url": "https://arxiv.org/abs/2612.00188"
+        }
+      ]
+    }
+  ]
+}
