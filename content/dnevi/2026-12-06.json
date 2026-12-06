@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-06",
+  "naslov_dneva": "Surovi zadetki (brez sintaze)",
+  "recap": "Tedenski recap watchlista:\nZapadle napovedi: Starship Flight 14 poleti najkasneje 30. 9. 2026 (NET 15. 9. drži kot tla, ne ko; TCMV 6. 10. 2026 ne bo dal FSD Supervised za vseh 27 držav (premalo prebivalstva",
+  "kartice": [
+    {
+      "id": "2026-12-06-joint-statement-from-openai-and-anthropic-on-recent-advances",
+      "date": "2026-12-06",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "povzetek_sl": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-apod-2026-december-6-parker-sounds-of-the-solar-wind",
+      "date": "2026-12-06",
+      "teme": [
+        "spacex"
+      ],
+      "naslov": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+      "povzetek_sl": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this [&#8230;]",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-06-spacex-launches-intelligence-gathering-satellites-for-the-nr",
+      "date": "2026-12-06",
+      "teme": [
+        "spacex"
+      ],
+      "naslov": "SpaceX launches intelligence-gathering satellites for the NRO",
+      "povzetek_sl": "This will be the fifth mission of 2026 supporting the NRO’s low Earth orbit constellation. Liftoff from pad 4E at Vandenberg Space Force Base is scheduled for 1 p.m. PST (4 p.m. EST / 2100 UTC).",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "SpaceX launches intelligence-gathering satellites for the NRO",
+          "url": "https://spaceflightnow.com/2026/12/05/live-coverage-spacex-to-launch-intelligence-gathering-satellites-for-the-nro/"
+        }
+      ]
+    }
+  ]
+}
