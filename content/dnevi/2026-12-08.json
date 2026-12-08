@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-08",
+  "naslov_dneva": "Surovi zadetki (brez sintaze)",
+  "recap": null,
+  "kartice": [
+    {
+      "id": "2026-12-08-tracegate-cross-runtime-trace-normalization-and-layered-qual",
+      "date": "2026-12-08",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents",
+      "povzetek_sl": "arXiv:2612.08011v1 Announce Type: new \nAbstract: An agent can return a plausible answer after a tool failure, a mismatched result, or an incomplete execution path. Outcome-only evaluation hides these cases, while runtime-specific logs make process checks difficult to reuse. We present TraceGate, a local-first trace substrate and evaluation protocol for heterogeneous agent runtimes. A small bridge normalizes native hook or workspace events, a host persists append-only task traces, and a layered gate moves from task status to flat event checks and then to a typed trace graph. We study a working Rust and Tauri prototype using 235 local traces containing 15,153 events from three source formats. The corpus exposes practical problems that benchmark-ready datasets often omit: legacy source labels, lifecycle events inferred from metadata, unmatched tool calls, and completed tasks containing internal failure signals. On 192 structurally clean traces, we generate 1,242 deterministic fault cases while retaining each trace's non-target context. Outcome-only gating reaches 50.6% recall; flat sequence checks reach 75.0%; graph-integrity checks reach 93.7% and an F1 of 0.968 (95% grouped-bootstra",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents",
+          "url": "https://arxiv.org/abs/2612.08011"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-state-tokens-for-learning-agents-steering-values-after-train",
+      "date": "2026-12-08",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "State Tokens for Learning Agents: Steering Values After Training",
+      "povzetek_sl": "arXiv:2612.08012v1 Announce Type: new \nAbstract: State tokens are special tokens whose semantics are propositions about the model's relation to the task - epistemic (ABSTAIN: unanswerable-for-me), evaluative (CARE: another party's welfare is at stake), or parametric (a value dial k) - fixed by constructed supervision: the truth condition is experimenter-controlled, not estimated from text. In a toy environment where every hidden quantity is known, we show sparse preference tuning (pairs on the ~20% of games where experts disagree) is unanchored: badly off in level (k*=4.7 where 0.5 was specified; r=0.50) and improved by label corruption. In nonlinear worlds it is safe but broken: most harm-avoidant, matching the intended expert on only 36% of decisions (explicit: 97%). The same objective with dense supervision calibrates like cloning (r=0.96): in this controlled setting, supervision coverage, rather than the objective's form, separates calibrated values from unanchored ones - and sparse tuning silently destroys an audit readout on the same pipeline (97% to 50%, reporting stakes everywhere). What coverage cannot buy is control after training: one state-conditioned model tracks its d",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "State Tokens for Learning Agents: Steering Values After Training",
+          "url": "https://arxiv.org/abs/2612.08012"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-edgetal-on-device-agentic-rag-for-privacy-preserving-talent-",
+      "date": "2026-12-08",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery",
+      "povzetek_sl": "arXiv:2612.08013v1 Announce Type: new \nAbstract: Recruitment professionals increasingly rely on cloud-based LLMs to screen candidate resumes, but transmitting resumes containing Personally Identifiable Information to third-party servers introduces significant data protection risks under GDPR and CCPA. Current mobile recruitment tools remain limited to keyword search, lacking the semantic reasoning needed to match candidates by conceptual fit. This study evaluates the feasibility of agentic semantic retrieval and generative candidate analysis entirely on a mobile device, eliminating cloud processing while maintaining practical utility. EdgeTal, a native Android application, implements an on-device agentic Retrieval-Augmented Generation (RAG) pipeline with three stages: query embedding via Google MediaPipe, vector-based retrieval using ObjectBox with cosine similarity, and generative profile analysis using a quantised Gemma-2B model (Int4). The system was evaluated using the Kaggle Resume Dataset (2,484 entries; N = 1,500 subset) across fifteen semantic queries at three abstraction tiers, across two device tiers: a Xiaomi Redmi Note 7 (4 GB RAM, Snapdragon 660) and a Google Pixel 7 P",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery",
+          "url": "https://arxiv.org/abs/2612.08013"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-answer-set-programs-with-intensional-functions-and-aggregate",
+      "date": "2026-12-08",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Answer Set Programs with Intensional Functions and Aggregates",
+      "povzetek_sl": "arXiv:2612.08207v1 Announce Type: new \nAbstract: We introduce a new framework for Answer Set Programming (ASP) with intensional functions and aggregates that generalizes several existing approaches. We use this framework to define an extension of ASP where users can define their own functions, implement a new system called funasp that extends clingo to support this new language, and show that this more convenient function-based representation does not incur a performance penalty on our benchmarks.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Answer Set Programs with Intensional Functions and Aggregates",
+          "url": "https://arxiv.org/abs/2612.08207"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-the-riemann-proof-atlas-organising-a-distributed-human-audit",
+      "date": "2026-12-08",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hypothesis",
+      "povzetek_sl": "arXiv:2612.08225v1 Announce Type: new \nAbstract: In November 2026 Levent Alp\\\"oge announced a proof of the Riemann hypothesis found with Claude, with a Lean formalisation of about 17.4 million lines. Luke Sernau and colleagues at Anthropic have since released a readable rewrite whose Lean text was written by Claude: about 300,000 lines of code that compile against Mathlib and prove Mathlib's RiemannHypothesis using only Lean's three standard axioms. Kernel checking does not by itself give mathematicians a human understanding of the argument, or a check that the formal statement says what is intended, and the readable edition is far longer than one person can review. We describe the Riemann Proof Atlas, an open infrastructure for dividing that review among many mathematicians. A Lean metaprogram extracts the dependency graph of the headline theorem from the compiled environment; the 802 source files it reaches, each under 1,500 lines, become review units, together with one unit that asks whether the formal statement says the classical Riemann hypothesis. Reviews are filed through GitHub or by email and recorded in a public register; a unit meets the register's threshold after approv",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib's Riemann hyp",
+          "url": "https://arxiv.org/abs/2612.08225"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-agent-as-a-tool-for-service-providers-capability-transfer-an",
+      "date": "2026-12-08",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Agent-as-a-Tool for Service Providers: Capability Transfer and Token Savings at Scale",
+      "povzetek_sl": "arXiv:2612.08227v1 Announce Type: new \nAbstract: As large language model (LLM) powered agents increasingly rely on external tools, should the tools for a dedicated service be exposed directly to the client agent's LLM (Direct Tool Exposure, DTE), or should they be wrapped behind a capable inner agent to which the client delegates tasks (Agent-as-a-Tool, AaT)? Existing studies predominantly take the client's perspective: given a fixed tool set registered with the client agent, they measure whether multi-agent orchestration improves the client's performance compared with a single LLM orchestrator. On the other hand, no existing study has quantified the benefit from the provider's lens: what does a client agent gain / lose when a service provider offers a capable agent wrapper as a single registered tool instead of directly exposing all low-level tools? In this paper, we present the first systematic comparison of DTE and AAT from the provider's perspective through a dedicated, controlled experiment. Our central finding is that benefits for a client to use a service in terms of AaT are predominantly explained by capability transfer: wrapping tools behind a service agent enables the cli",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Agent-as-a-Tool for Service Providers: Capability Transfer and Token Savings at Scale",
+          "url": "https://arxiv.org/abs/2612.08227"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-a-common-decomposition-of-errors-in-user-simulation",
+      "date": "2026-12-08",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "A Common Decomposition of Errors in User Simulation",
+      "povzetek_sl": "arXiv:2612.08240v1 Announce Type: new \nAbstract: Simulated users are increasingly used to evaluate and train interactive systems. Their trustworthiness is usually reported as a single ``human-likeness'' or fidelity score. We argue that this number aggregates several distinct failure modes that different subcommunities already study separately (persona controllability, population representativeness, behavioral realism, judge reliability, and sample coverage) under different names and with non-comparable metrics. We offer a common decomposition, running from a latent persona to a constructed representation to the human and LLM behavioral distributions and finally to a measurement, under which these scattered problems become facets of one pipeline. Mapping recent findings onto this decomposition, we find that their reported failures correspond to different terms, and that a single aggregate score cannot say which term is responsible for a poor result, since the terms are separable only by targeted intervention and not from a scalar. Fidelity should therefore be reported per axis, and kept distinct from downstream predictive validity. The result is a reporting card, one row per axis, t",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "A Common Decomposition of Errors in User Simulation",
+          "url": "https://arxiv.org/abs/2612.08240"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-the-optimal-solution-to-the-wrong-problem-rethinking-human-a",
+      "date": "2026-12-08",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "The optimal solution to the wrong problem? Rethinking human-AI collaboration in optimization modeling",
+      "povzetek_sl": "arXiv:2612.08245v1 Announce Type: new \nAbstract: Generative AI can translate verbal descriptions of optimization problems into mathematical formulations, write solver code, and explain resulting solutions with increasing proficiency. This raises the possibility that human teams seeking to apply optimization to managerial and policy problems may turn to AI for the formulation and solution steps in the overall process. These advances could broaden access and accelerate model building and interpretation. However, a technically correct model formulation of an incomplete or ambiguous verbal request may misrepresent the true decision situation. Iterating on the problem specification to ensure validity stands to become a central focus of human-AI collaboration in optimization. Building on the traditional optimization workflow, we distinguish contextual validation, requirement verification, and mathematical verification. A simple example illustrates how four AI systems gave discordant answers to the same underspecified prompt because they introduced different assumptions when formulating the problem. We discuss how problem difficulty, interaction horizon, and the distribution of knowledge",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "The optimal solution to the wrong problem? Rethinking human-AI collaboration in optimization modeling",
+          "url": "https://arxiv.org/abs/2612.08245"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-convergent-additive-manufacturing-enables-multiscale-and-mul",
+      "date": "2026-12-08",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "Convergent Additive Manufacturing Enables Multiscale and Multimaterial Printing of Microfluidics and Soft Robotics",
+      "povzetek_sl": "arXiv:2612.08031v1 Announce Type: new \nAbstract: Additive manufacturing (AM) of functional devices increasingly requires the integration of complex 3D architectures, dissimilar materials, microscale features, and embedded functionalities, which is difficult to achieve using any single AM method. Here, we present a convergent additive manufacturing (CAM) strategy that combines aerosol jet printing (AJP) with liquid crystal display (LCD) printing. LCD printing rapidly constructs complex 3D matrices from rigid, elastomeric, and hydrogel materials, while AJP locally deposits high-resolution sacrificial and conductive features. Their coordinated operation enables embedded microfluidic channels as narrow as 15 microns and metal or conductive polymer based electronics within deformable and nonplanar 3D structures. Representative applications in self-calibrating wearable sweat sensing, and sensor-integrated soft robotics demonstrate harmonious integration of fluidic, electronic, sensing, and mechanical functions within printed architectures. By combining rapid 3D matrix fabrication with localized microscale functional patterning, CAM addresses trade-offs among feature size, material divers",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Convergent Additive Manufacturing Enables Multiscale and Multimaterial Printing of Microfluidics and Soft Robotics",
+          "url": "https://arxiv.org/abs/2612.08031"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-eribench-a-comprehensive-benchmark-for-embodied-reference-in",
+      "date": "2026-12-08",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "ERIBench: A Comprehensive Benchmark for Embodied Reference Interaction in Human-Robot Scenarios",
+      "povzetek_sl": "arXiv:2612.08034v1 Announce Type: new \nAbstract: With the remarkable advancements in Multimodal Large Language Models (MLLMs) in perception and generation, utilizing them as the central \"brain\" for embodied agents has emerged as a promising paradigm toward General Artificial Intelligence. While existing evaluation frameworks demonstrate the robust performance of MLLMs across non-interactive embodied tasks, they overlook the critical scenario of Embodied Reference Interaction (ERI). In real-world interactions, users naturally and efficiently combine linguistic and non-linguistic cues (\\textit{e.g.}, pointing gestures) to specify target objects and assign tasks. To bridge this gap, we introduce ERIBench, a comprehensive benchmark designed to systematically evaluate the performance of MLLMs in ERI. ERIBench defines five essential dimensions, \\textit{i.e.}, Visual Perception, Visual Reasoning, Intent Inference, Safety and Task Planning, covering 10 distinct tasks and 6,535 high-quality question-answer pairs. Extensive experiments conducted on 14 state-of-the-art (SOTA) MLLMs reveal several critical bottlenecks: insufficient capabilities in complex multimodal reference grounding, inadeq",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "ERIBench: A Comprehensive Benchmark for Embodied Reference Interaction in Human-Robot Scenarios",
+          "url": "https://arxiv.org/abs/2612.08034"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-asimovbm-toward-automatic-evaluation-of-human-perceived-trai",
+      "date": "2026-12-08",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "AsimovBM: Toward Automatic Evaluation of Human-Perceived Traits in Physical AI Robots",
+      "povzetek_sl": "arXiv:2612.08036v1 Announce Type: new \nAbstract: How do we evaluate robots? As robots increasingly operate alongside people, evaluating their performance requires looking beyond task completion and traditional engineering metrics. With AsimovBM, we aim to lay the foundations for a standardized benchmark for mobile robots operating in human-centered environments, showing not only which robots perform better, but also in which areas and why. AsimovBM extracts sixteen interpretable behavioral features from robot simulations and combines them into four human-perception dimensions: Perceived Dexterity, Perceived Safety, Perceived Social Awareness, and Impression. Using explicit thresholds and literature-informed weights, the framework aims to make evaluations traceable to specific robot behaviors rather than to an opaque scoring system. We present a preliminary evaluation involving two contrasting Unitree G1 policies across three simulated social-navigation scenarios, alongside a human study with 120 participants. Participants distinguished the policies significantly on perceived dexterity and overall impression, but not on safety or social awareness. Notably, AsimovBM identified the sa",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "AsimovBM: Toward Automatic Evaluation of Human-Perceived Traits in Physical AI Robots",
+          "url": "https://arxiv.org/abs/2612.08036"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-08-distal-stable-beam-for-continuum-robots",
+      "date": "2026-12-08",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "Distal-Stable Beam for Continuum Robots",
+      "povzetek_sl": "arXiv:2612.08040v1 Announce Type: new \nAbstract: Continuum robots offer compliance for interaction in constrained environments, but deformation of their compliant bodies under external loads can cause substantial distal pose errors. Existing approaches to increasing distal stiffness primarily address loads applied at the tip, while the response of the distal pose to loads acting on the compliant intermediate section has received less attention. This paper presents the Distal-Stable Beam, a passive structure designed to combine intermediate compliance with distal stability through geometric coupling among two parallel rods and one convergent rod constrained by guide disks. Geometric analysis establishes distal orientation preservation under ideal rod-length constraints and derives a bound on the change in the base-to-tip direction, identifying conditions for approximately straight-line tip motion. A linearized static model incorporating the finite axial rigidity of the rods predicts the stiffness distribution along the beam. Motion capture experiments with initially straight and pre-curved configurations showed that the end-to-end direction changed by less than 1$^\\circ$ under a 1.2",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Distal-Stable Beam for Continuum Robots",
+          "url": "https://arxiv.org/abs/2612.08040"
+        }
+      ]
+    }
+  ]
+}
