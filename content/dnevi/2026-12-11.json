@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-11",
+  "naslov_dneva": "Surovi zadetki (brez sintaze)",
+  "recap": null,
+  "kartice": [
+    {
+      "id": "2026-12-11-are-evaluation-outcomes-artifacts-of-design-choices-lessons-",
+      "date": "2026-12-11",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+      "povzetek_sl": "arXiv:2612.15599v1 Announce Type: new \nAbstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the design of evaluations, where even seemingly minor design differences can substantially affect findings. We demonstrate this phenomenon through an analysis of 40 papers on gender and racial bias in generative AI resume screening. Although these studies address the same broad research question and rely on similar methods, they reach strikingly different conclusions. To understand this divergence, we adapt recent work on integrative experiment design from the social sciences, and decompose the evaluation designs in these papers into 46 distinct dimensions along which the studies exhibit considerable variation. We then run 762 counterfactual evaluations by combinatorially varying the evaluation design choices from these original papers to see how conclusions shift under the reasonable alternatives adopted in other papers. We find that results are remarkably fragile: a different design choice changes the conclusion from the reprodu",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+          "url": "https://arxiv.org/abs/2612.15599"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-chebi2logic-natural-language-to-logic-translation-for-chemic",
+      "date": "2026-12-11",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+      "povzetek_sl": "arXiv:2612.15625v1 Announce Type: new \nAbstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending these taxonomies to new molecules remains a scalability challenge. We propose ChEBI2Logic, a pipeline for automatically translating natural language definitions of chemical classes in ChEBI into formal logic for rule-based and explainable chemical classification. ChEBI2Logic uses multi-shot LLM prompts with multiple feedback loops to generate and automatically validate logical definitions. As logical formalisms, ChEBI2Logic uses first-order logic (FOL) with TPTP syntax or ASP with gringo syntax.\n  The result is a classification system that is by design modular (auxiliary predicates are automatically generated and shared across definitions) and platform-independent (the definitions come in a standardized syntax which can be parsed by various tools). Besides classification, the definitions can also be used to verify ontological relations directly and identify new relations.\n  We evaluate ChEBI2Logic on 367 ChEBI classes using different LLMs. Among these models, Claude O",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+          "url": "https://arxiv.org/abs/2612.15625"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-qwen-svg-unified-vision-language-audio-generation-via-pure-c",
+      "date": "2026-12-11",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "povzetek_sl": "arXiv:2612.15631v1 Announce Type: new \nAbstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its elements specify what to render and expose the parameters that control the result. Building on this insight, we introduce Qwen-SVG, which unifies vision, language, and audio generation in a single code generation problem. CodeLanguage represents multilingual text as typeset characters or calligraphic outlines. CodeImage describes objects with paths and gradients, and CodeVideo specifies how those objects move. To bring speech, sound effects, and music into the same code document, we introduce CodeAudio, a compact representation based on the modified discrete cosine transform. A JavaScript renderer synthesizes the waveform from quantized cosine coef",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+          "url": "https://arxiv.org/abs/2612.15631"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-preference-guided-algorithms-for-multi-objective-boolean-opt",
+      "date": "2026-12-11",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
+      "povzetek_sl": "arXiv:2612.15677v1 Announce Type: new \nAbstract: Multi-Objective Boolean Optimisation (MOBO) problems have seen a recent surge of approaches that employ SAT-based techniques to enumerate all Pareto-optimal solutions. Propositional logic strategies have been shown to be effective in solving these problems, particularly for highly constrained instances. However, when the number of Pareto-optimal solutions is high, computing the whole Pareto front may be undesirable due to the required computational effort, and the user may not be interested in analysing all optimal solutions.\n  In MOBO problems, it is difficult to define a strict order of preference among objective functions. However, it is often easier for users to define preferred points in the objective space that represent a trade-off between the different objectives. Hence, an alternative to enumerating the entire Pareto front is to find a good approximation to these user preferences. A strategy that has proven successful in the multi-objective optimisation field is incorporating quality indicators into the search for such approximations. In this work, we propose new SAT-based algorithms for MOBO problems where the goal is to fi",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
+          "url": "https://arxiv.org/abs/2612.15677"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-harness-model-co-design-at-the-architectural-level-via-progr",
+      "date": "2026-12-11",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+      "povzetek_sl": "arXiv:2612.15697v1 Announce Type: new \nAbstract: Agent harnesses communicate with models via text or audiovisual token channels. Current harness/model co-design, largely an extension of post-training, leaves this channel fixed, forcing the harness to flatten all values into native tokens and truncate information at critical points: long trajectories are compacted into summaries, subagents return only their final answers, and retrieval shows only a few candidates. We propose an alternative form of co-design at the architectural level. The harness dynamically programs specialized sub-models that turn arbitrary information into Activation Contexts: latent values written into the model as input-layer embeddings, hidden-layer residuals or directly ingested key-value (KV) pairs. Previously elided or summarized information can then be efficiently made visible to the model without overflowing its context window. We evaluate Activation Contexts on four workloads to show their ability to preserve information with fewer tokens. In all four, the model itself stays frozen; only its inputs are trained. In retrieval question answering, it matches or exceeds text accuracy with 9-19$\\times$ fewer t",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+          "url": "https://arxiv.org/abs/2612.15697"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-ai-goes-mainstream-the-scaling-era-and-the-rise-of-generativ",
+      "date": "2026-12-11",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
+      "povzetek_sl": "arXiv:2612.15820v1 Announce Type: new \nAbstract: In November 2026, the \"One Hundred Year Study on Artificial Intelligence\" project (AI100) issued the third report of its planned long-term periodic assessment of artificial intelligence (AI) and its impact on society. It was written by a multidisciplinary panel of 12 study authors, chaired by Michael Wooldridge of the University of Oxford. The report, entitled \"AI Goes Mainstream: The Scaling Era and the Rise of Generative AI,\" answers 12 standing questions on AI's advances, grand challenges, dangers, governance, public perception and socioeconomic effects, and adds two deep dives on the emerging geopolitics of AI and on the scaling paradigm. The report concludes that the past five years have been a watershed for AI: scaling compute and data has driven the rise of generative AI, which is now transforming science, mathematics, software development and the creative industries. At the same time, the report finds unprecedented infrastructure investment, frontier development concentrated among a few U.S. and Chinese actors, new risks in cybersecurity, military use and synthetic media, and fragmented governance. The report was commissioned",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
+          "url": "https://arxiv.org/abs/2612.15820"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-veritune-synthesis-driven-preference-alignment-for-llm-based",
+      "date": "2026-12-11",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+      "povzetek_sl": "arXiv:2612.15841v1 Announce Type: new \nAbstract: Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications. However, many LLM-generated designs are not synthesizable, making them unusable in chip design flows. Existing methods optimize LLMs for functional correctness or improve design quality, but do not directly fine-tune LLMs to produce synthesizable RTL, despite its importance. To bridge this gap, this work introduces VeriTune, the first synthesis-driven LLM alignment framework for RTL code gen- eration. VeriTune uses the synthesis engine as a deterministic, verifiable oracle to provide binary pass-or-fail feedback for preference alignment toward synthesizability, teaching a model the structural patterns to avoid by learning from its own synthesis failures. It further incorporates cross-model knowledge transfer to broaden this supervision beyond a single model's experience using other open-source models. We demonstrate the generalizability of VeriTune by applying it to three open-source LLMs: Qwen-2.5-7B, Qwen-2.5-Coder-7B, and Llama-3.1-8B. Experimental results show that VeriTune achieves up t",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+          "url": "https://arxiv.org/abs/2612.15841"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-personal-agent-market-with-verification",
+      "date": "2026-12-11",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Personal Agent Market with Verification",
+      "povzetek_sl": "arXiv:2612.15861v1 Announce Type: new \nAbstract: Personal AI agents can accumulate expertise that buyers cannot inspect directly. Procuring their work requires deciding which agent to hire, what effort its payment supports, and whether the resulting artifact earns payment. We couple contextual matching, reverse scoring and verification in an acceptance-contingent procurement market. The analysis shows how verification can restore feasible trade by narrowing the gap between the payment needed to sustain effort and the buyer's willingness to pay. In language-model software repair, contextual matching recovered specialists without improving on global reputation in realized correctness. Output truncation made delivery central to the effort comparison. In writing and vendor research, the dossier-based panel recorded no false acceptances, and false rejection was lower under a substance-only contract. Ledger replay verified settlement invariants. Repeated-market simulations found lower harm under conservative scoring, but also weak entrant access and poor simultaneous coverage. Targeted qualification improved entry at a net-surplus cost over the simulated horizon.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Personal Agent Market with Verification",
+          "url": "https://arxiv.org/abs/2612.15861"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-ood-aware-joint-prediction-and-planning-for-autonomous-drivi",
+      "date": "2026-12-11",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "OOD-Aware Joint Prediction and Planning for Autonomous Driving with Contrastive Learning and Reconstruction-Based Filtering",
+      "povzetek_sl": "arXiv:2612.15629v1 Announce Type: new \nAbstract: Data-driven approaches demonstrate significant potential in comprehending complex traffic scenarios and endowing driving with advanced intelligence. However, deploying agents trained exclusively on clean datasets, without sufficient exposure to critical or hazardous situations, poses significant safety risks. Collecting balanced, diverse, and safety-critical data remains prohibitively expensive in practice. Furthermore, learning-based models often struggle with out-of-distribution scenarios, leading to overconfident and unreliable predictions despite extensive training. To address these challenges, we propose a prediction and planning framework that uses Stackelberg-inspired sequential optimization and diffusion models to generate counterfactual samples. The encoder is trained on both positive and generated counterfactual samples, while the decoder is trained to reconstruct the anchors from the real dataset. During inference, joint prediction-and-planning candidates are filtered using their contrastive similarity scores and reconstruction errors, and a contingency plan is used when no candidate satisfies the filtering criteria. We tr",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "OOD-Aware Joint Prediction and Planning for Autonomous Driving with Contrastive Learning and Reconstruction-Based Filter",
+          "url": "https://arxiv.org/abs/2612.15629"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-a-kresling-origami-locomotor-with-adaptive-control-for-granu",
+      "date": "2026-12-11",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "A Kresling Origami Locomotor with Adaptive Control for Granular Terrain Mobility",
+      "povzetek_sl": "arXiv:2612.15687v1 Announce Type: new \nAbstract: Achieving reliable locomotion on granular terrain is challenging due to uncertain contact forces, terrain deformation, and varying slip conditions. Addressing these challenges requires co-design of the mechanical structure and the control algorithm. In this study, we present a crawling locomotor based on Kresling origami modules, whose geometric parameters enable tailoring of their force-displacement characteristics and associated energy landscapes. These tunable mechanical properties provide opportunities to shape the locomotor's compliance, elastic energy storage, and restoring forces to facilitate locomotion. However, fixed periodic gaits may become ineffective as robot-terrain interactions vary. To address this limitation, we develop a slip-aware adaptive control law that adjusts the locomotion gait in response to changing terrain conditions while exploiting the underlying mechanical properties of the Kresling modules. The integration of mechanically tunable origami structures with adaptive control enables the locomotor to maintain forward progression under uncertain interactions with granular terrain.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "A Kresling Origami Locomotor with Adaptive Control for Granular Terrain Mobility",
+          "url": "https://arxiv.org/abs/2612.15687"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-how-a-small-pose-term-removes-the-local-minima-of-image-base",
+      "date": "2026-12-11",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "How a Small Pose Term Removes the Local Minima of Image-Based Visual Servoing: A Saddle-Node Analysis of Hybrid 2D/3D Control",
+      "povzetek_sl": "arXiv:2612.15817v1 Announce Type: new \nAbstract: Hybrid visual servoing laws that weight an image-point error together with a pose error are observed to avoid the local minima of image-based visual servoing (IBVS), but no analysis explains why or states how much pose weight is needed. We study the law that minimises $E_h=\\tfrac12\\|\\mathbf s-\\mathbf s^*\\|^2+\\tfrac{\\rho}{2}(\\|\\mathbf t\\|^2/\\bar Z^2+\\theta^2)$ by a weighted Gauss--Newton step, and show that it is a gradient flow of $E_h$ for every $\\rho>0$. We prove that every nondegenerate IBVS local minimum survives for small $\\rho$, so a positive threshold is unavoidable. We then combine two equilibrium searches, which together reproduce the certified equilibrium counts of known benchmark cases, with pseudo-arclength continuation in $\\rho$. In all tested geometries, each IBVS local minimum is destroyed in a saddle-node bifurcation with a specific nearby saddle, at $\\rho$ between $1.9\\times10^{-5}$ and $7.6\\times10^{-4}$. The far saddles linked to camera retreat persist to 6--70 times the fold, at most $\\rho\\approx1.5\\times10^{-2}$, and leave through the $180^\\circ$ cut locus of the rotation error. We also report a local minimum con",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "How a Small Pose Term Removes the Local Minima of Image-Based Visual Servoing: A Saddle-Node Analysis of Hybrid 2D/3D Co",
+          "url": "https://arxiv.org/abs/2612.15817"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-11-foosbench-a-real-robot-adversarial-benchmark",
+      "date": "2026-12-11",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "FoosBench: A Real-Robot Adversarial Benchmark",
+      "povzetek_sl": "arXiv:2612.15836v1 Announce Type: new \nAbstract: Can vision-language-action (VLA) models act effectively in dynamic and strategic environments under real-time constraints? We present FoosBench, a benchmark built on a real foosball table with an independent robot on each side, designed to run for long periods without any human intervention. Most benchmarks test VLAs with robots that work alone and objects that stand still, and are limited in how well they measure performance in the real world, which requires the ability to react quickly to unforeseen changes. Foosball, a fast-paced, dynamic game with a reactive opponent, is a natural testbed for these difficult aspects of real-life action, while still having well-defined success criteria. We measure success with two components. Open Play ranks policies by Elo rating from full games. In Simon Says, a policy must demonstrate its ability to carry out complex instructions given in language. Both components run on our physical table without human supervision, which is enabled by our two independent robots, an automatic referee and a ball return system.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "FoosBench: A Real-Robot Adversarial Benchmark",
+          "url": "https://arxiv.org/abs/2612.15836"
+        }
+      ]
+    }
+  ]
+}
