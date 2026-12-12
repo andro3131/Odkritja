@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-12",
+  "naslov_dneva": "Surovi zadetki (brez sintaze)",
+  "recap": null,
+  "kartice": [
+    {
+      "id": "2026-12-12-mechanistic-evidence-of-nucleosome-engagement-in-fusion-posi",
+      "date": "2026-12-12",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "Mechanistic evidence of nucleosome engagement in fusion-positive rhabdomyosarcoma",
+      "povzetek_sl": "Rhabdomyosarcoma (RMS) is a family of pediatric soft tissue cancers. Fusion-Positive RMS (FP-RMS) is an aggressive subtype frequently driven by an in-frame chimera between two master regulatory transcription factors (TFs); the DNA-binding domain of PAX3 is joined to the activator domain of FOXO1, forming PAX3::FOXO1. We sought to understand mechanisms of PAX3::FOXO1's chromatin invasion, given that this chimera arises from families of TFs that can target nucleosomes. We find that PAX3::FOXO1 can engage mononucleosomes as a pioneer, consistent with recognition of both open and closed chromatin. We integrate synthetic epigenetics, biophysics, and nucleosome spike-in proteomics to investigate pioneer activity of PAX3::FOXO1. Through DNA-Electrophoretic Mobility Shift Assays, we report new evidence of PAX3::FOXO1's targeting of nucleosome-free regions via high complexity conjoined homeodomain (HD) and paired domain (PD) composite DNA motifs. By preserving naturally occurring post-translational modifications (PTMs) that provide the cellular context, we uncover patterns of the fusion's PTMs and cooperative factors at the nucleosome interface. Our validation of these findings across multi",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Mechanistic evidence of nucleosome engagement in fusion-positive rhabdomyosarcoma",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771990v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-optimal-control-for-modeling-biological-regulation-in-soil-a",
+      "date": "2026-12-12",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "Optimal control for modeling biological regulation in soil and plant systems",
+      "povzetek_sl": "Soil biogeochemical processes, from organic matter decomposition to nutrient supply for plant growth, depend on how microorganisms and plants regulate resource use, yet process-based models seldom represent why that regulation takes the form it does. Most models prescribe it through fixed rates, parameters, and allocation rules, which embed implicit assumptions about biological regulation. These assumptions become consequential as models are used to project responses to conditions outside those used to estimate their parameters. Here we argue that optimal control offers a complementary approach, in which time-varying regulation is derived from resource balances, physiological trade-offs, and an explicit hypothesis about biological performance, particularly where present activity alters the resources available for later growth or survival. We describe the components of an optimal-control problem and use published studies of microbial uptake, ligninolytic activity, and belowground plant carbon allocation to illustrate the strategies it can derive, without treating computed optima as evidence that organisms behave optimally. To support wider use, we introduce eco_opt, an open-source P",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Optimal control for modeling biological regulation in soil and plant systems",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771466v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-apoe4-drives-neutrophil-immunometabolic-dysfunction-and-bact",
+      "date": "2026-12-12",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "APOE4 drives neutrophil immunometabolic dysfunction and bacterial infection susceptibility by impairing copper-glutathione homeostasis",
+      "povzetek_sl": "Common variants of APOE are major risk factors for diverse diseases, including Alzheimer's disease and cancer progression, but the pathophysiological basis for these associations remains elusive. We report that the APOE4 variant reduces the abundance and function of neutrophils, essential mediators of innate pathogen defense. Neutrophils from APOE4 carriers harbor ~80% more intracellular copper, an inhibitor of the glutathione-regulating enzyme Gsr. This impairs cellular redox homeostasis, limiting neutrophil activity and increasing the susceptibility of APOE4 mice to bacterial infection. Consistently, analysis of UK Biobank and a cohort of healthy donors jointly reveal that APOE4 carriers have fewer and less functional neutrophils. Importantly, we demonstrate that pharmacologic copper chelation rescues neutrophil function in APOE4 mice and human iPSC-derived neutrophils, demonstrating that these defects are pharmacologically reversible. Our findings uncover a critical role for APOE4 in regulating the metabolism, function, and survival of neutrophils, implicating neutrophilic immunometabolic dysfunction in APOE4-driven disorders.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "APOE4 drives neutrophil immunometabolic dysfunction and bacterial infection susceptibility by impairing copper-glutathio",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771217v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-single-cell-and-multi-omics-analyses-reveals-cellular-basis-",
+      "date": "2026-12-12",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "Single-Cell and Multi-Omics Analyses Reveals Cellular Basis of Monoterpene Indole Alkaloid Accumulation in Mitragyna speciosa",
+      "povzetek_sl": "Mitragyna speciosa (kratom), a Rubiaceae tree species, produces over 50 monoterpene indole alkaloids (MIAs) with pharmaceutical potential, including mitragynine, currently undergoing Phase I clinical evaluation for opioid use disorder. We constructed a high-quality, near telomere-to-telomere de novo genome assembly for M. speciosa, revealing a complex landscape of putative MIA biosynthetic hotspots across the genome and the evolutionary origins of an extended MIA biosynthetic gene cluster. We integrated targeted MIA profiling across six tissues with bulk RNA-seq and performed gene-MIA correlation analysis to associate gene expression patterns with metabolite accumulation profiles. Furthermore, we generated single-nuclei RNA-sequencing data from young leaves of M. speciosa to define the cellular organization of MIA biosynthesis. Cell-type-resolved expression profiles revealed spatial compartmentalization of MIA biosynthesis with seco-iridoid genes enriched in internal phloem-associated parenchyma cells, early MIA genes in the epidermis, and late MIA genes broadly expressed across both mesophyll and epidermal cells, contrasting with the idioblast-localized late-stage MIA biosynthesis",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Single-Cell and Multi-Omics Analyses Reveals Cellular Basis of Monoterpene Indole Alkaloid Accumulation in Mitragyna spe",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771923v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-analysis-of-epigenetic-clock-performance-in-populations-with",
+      "date": "2026-12-12",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "Analysis of Epigenetic Clock Performance in Populations with Different Ethnicity",
+      "povzetek_sl": "DNA methylation-based aging measures are increasingly used to assess biological aging, but their performance may vary across datasets and populations, potentially affecting between-group comparisons. We evaluated 61 DNA methylation-based aging measures using whole-blood data from 545 participants belonging to Caucasian and Yakutian groups from 3 regions of Russia. We assessed the availability of required CpG sites and sensitivity to CpG-site filtering. For age-estimating clocks, we also evaluated chronological age prediction using correlation, prediction error, and systematic bias. Eighteen measures showed moderate or significant differences between unfiltered and filtered data, indicating variable technical robustness. Age prediction performance varied across clocks, with some showing substantial systematic bias despite strong correlations with chronological age. Between-group comparisons revealed heterogeneous patterns rather than a uniform trend of accelerated or decelerated aging. Among age-estimating clocks, Han and RetroelementAgeV2 showed pronounced group differences and relative robustness to filtering. SystemsAge revealed differences across physiological systems, particula",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Analysis of Epigenetic Clock Performance in Populations with Different Ethnicity",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771844v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-the-catechol-structure-of-catecholamines-rescues-memory-and-",
+      "date": "2026-12-12",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "The catechol structure of catecholamines rescues memory and synaptic function by reducing amyloid burden in an Alzheimer's disease mouse model",
+      "povzetek_sl": "Aims: Recent advances in immunotherapy for Alzheimer's disease (AD) have demonstrated the feasibility of reducing amyloid-beta deposits. Expanding strategies that integrate amyloid modulation with synaptic support may further enhance functional outcomes. Endogenous molecules capable of modulating amyloid-beta; aggregation represent a promising approach. Catecholamines, regulators of cognition and synaptic plasticity, contain a catechol moiety shown in vitro to interfere with amyloid-beta; aggregation and other misfolded proteins. Whether these effects translate into effective amyloid-beta; reduction and cognitive improvement in preclinical AD models remains unclear. Objective: To evaluate the effects of systemic catechol treatment on amyloid-beta; burden and memory performance in the triple transgenic AD (3xTg-AD) old mouse model. Methods: Experiments were conducted in 12-14-month-old 3xTg-AD mice and wild-type controls. 3xTg-AD mice received systemic catechol treatment for 20 days 3xTg-AD mice received systemic catechol treatment for 20 days. Hippocampal amyloid-beta; burden, spatial memory, synaptic plasticity in the Schaffer collateral-CA1 pathway, and basal hippocampal extracel",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "The catechol structure of catecholamines rescues memory and synaptic function by reducing amyloid burden in an Alzheimer",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.772097v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-threat-evoked-prefrontal-activity-is-associated-with-a-more-",
+      "date": "2026-12-12",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "Threat-Evoked Prefrontal Activity Is Associated With a More Favorable Course of Transdiagnostic Internalizing Symptoms",
+      "povzetek_sl": "Anxiety, depression, and related internalizing illnesses are common and challenging to treat, underscoring the need to understand the factors that confer risk and resilience. Recent work has begun to reveal the neural circuits governing the expression and regulation of fear, anxiety, and other negative emotions, but their relevance to the course of internalizing symptoms is unclear. Here we combined a well-established threat-anticipation paradigm and longitudinal assessments of symptoms and negative life events (NLEs) to identify key neural circuits in a risk-enriched sample of 220 emerging adults followed for 2.5 years. Individuals with stronger dorsolateral prefrontal cortex/frontal pole (dlPFC/FP) responses to certain-and-imminent threat showed a more favorable course of transdiagnostic internalizing symptoms. This association remained credible when controlling for NLE exposure and dispositional risk, underscoring the predictive value of prefrontal threat reactivity. These observations provide a neurobiological framework for transdiagnostic internalizing risk and lay the groundwork for mechanistic and therapeutics research.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Threat-Evoked Prefrontal Activity Is Associated With a More Favorable Course of Transdiagnostic Internalizing Symptoms",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.08.771444v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-deep-grey-matter-atrophy-across-neurodegenerative-disorders-",
+      "date": "2026-12-12",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "Deep grey matter atrophy across neurodegenerative disorders: a normative modelling study",
+      "povzetek_sl": "Alzheimer's disease, Frontotemporal dementia, Multiple Sclerosis and Parkinson's disease have distinct patterns of neuronal loss, but all four affect deep grey matter structures. Most studies have examined these diseases separately, so it remains unclear whether they share patterns of deep grey matter involvement or affect these regions differently. Deep grey matter structures were segmented using a multi-atlas pipeline in 3,351 participants (aged 19 to 100 years) from seven cohorts, spanning mild cognitive impairment and Alzheimer's disease, three variants of frontotemporal dementia, clinically isolated syndrome and two forms of multiple sclerosis and two stages of Parkinson's disease, alongside healthy controls. Normative modelling was applied to volumetric and shape measurements of twenty-one bilateral deep grey matter nuclei to reveal shared and disease-specific involvement. Age, sex, intracranial volume and site-adjusted normative models were built from 2,619 healthy controls, providing deviation scores for volume and six shape features. Group-level deviations, extreme individual deviation counts, divergence age, shape-volume divergence concordance, hemispheric laterality and",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Deep grey matter atrophy across neurodegenerative disorders: a normative modelling study",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.09.772585v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-us-lawmakers-block-controversial-white-house-science-overhau",
+      "date": "2026-12-12",
+      "teme": [
+        "medicina",
+        "fizika"
+      ],
+      "naslov": "US lawmakers block controversial White House science overhaul",
+      "povzetek_sl": "Nature, Published online: 12 December 2026; doi:10.1038/d41586-026-04068-x The spending bill averts a government shutdown and, to researchers’ relief, extends a pause on the sweeping White House plan through March.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "US lawmakers block controversial White House science overhaul",
+          "url": "https://www.nature.com/articles/d41586-026-04068-x"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-dna-hidden-in-stalagmite-may-lead-to-new-way-to-date-ancient",
+      "date": "2026-12-12",
+      "teme": [
+        "medicina",
+        "fizika"
+      ],
+      "naslov": "DNA hidden in stalagmite may lead to new way to date ancient genetic material",
+      "povzetek_sl": "Unusual find in naturally layered rock could give researchers a degradation-based timer to estimate the age of ancient DNA",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "DNA hidden in stalagmite may lead to new way to date ancient genetic material",
+          "url": "https://www.science.org/content/article/dna-hidden-stalagmite-may-lead-new-way-date-ancient-genetic-material"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-trigger-for-earths-greatest-mass-extinction-may-be-buried-in",
+      "date": "2026-12-12",
+      "teme": [
+        "medicina",
+        "fizika"
+      ],
+      "naslov": "Trigger for Earth’s greatest mass extinction may be buried in the mantle",
+      "povzetek_sl": "Mysterious blob of rock suggests how the massive volcanic eruptions behind the Great Dying came to pass",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Trigger for Earth’s greatest mass extinction may be buried in the mantle",
+          "url": "https://www.science.org/content/article/trigger-earth-s-greatest-mass-extinction-may-be-buried-mantle"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-introducing-gpt6-3-astra",
+      "date": "2026-12-12",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Introducing GPT‑6.3 Astra",
+      "povzetek_sl": "Introducing GPT‑6.3 Astra. Vir je RSS/inbox brez modela — to ni poln slovenski opis, samo sled. Odpri povezavo.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Introducing GPT‑6.3 Astra",
+          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+        }
+      ]
+    }
+  ]
+}
