@@ -1,0 +1,154 @@
+{
+  "date": "2026-12-13",
+  "naslov_dneva": "Surovi zadetki (brez sintaze)",
+  "recap": "Tedenski recap watchlista:\nZapadle napovedi: Starship Flight 14 poleti najkasneje 30. 9. 2026 (NET 15. 9. drži kot tla, ne ko; TCMV 6. 10. 2026 ne bo dal FSD Supervised za vseh 27 držav (premalo prebivalstva",
+  "kartice": [
+    {
+      "id": "2026-12-13-a-single-pheromone-causes-interspecific-mate-discrimination-",
+      "date": "2026-12-13",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "A single pheromone causes interspecific mate discrimination in Drosophila virilis",
+      "povzetek_sl": "Behavioral isolation is often the first reproductive barrier to arise between diverging populations, but the genes and sensory mechanisms behind both the signal and the preference are not well understood. Without both sides of the interaction, it is difficult to test how trait and preference loci stay coupled, or whether the signal diverges through sexual selection or as a byproduct of ecological adaptation. Insect cuticular hydrocarbons (CHCs) are an ideal system to investigate this problem because the same compounds can act as courtship contact pheromones and as protection against desiccation. Here we investigate behavioral isolation between Drosophila virilis and D. novamexicana, in which D. virilis males discriminate against D. novamexicana females. We confirm that male discrimination maps to the X chromosome and that female CHCs are the cue under discrimination. We show that D. virilis males detect the cue through foreleg tarsal chemoreceptors, and that (Z)-9-tricosenea CHC that is abundant on D. novamexicana females but nearly absent from D. virilis femalesis sufficient to induce dose-dependent discrimination against conspecific females. CRISPR knockouts of two candidate X-li",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "A single pheromone causes interspecific mate discrimination in Drosophila virilis",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773080v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-inferring-robust-gene-expression-variation-in-eukaryotic-met",
+      "date": "2026-12-13",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "Inferring robust gene expression variation in eukaryotic metatranscriptomes",
+      "povzetek_sl": "Metatranscriptomes, sequences of the expressed genes of a community, have great potential to profile the responses of microbial eukaryotes to their environment. However, converting metatranscriptomic sequencing reads into reliable estimates of expression variation remains challenging. Three main challenges stand out. First, changes in species abundance are conflated with changes in gene expression regulation. Second, community sequencing data is compositional and, furthermore, may not accurately reflect the community due to sample preparation and sequencing biases. Third, genes evolve at different rates, meaning that sequences from conserved genes may crossmap to closely-related taxa, whereas sequence homology to distantly-related genes may be difficult to identify. These three problems are compounded by the fact that the majority of protist species remain unsequenced, leading to gaps in reference databases used for sequence mapping. Here we propose a framework to quantify and resolve these problems for two common types of analyses: taxon-centric analysis, which identifies differentially expressed genes across the transcriptome of a species of interest, and a gene-centric analysis,",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Inferring robust gene expression variation in eukaryotic metatranscriptomes",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.11.773202v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-diabetes-associated-immune-proteomic-signatures-among-ghanai",
+      "date": "2026-12-13",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "Diabetes Associated Immune Proteomic Signatures among Ghanaian, African American, and European American men",
+      "povzetek_sl": "Background: Type 2 diabetes (T2D) is characterized by chronic inflammation and immune dysregulation, but the extent to which diabetes-associated immune profiles vary by ancestry and geographic environment remains incompletely understood. We compared circulating immune-related proteins and systemic inflammation among Ghanaian, African American (AA), and European American (EA) men with and without T2D and evaluated whether systemic inflammation modified the association between diabetes and all-cause mortality. Methods: We analyzed 1,474 men from the population-based NCI-Ghana and NCI-Maryland cohorts, including 647 Ghanaians, 373 AAs, and 454 EAs. Circulating levels of 82 immune-related proteins were measured using Olink proximity extension assays. Associations between proteins and diabetes were assessed using multivariable regression models adjusted for age, body mass index (BMI), and smoking status. A composite inflammation score was derived from 32 inflammatory proteins. Mortality analyses were conducted using Cox proportional hazards models. Results: Diabetes prevalence was highest among AA men (30%) compared with EA (17%) and Ghanaian men (7%). Matrix metalloproteinase-7 (MMP7)",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Diabetes Associated Immune Proteomic Signatures among Ghanaian, African American, and European American men",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.07.771935v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-structural-characterization-of-the-serotype-converting-tempe",
+      "date": "2026-12-13",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "Structural characterization of the serotype-converting, temperate Shigella phage SfV",
+      "povzetek_sl": "Bacteriophage SfV is a temperate, serotype-converting phage of Shigella flexneri with a mosaic genome containing structural genes homologous to different bacteriophage morphologies. Using cryo-electron microscopy and protein modeling, the architecture of the mature SfV virion was characterized. High-resolution reconstructions and atomic models were obtained for the capsid (3.05 [A]), neck (3.07 [A]), helical tail (3.05 [A]), baseplate (3.06 [A]), and short tail fibers (3.26 [A]). The T = 7 capsid is composed of the major capsid protein gp5, which adopts the conserved HK97-like fold and exhibits distinct inter-subunit interactions between and within pentameric versus hexameric capsomers. Mass spectrometry analysis and the unresolved N-terminal region of major capsid protein gp5 suggests possible proteolytic processing during capsid maturation. The neck consists of the dodecameric portal and head-tail adaptor complexes followed by the hexameric head-closure, tail-completion, and collar proteins, with the collar extending toward and contacting the proximal tail sheath. The contractile tail is composed of tail tube and sheath proteins arranged helically, terminating with a Mu-like base",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Structural characterization of the serotype-converting, temperate Shigella phage SfV",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.10.773055v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-kazakhstan-joins-artemis-accords-as-nasa-reaches-record-sign",
+      "date": "2026-12-13",
+      "teme": [
+        "spacex"
+      ],
+      "naslov": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+      "povzetek_sl": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of countries joining the Artemis Accords in 2026 to a record 20, the most in a single year.&#160; Kazakhstan [&#8230;]",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+          "url": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-apod-2026-december-13-geminid-meteors-over-magic-telescopes",
+      "date": "2026-12-13",
+      "teme": [
+        "spacex"
+      ],
+      "naslov": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+      "povzetek_sl": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Geminid Meteors over [&#8230;]",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-watch-live-first-starship-booster-bound-for-a-florida-launch",
+      "date": "2026-12-13",
+      "teme": [
+        "spacex"
+      ],
+      "naslov": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
+      "povzetek_sl": "SpaceX crews on Sunday morning were readying the first Super Heavy booster bound for a Florida launch to roll off its transport barge at Kennedy Space Center for the move to the company's new Gigabay processing building.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Watch live: First Starship booster bound for a Florida launch rolls off at Kennedy",
+          "url": "https://spaceflightnow.com/2026/12/13/watch-live-first-starship-booster-bound-for-a-florida-launch-rolls-off-at-kennedy/"
+        }
+      ]
+    }
+  ]
+}
