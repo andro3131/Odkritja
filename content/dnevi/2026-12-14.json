@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-14",
+  "naslov_dneva": "Surovi zadetki (brez sintaze)",
+  "recap": null,
+  "kartice": [
+    {
+      "id": "2026-12-14-auditing-semantic-fidelity-in-autonomous-formalisation-evide",
+      "date": "2026-12-14",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem",
+      "povzetek_sl": "arXiv:2612.17398v1 Announce Type: new \nAbstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture. We present a semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem. After two exploratory cases developed the protocol, we froze it and applied it prospectively to three further pilots and a fixed-seed, heuristic-stratified extension of 40 anchor declarations. The audit examines statement, assumption, definitional, bridge, and use fidelity.\n  All 45 cases in the frozen primary record were below severity 2. Among the 40 extension cases, 33 were N/0 and seven received historical severity 1, mostly for legibility, provenance, or interface presentation rather than established semantic mismatch. Claude reassessed ten extension cases with primary classifications withheld but semantic contracts shared; Google Gemini then reassessed the same ten with both earlier label sets withheld. At the severity-2 threshold, primary-Claude agreement was 9/10, primary-Gemini 10/10, Claude-Gemini 9/10, and all three agre",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Th",
+          "url": "https://arxiv.org/abs/2612.17398"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-llms-as-automated-trading-strategy-generators",
+      "date": "2026-12-14",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "LLMs as Automated Trading Strategy Generators",
+      "povzetek_sl": "arXiv:2612.17405v1 Announce Type: new \nAbstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and non-deterministic. We propose an agentic framework for synthesizing inspectable executable artifacts. The framework grounds reasoning using external context and summary statistics extracted from historical data by LLM-generated code, delegates numerical computation to code-execution tools, produces paired solution representations, a human-readable specification and corresponding machine-executable code, and explores the solution space through an iterative reflect--debug--retest loop.\n  We instantiate this framework in ATSG (Algorithmic Trading Strategy Generator). Given an asset ticker, ATSG produces a natural-language strategy, corresponding Python code, and a reproducible backtest report. The LLM is used during strategy design/code generation, but not during trading-time execution. Auditability is enhanced by exposing the rules, implementation, and execution results for inspection.\n  We evaluate ATSG on 19 assets spanning equi",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "LLMs as Automated Trading Strategy Generators",
+          "url": "https://arxiv.org/abs/2612.17405"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-disentangling-answer-correctness-and-evidence-provenance-in-",
+      "date": "2026-12-14",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+      "povzetek_sl": "arXiv:2612.17422v1 Announce Type: new \nAbstract: Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct answer does not imply that a model can reliably produce citations that software can verify. In a 2x2 controlled experiment with Qwen3-14B, we compare a base model and a domain-supervised fine-tuned (SFT) model with and without RAG. With RAG enabled, their strict answer correctness rates are 83% and 80%, respectively, while their end-to-end traceability success rates under the frozen evaluation protocol are 90% and 4%. Further analysis shows that the dominant failure in the latter configuration is not a collapse in answer quality, but unstable compliance of the historical domain-SFT configuration with the structured citation protocol, leading to missing, invalid, or deterministically unresolvable citation IDs. Motivated by this observation, we separate reliability in high-constraint RAG systems into three layers: evidence availability, answer correctness, and provenance integrity. We further adopt a simple deterministic provenance design in which the language model returns only an answer and local citation",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
+          "url": "https://arxiv.org/abs/2612.17422"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-parasitic-free-three-frequency-laws-for-positive-relaxation-",
+      "date": "2026-12-14",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+      "povzetek_sl": "arXiv:2612.17425v1 Announce Type: new \nAbstract: Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary parasitics. Interpreting impedance spectroscopy has long required choosing between hypothesizing an equivalent circuit graph with non-convex parameter optimization, or inverting an ill-posed Fredholm integral equation for continuous relaxation spectra. Both paradigms struggle when observations are entangled with uncalibrated contact resistance, stray series inductance, and electrode blocking capacitance. We report a closed-form law that acts directly on raw frequency response without fitting or deconvolution. By projecting immittance onto the squared-frequency plane, the second divided difference annihilates all three series parasitics simultaneously, preserving a sign hierarchy on passive relaxation media. The ratio of these dual traces yields an interior rate barycenter of the underlying relaxation distribution from three discrete frequency nodes. Evaluated across tens of thousands of experimental frequency triplets from commercial lithium-ion cells and high-temperature",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
+          "url": "https://arxiv.org/abs/2612.17425"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-proof-carrying-hypothesis-testing-certified-statistical-infe",
+      "date": "2026-12-14",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Proof-carrying hypothesis testing: certified statistical inference by AI",
+      "povzetek_sl": "arXiv:2612.17446v1 Announce Type: new \nAbstract: Progress in formalisation technology, such as Lean, has allowed advanced mathematical proofs to be confirmed mechanically by computers. As well as providing greater assurance around existing, human, mathematical proofs, an application of this technology is to validate mathematical proofs by AI. In this paper, we consider the corresponding problem of certifying statistical inference by AI. We focus on testing a parameter (or regression contrast) under the linear model. We propose a statistical protocol, proof-carrying hypothesis testing, in which an AI produces a test with a formal proof of validity against the specific null hypothesis, design matrix, and assumption class set by the scientist, who withholds the data. An important aspect of the design of the protocol is to confront major tensions and statistical paradoxes which are pertinent to this hypothesis testing problem, namely the Bahadur-Savage theorem, Lindley's paradox, and the notion that \"all models are wrong\". We demonstrate the protocol on thirteen datasets across science, policy, medicine and AI, with finite-sample p-values and e-values derived and machine-checked by AI,",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Proof-carrying hypothesis testing: certified statistical inference by AI",
+          "url": "https://arxiv.org/abs/2612.17446"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-learning-reusable-partial-order-skills-from-agent-traces",
+      "date": "2026-12-14",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Learning Reusable Partial-Order Skills from Agent Traces",
+      "povzetek_sl": "arXiv:2612.17451v1 Announce Type: new \nAbstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and shared precedence constraints from action-labelled traces. The action dictionary, number of skills, are specified in advance; skill decompositions and partial orders are inferred. Each skill instance tracks the validity of action outputs, modelling repetition and repair without adding cycles to its shared graph. Semi-Markov dynamic programming sums exactly over admissible segmentations and skill assignments to evaluate structural proposals. Experiments on synthetic data show improved recovery and prediction in the completed runs. On coverage-controlled TaskBench simulations, RPOS predicts unseen valid action orderings better than the tested total-order and sequence models. On $\\tau$ 3-Retail, RPOS learns an explicit library of partial-order skills and transitions between them, making within-skill precedence relations and between-skill transitions transparent. Finally, on 120 paired synthet",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Learning Reusable Partial-Order Skills from Agent Traces",
+          "url": "https://arxiv.org/abs/2612.17451"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-who-said-what-decomposing-modality-information-in-multimodal",
+      "date": "2026-12-14",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
+      "povzetek_sl": "arXiv:2612.17452v1 Announce Type: new \nAbstract: Multimodal large language models (MLLMs) exhibit strong reasoning capabilities, yet the relationship between their internal reasoning processes and explicit chains of thought remains unclear. In particular, it is difficult to determine whether a model's verbalized reasoning about a modality reflects genuine dependence on information from that modality. To address this gap, we introduce a Partial Information Decomposition (PID) framework for characterizing the reasoning information spectrum of MLLMs. At each reasoning step, we decompose multimodal information into redundant, unique, and synergistic components, enabling a quantitative assessment of the faithfulness between explicit reasoning and actual information dependence. This yields an architecture-agnostic, step-wise analysis of multimodal information dynamics. Our framework investigates (i) whether explicit chains of thought faithfully reflect dynamic modality dependence, and (ii) how unique, redundant, and synergistic information evolve to drive subsequent reasoning. By extending PID from final predictions to step-wise generation, we provide a dynamic view of how multimodal inf",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
+          "url": "https://arxiv.org/abs/2612.17452"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-omnimemory-towards-unified-omnimodal-memory-for-long-horizon",
+      "date": "2026-12-14",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
+      "povzetek_sl": "arXiv:2612.17453v1 Announce Type: new \nAbstract: Long-horizon interactive assistants must repeatedly reason over audiovisual experiences that accumulate beyond finite context windows. Existing memory methods often prioritize visual observations and speech transcripts, underrepresenting richer auditory cues. Fragmented context, persistent interpretation errors, and perceptual information loss further limit memory reliability. We introduce OmniMemory, a training-free framework that builds evolving audiovisual memory with a unified omnimodal model. Progressive construction propagates scene and entity context across clips to build Episodic Memory, explicitly preserving visual events, speaker associations, utterance-aligned paralinguistic attributes, environmental sounds, and music. Retrospective auditing uses later evidence to revise earlier identity assignments and update affected records, while consolidation distills reusable knowledge into Core Memory. Query-aware routing reuses textual memories and selectively revisits source audiovisual clips in Native Memory when additional perceptual evidence is needed. Evaluations on M3-Bench-Robot, M3-Bench-Web, and VideoOdyssey-AV demonstrate",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
+          "url": "https://arxiv.org/abs/2612.17453"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-what-does-gpt-6-astra-score-when-nothing-is-tailored-to-a-be",
+      "date": "2026-12-14",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "What Does GPT-6-Astra Score When Nothing Is Tailored to a Benchmark?",
+      "povzetek_sl": "arXiv:2612.17522v1 Announce Type: new \nAbstract: When a general-purpose model controls a robot in simulation, its score can reflect the model's decisions, the tools supplied by its harness, and access to simulator state that a physical robot would have to infer from sensors. We built starRoboEval to run each benchmark as a service on a separate host. The agent receives task instructions, camera images and robot state. The service executes the agent's actions and evaluates success. We used this interface to test the Native GPT-6-Astra Policy across 14 simulation benchmarks spanning tabletop manipulation, household tasks, whole-body control and navigation. The policy used the same prompt and decision loop throughout, with no demonstrations or benchmark-specific tuning. It scored below the published reference on 11 of the 12 benchmarks with a reference result, including 34.5% versus 99.9% on LIBERO and 20.0% versus 68.9% on RoboDojo. Navigation was the exception. On VLN-CE, the policy reached the goal on 314 of 373 routes (84.2%), compared with a published 83.0% averaged over three runs on a fixed 100-route subset. These results provide a baseline for measuring how changes to an agent",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "What Does GPT-6-Astra Score When Nothing Is Tailored to a Benchmark?",
+          "url": "https://arxiv.org/abs/2612.17522"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-benchmarking-and-improving-robot-policies-under-timing-shift",
+      "date": "2026-12-14",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+      "povzetek_sl": "arXiv:2612.17541v1 Announce Type: new \nAbstract: A robot arm that works with an uncontrolled partner, such as another robot or a person, must keep pace with that partner. We ask whether a policy learned from demonstrations can keep pace with a partner whose timing differs from that of its demonstrations. To find out, we introduce CollaParte, a benchmark built from bimanual demonstrations in which the two arms no longer share one policy. The learned policy controls only the left arm, and the right arm moves on its own as the partner. The partner keeps its role and trajectory but changes its timing by pausing or by moving slower or faster. We find that the success rates of current policies drop sharply under these changes. When the partner takes a long pause at a point where the left arm must wait for it, as in a handover, the success rate of $\\pi_{0.5}$ falls from 46% to 10%. Yet the same policy recovers its full 46% success if held still until the partner is ready. The policies know what to do, but not when. They follow the timing of their demonstrations rather than their partner's. We trace this to action leakage in action chunking. While a policy waits, the chunk of actions it le",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+          "url": "https://arxiv.org/abs/2612.17541"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-keeping-features-in-view-interval-certified-visibility-and-c",
+      "date": "2026-12-14",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "Keeping Features in View: Interval-Certified Visibility and Convergence of Hybrid Visual Servoing Under Sampled-Data Control",
+      "povzetek_sl": "arXiv:2612.17563v1 Announce Type: new \nAbstract: Hybrid visual servoing blends an image-point error with a pose error so that the features stay in view while the camera follows a direct path. The blending weight is usually tuned by hand, and its effect on visibility between controller updates is rarely verified. This paper analyzes a scalar-weighted hybrid law and certifies prescribed weight schedules under sampled-data execution, assuming exact pose feedback unless stated. On a standard four-point benchmark, interval methods verify a connected branch of undesired, exponentially stable equilibria for squared image-to-pose weight ratios from about 9,615 to 10,000, so a positive pose weight alone does not ensure convergence. For a 20 ms hold of the pose-chart velocity, interval propagation then proves that a three-phase schedule with ratios 50, 0 and 25 keeps every feature strictly inside the image throughout each hold and enters a contracting terminal ball within 4.08 s. The proof covers small initial pose sets around ten starts placed 0.002 normalized units from the image border. The same method certifies a choice among weight routes at the first update and transfers to a planar ta",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Keeping Features in View: Interval-Certified Visibility and Convergence of Hybrid Visual Servoing Under Sampled-Data Con",
+          "url": "https://arxiv.org/abs/2612.17563"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-a-common-language-for-robot-task-comparison-similarity-metri",
+      "date": "2026-12-14",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "A Common Language for Robot Task Comparison: Similarity Metrics Built on Timed Automata",
+      "povzetek_sl": "arXiv:2612.17623v1 Announce Type: new \nAbstract: Checking a rollout against a demonstration, a simulator against the real robot, or one controller against another means comparing two task executions. This comparison relies on success labels, which hide how the executions differ, or on signal distances, whose scale changes with every task. We propose timed automata as a common language for it. Each execution becomes a one-clock timed automaton built from its multimodal signals: locations are the observed task phases, edges are detected events, a clock carries the phase durations, and locations store physical features. Two automata are compared with seven bounded similarity metrics covering state correspondence, labels, timing, physical features, transitions, structure, and a fixed-weight composite, on one scale for every task. Each score is a deterministic computation on the recorded signals that takes milliseconds and needs no video, model query, or learned detector. The scores quantify how tasks differ across simulators, embodiments, and controllers, and similarity to one successful reference verifies task completion. Using only 131 references, we verify 469 real and 2,200 simulat",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "A Common Language for Robot Task Comparison: Similarity Metrics Built on Timed Automata",
+          "url": "https://arxiv.org/abs/2612.17623"
+        }
+      ]
+    }
+  ]
+}
