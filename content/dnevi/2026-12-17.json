@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-17",
+  "naslov_dneva": "Surovi zadetki (brez sintaze)",
+  "recap": null,
+  "kartice": [
+    {
+      "id": "2026-12-17-rsigraph-a-recursively-self-improving-planner-for-scalable-g",
+      "date": "2026-12-17",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+      "povzetek_sl": "arXiv:2612.25152v1 Announce Type: new \nAbstract: Large language models (LLMs) have demonstrated strong capabilities in mathematical reasoning, yet graph algorithmic tasks remain challenging, particularly as graph size and topological complexity increase. A natural approach is to partition a graph into subgraphs and distribute the resulting reasoning subtasks across a multi-agent system. However, the effectiveness of this divide-and-conquer strategy depends critically on graph partitioning and task decomposition. The structural information needed for reasoning varies with both the graph topology and the query, making a single fixed decomposition strategy poorly suited to diverse tasks. To address this challenge, we propose RSIGraph, a recursively self-improving planner that refines explicit agent skills for graph partitioning through execution feedback. Specifically, the planner produces task-aware partitions, decomposes the original problem into subgraph-specific questions, and assigns these questions to specialized agents for local reasoning. A master agent then combines their outputs with inter-subgraph information to reconstruct the final solution. Through successive rounds of s",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
+          "url": "https://arxiv.org/abs/2612.25152"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-calibrating-agentic-llms-for-clinical-prediction",
+      "date": "2026-12-17",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Calibrating Agentic LLMs for Clinical Prediction",
+      "povzetek_sl": "arXiv:2612.25160v1 Announce Type: new \nAbstract: Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, their calibration performance (that is, whether predicted probabilities accurately reflect absolute clinical risk) remains largely unknown. This gap limits their use in high-stakes medical settings, where well-calibrated risk estimates are essential for guiding treatment and prevention decision-making. In this work, we provide conditional theoretical analyses of how agentic LLM architectures, task knowledge, and tool use affect calibration performance in clinical prediction. Motivated by these analyses, we propose $C^2$Align, a Calibrated and Clinically Aligned framework, to optimize calibration while maintaining or even improving discrimination. $C^2$Align aligns two complementary agent branches: an ensemble of task-homogeneous LLM agents and a set of clinical task-inspired LLM agents. This alignment is achieved through a novel discrimination- and calibration-aware loss that encourages clinically meaningful agreement while controlling probabilist",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Calibrating Agentic LLMs for Clinical Prediction",
+          "url": "https://arxiv.org/abs/2612.25160"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-does-performance-on-educational-tasks-depend-on-llms-math-ab",
+      "date": "2026-12-17",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+      "povzetek_sl": "arXiv:2612.25177v1 Announce Type: new \nAbstract: Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational task performance remains unclear. We introduce GradeDescent, which directly studies this relationship by progressively removing grade-level math ability from a pre-trained model, producing a series of grade-level models that have shared architecture and pretraining. Across three downstream student-facing tasks, knowledge tracing, answer scoring and student simulation, math ability generally correlates with zero-shot performance but matters primarily when task data is scarce: lower math ability models require 2.5\\times more data to match higher math ability models. With sufficient finetuning, all grade-level models converge without recovering the removed math ability. These results show that student-facing tasks require a different set of skills than solving math problems, so an LLM's math ability matters only when task data for these tasks is scarce.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+          "url": "https://arxiv.org/abs/2612.25177"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-a-self-improving-rubric-generation-agent-for-machine-learnin",
+      "date": "2026-12-17",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+      "povzetek_sl": "arXiv:2612.25198v1 Announce Type: new \nAbstract: Evaluating agents on long-horizon scientific workflows requires detailed, task-specific criteria that credit meaningful intermediate progress. PaperBench provides such criteria for machine learning paper reproduction through expert-written hierarchical rubrics, but creating them is expensive and difficult to scale. A rubric-generation agent could automate this process, yet its quality would ordinarily depend on a manually designed prompt and workflow. We ask whether such an agent can instead improve itself from experience. Starting from a minimal single-pass generator, an editor proposes revisions to its shared generation policy while keeping model weights fixed. A validation gate accepts only candidates that improve an objective combining Code Development projected score calibration, full rubric paper-derived requirement coverage, and Code Development matched-leaf agreement. The selected agent is frozen before evaluation on papers held out from optimization. On a fixed split of 20 PaperBench papers, optimization accepts four updates within 30 rounds. We additionally compare against a substantially more detailed author-designed polic",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "A Self-Improving Rubric-Generation Agent for Machine Learning Paper Reproduction",
+          "url": "https://arxiv.org/abs/2612.25198"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-aide-end-to-end-agentic-ai-for-inverse-structural-design-of-",
+      "date": "2026-12-17",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+      "povzetek_sl": "arXiv:2612.25217v1 Announce Type: new \nAbstract: Stretchable electronics enable intimate integration with soft, curvilinear and dynamic biological tissues, but their structural design remains slow and expertise-intensive because features that improve stretchability often compromise electrical performance. Here we present AIDE, an autonomous multi-agent framework in which large language models and vision-language models drive an end-to-end reasoning-simulation-optimization loop, coupling finite-element analysis with active-learning optimization to guide each design decision. An AIDE-designed serpentine interconnect for chest-mounted e-tattoos reaches a measured stretchability of 121.6%, eightfold that of the initial user-provided design and within 1% of the simulation prediction. For stretchable interconnects with motif design, AIDE identifies more than three times as many mechanical-electrical Pareto-optimal geometries as random sampling within the same 50-simulation budget. In a human benchmark on a buckling-dominated filamentary serpentine network, AIDE completes inverse design 93-fold faster than novices and 35-fold faster than a domain expert, with the highest score in blinded",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "AIDE: End-to-end agentic AI for inverse structural design of stretchable electronics",
+          "url": "https://arxiv.org/abs/2612.25217"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-template-guided-general-purpose-agent-for-closed-loop-tcad-d",
+      "date": "2026-12-17",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
+      "povzetek_sl": "arXiv:2612.25247v1 Announce Type: new \nAbstract: Conventional technology computer-aided design (TCAD) automation faces challenges arising from complex scripting syntax and demanding debugging requirements. Although existing TCAD agents have established an initial paradigm for natural-language-driven device optimization using large language models, their heavy reliance on domain-specific fine-tuning and fixed prompting workflows makes preliminary data preparation laborious. With the rapid development of harness-style coding agents, it has become increasingly feasible to use brief initial instructions to drive task decomposition, code editing, command execution, and iterative refinement. We present a template-driven general-purpose coding-agent paradigm as an alternative to the conventional route based on specialized fine-tuned models. Executable device templates provide structural priors, while the coding agent autonomously performs code editing, simulation execution, error recovery, and iterative parameter optimization based on physical feedback. Given only an initial prompt, a template, and optimization objectives, the proposed agent workflow completes closed-loop optimization wit",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Template-Guided General-Purpose Agent for Closed-Loop TCAD Device Optimization",
+          "url": "https://arxiv.org/abs/2612.25247"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-roversi-rolling-verified-recursive-self-improvement-from-noi",
+      "date": "2026-12-17",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+      "povzetek_sl": "arXiv:2612.25282v1 Announce Type: new \nAbstract: Recursive self-improvement (RSI) enables AI agents to revise their own configurations using feedback on their behavior, offering a path to automated improvement with less manual engineering. In industrial systems, this improvement must continue as user needs and operating conditions change. Providing high-quality feedback for such ongoing evolution can require costly human review or specialized evaluation infrastructure. A more natural choice is to leverage feedback that is generated through everyday user and system interactions and can reflect the evolving needs and conditions of the deployment environment. Yet these readily available signals are often noisy, e.g., incomplete, inconsistent, or incorrect. Although many RSI methods have demonstrated gains by repeatedly optimizing agents against reliable feedback on fixed task sets, applying the same process to noisy feedback can reward a modification for reproducing an error in the feedback that motivated it, even when it does not help on subsequent tasks. To tackle the challenge of continual improvement from noisy feedback, we introduce RoVeRSI in this work, a ROlling-VErified workfl",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "RoVeRSI: Rolling-Verified Recursive Self-Improvement from Noisy Feedback in Batched Data Streams",
+          "url": "https://arxiv.org/abs/2612.25282"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-frames-the-prompt-cache-as-a-third-category-of-agent-context",
+      "date": "2026-12-17",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
+      "povzetek_sl": "arXiv:2612.25352v1 Announce Type: new \nAbstract: Language agents manage two categories of context: Memory holds what the agent knows (Park et al., 2023; Packer et al., 2023), and Skills hold how it works (Wang et al., 2023; Anthropic, 2025). Both decide what enters the prompt, but neither governs what the prompt costs. For long-running agents, input cost is dominated by the provider's prompt cache. Across 206,753 model calls and 14,022 sessions recorded in a single developer's production workspace on an agent harness for coding and productivity work between July and November 2026, 89.9% of prompt tokens were served from cache. Cache writes were only 9.3% of prompt tokens, yet they accounted for 54-68% of input spend. A hit-rate dashboard reports such an agent as healthy while most of its input budget goes to rewrites.\n  We propose Frames as a third category of agent context. A Frame is a named, versioned, byte-stable prompt prefix paired with a sharing and lifetime policy, a per-call cost and reset ledger, and a replay evaluation that prices policy changes on recorded traffic before deployment. Like a skill, a Frame is a declarative file (FRAME.md) owned and versioned by the user.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Frames: The Prompt Cache as a Third Category of Agent Context, Beside Memory and Skills",
+          "url": "https://arxiv.org/abs/2612.25352"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-geometry-and-collective-bubble-response-govern-force-generat",
+      "date": "2026-12-17",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "Geometry and collective bubble response govern force generation in bubble-driven acoustic robots",
+      "povzetek_sl": "arXiv:2612.25162v1 Announce Type: new \nAbstract: Small-scale acoustic robots can be actuated remotely through bubbles embedded in their surface. However, increasing the number of bubbles does not necessarily increase the total force. Here, we investigate how the geometry surrounding the bubbles and their collective response within bubble arrays govern force generation and scaling. We show that adding confining rails and partial shells around the bubble openings breaks the symmetry of the local acoustic field and bubble oscillations. This symmetry breaking redirects the bubble-driven fluid motion and generates a directional force. As the arrays grow, however, the bubbles no longer respond independently. Their oscillations depend on how the acoustic wave reaches the array and on interactions with neighboring bubbles. These effects can suppress bubble oscillations and reduce the additional force gained by adding more bubbles. We find that the total force can instead be described by the collective oscillation of all bubbles in the array together with the bubble size. This relation captures the force across different array geometries and acoustic boundary conditions over more than four",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Geometry and collective bubble response govern force generation in bubble-driven acoustic robots",
+          "url": "https://arxiv.org/abs/2612.25162"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-toward-low-altitude-electromagnetic-embodied-intelligence-an",
+      "date": "2026-12-17",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "Toward Low-Altitude Electromagnetic Embodied Intelligence:An Ultra-Broad-Spectrum World Action Modeling Framework",
+      "povzetek_sl": "arXiv:2612.25164v1 Announce Type: new \nAbstract: Emerging low-altitude demands are driving networks from connectivity infrastructure toward task-oriented embodied intelligent systems. As heterogeneous electromagnetic capabilities converge on unmanned aerial vehicle (UAV) platforms, the coordinated use of ultra-broad-spectrum (UBS) information provides new opportunities for robust environmental cognition and task-oriented action. However, heterogeneous observations, dynamic observability, and task requirements remain insufficiently connected within a unified predictive process. To address this issue, we propose a UBS world action modeling (WAM) framework for low-altitude electromagnetic embodied intelligence. The framework maintains a persistent cross-spectrum world state from heterogeneous electromagnetic observations, predicts how candidate electromagnetic and spatial actions affect future environments and observations, and generates task-driven multi-UAV actions through a unified prediction-action closed loop. The case study shows that UBS complementarity improves task robustness under individual observation degradation, while UBS-WAM further outperforms current-state-driven and",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Toward Low-Altitude Electromagnetic Embodied Intelligence:An Ultra-Broad-Spectrum World Action Modeling Framework",
+          "url": "https://arxiv.org/abs/2612.25164"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-amplified-a-modular-toolchain-for-evaluating-deliberative-pl",
+      "date": "2026-12-17",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "AMPLIFIED: A Modular Toolchain for Evaluating Deliberative Planning and Verifiable Execution in Robotics",
+      "povzetek_sl": "arXiv:2612.25167v1 Announce Type: new \nAbstract: The wide catalogue of planners enables mission-planning solutions to be tailored to assumptions made on the environment and user needs. However, in robotics, the execution of plans and policies created by these planners is not always straightforward, because autonomous robots deployed in open and dynamic environments undergo fluctuating environmental conditions, partial information, and uncertain execution times. On top of bare engineering issues, planner integration and usability requires reliable and verifiable execution frameworks. We propose AMPLIFIED, a complete toolchain to plan and execute in complex environments, with the goal to assess the quality of the integrated solution. AMPLIFIED is modular, thereby allowing the integration of community-made elements, from the decisional layer to low-level controllers. Building upon an antipoaching scenario, we illustrate how AMPLIFIED can be used to qualitatively evaluate different planners and the executability of their solutions. The complete open-source code is available as a dockerized environment for reproducibility and easy deployment, with results updated as new use-cases, plann",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "AMPLIFIED: A Modular Toolchain for Evaluating Deliberative Planning and Verifiable Execution in Robotics",
+          "url": "https://arxiv.org/abs/2612.25167"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-17-ad-hoc-protocols-with-code-as-policy-for-decentralized-multi",
+      "date": "2026-12-17",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "Ad hoc Protocols with Code-as-Policy for Decentralized Multi-Robot Control",
+      "povzetek_sl": "arXiv:2612.25186v1 Announce Type: new \nAbstract: Robots deployed in the wild will often need to collaborate with robots they have never encountered before. Successful coordination may require going beyond high-level planning to establishing coupled low-level control to overcome partial observability, information asymmetry, or heterogeneity, all while staying safe and robust to asynchronous and dynamic deployment conditions. To address this, we present Protocols with Code-as-Policy (P-CaP). P-CaP enables robots to develop and deploy ad hoc communication protocols according to task demands, achieving coordinated control while remaining fully decentralized. Each robot relies on an LLM that first negotiates the message schema and content with its peers in natural language. Then, each robot implements its side of the agreed protocol directly in its control code. Once deployed, policies and protocols run inside each individual robot's control loop, decoupled from the LLM, which keeps reasoning, renegotiating, and redeploying code as the task unfolds. We evaluate P-CaP on four asynchronous coordination tasks that involve private information and complementary sensing under partial observab",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Ad hoc Protocols with Code-as-Policy for Decentralized Multi-Robot Control",
+          "url": "https://arxiv.org/abs/2612.25186"
+        }
+      ]
+    }
+  ]
+}
