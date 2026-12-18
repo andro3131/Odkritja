@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-18",
+  "naslov_dneva": "Surovi zadetki (brez sintaze)",
+  "recap": null,
+  "kartice": [
+    {
+      "id": "2026-12-18-a-probability-anchored-method-for-second-stage-adjudication-",
+      "date": "2026-12-18",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
+      "povzetek_sl": "arXiv:2612.27260v1 Announce Type: new \nAbstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirements limit assessment depth in duplicate screening, so false positives and missed duplicates remain. Objective: To evaluate whether probability-anchored, context-sensitive adjudication improves precision after duplicate screening and assess its effects on recall. Methods: vigiTwin uses structured report data, contextual database frequencies and optional large language model extraction of demographic and source-context information. Subsequent classification is deterministic, assessing first non-independence, then same-case identity. In VigiBase, the WHO global database of adverse event reports, precision was assessed using 50 human-labelled pairs flagged by vigiMatch, and recall in three held-out duplicate reference sets: FDA Gold (n=29), FDA Silver (n=84) and MHRA (n=100). Structured Case-Level Examination assessed method behaviour and reference-label uncertainty. Results: Adjudication increased observed precision from 78% (39/50; 95% CI 65-87%) to 90% (36/40; 77-96%), excluding 7 of 11 nomi",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorit",
+          "url": "https://arxiv.org/abs/2612.27260"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-reliable-activation-steering-under-sampling",
+      "date": "2026-12-18",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Reliable Activation Steering under Sampling",
+      "povzetek_sl": "arXiv:2612.27282v1 Announce Type: new \nAbstract: Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabilistic nature of language models, prior work typically derives steering interventions from static data and evaluates them on a single response per prompt. Such evaluations can conceal tail risks, as even rare failures can affect many users at deployment scale. In this work, we evaluate six steering methods and find that they are unreliable under repeated sampling, and that increasing steering strength degrades free-form answer quality without eliminating these failures. To address this, we use reinforcement learning on sampled responses to jointly optimize a steering direction and a small MLP that adjusts steering strength at each token, while preserving model behavior on benign inputs. Compared with the most reliable prior methods, our method increases the probability that eight independently sampled responses to the same prompt all succeed from 30.1% to 85.6% for refusal removal and from 64.8% to 81.0% for honesty on MASK. Our findings highlight the importance of evaluating steering under repeat",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Reliable Activation Steering under Sampling",
+          "url": "https://arxiv.org/abs/2612.27282"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-from-assistants-to-coworkers-ai-agents-in-the-enterprise",
+      "date": "2026-12-18",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "From Assistants to Coworkers: AI Agents in the Enterprise",
+      "povzetek_sl": "arXiv:2612.27320v1 Announce Type: new \nAbstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as models. We define an enterprise agent as an agent that pursues partly specified goals, observes or acts on an organization's records, systems, members, or outside parties, and works under authority granted by people in the organization. The definition separates three dimensions that are often conflated under the word \"autonomy\": what the agent can do (capability), what it may commit the organization to (authority), and how much work is assigned to it (delegation). Enterprise readiness then depends on whether the capability an agent has shown supports the authority it is granted and the work it is assigned. We propose a framework for analyzing how enterprise agents, including those in current commercial products, are built, connected to company systems, coordinated, evaluated, and governed. The evidence points to three limits on what can be concluded. Better task performance does not by itself ensure that an agent knows when not to act, exercises sound contextual judgment, or recover",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "From Assistants to Coworkers: AI Agents in the Enterprise",
+          "url": "https://arxiv.org/abs/2612.27320"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-agent-arena-large-scale-randomized-controlled-trials-for-ai-",
+      "date": "2026-12-18",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
+      "povzetek_sl": "arXiv:2612.27331v1 Announce Type: new \nAbstract: How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challenging, in part because of the interactive and subjective nature of agentic work and the rapidly evolving landscape of AI agents. To answer them, we follow gold-standard practices in experimental science and conduct a large-scale, longitudinal randomized controlled trial of AI agents in the course of real work. We conducted the trial on Agent Arena, a platform we built that randomly assigns AI agents to users performing real tasks and tracks outcomes ranging from task completion to user satisfaction. To analyze the data, we develop factorial regression methods to estimate the causal effects of individual agent components---such as the model and the harness---on these outcomes. Among other findings, we show that a greater share of knowledge work tasks are successfully completed by AI, and that competitive pressure erodes the pricing power of AI labs by commoditizing frontier performance within 2--6 months of a model's release. We also find that China leads the US by more than 4 months on op",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
+          "url": "https://arxiv.org/abs/2612.27331"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-experience-is-not-evidence-toward-evidence-governed-memory-f",
+      "date": "2026-12-18",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
+      "povzetek_sl": "arXiv:2612.27408v1 Announce Type: new \nAbstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters to persist beyond the cases that produced them. Yet experience is not evidence, and a case-derived lesson does not earn authority to guide subsequent patients merely because it can be stored or retrieved. We therefore propose EviMem (Empirically Informed Experience Memory), a framework for moving self-evolving clinical diagnostic agents toward evidence-governed memory by separating case-level experience formation from cross-patient reuse qualification. After completing each diagnosis, the agent reflects on the patient's clinical trajectory and organizes the resulting case-derived experience into candidate memories. Each candidate is evaluated by comparing diagnostic outcomes with and without the memory across patient-disjoint eligible cases. Candidates with sufficient empirical support enter the Active memory bank. At inference, only applicable Active memories may guide diagnostic inquiry, while the final diagnosis remains grounded in current-patient observations. On",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
+          "url": "https://arxiv.org/abs/2612.27408"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-adaptive-human-oversight-for-targeting-a-dynamic-state-varia",
+      "date": "2026-12-18",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
+      "povzetek_sl": "arXiv:2612.27429v1 Announce Type: new \nAbstract: AI-enabled targeting can shift delay from nomination to human validation and authorization. This paper models commander/target-release-authority attention as a limited resource in a time-sensitive targeting simulation motivated by systems such as Palantir's Maven Smart System. An oversight policy selects approval, guidance, escalation, deferral, or execution within delegated limits. Human-in-the-Loop (HITL), Human-on-the-Loop (HOTL), and Human-out-of-the-Loop (HOOTL) are represented as policies in one environment with explicit intent and delegated authority. Phase 1 uses 100 paired scenarios in each cell of a 4x2x2x2 factorial. Adaptive Oversight exceeds HITL return by 3.90 (paired 95% interval [3.56, 4.25]), captures 2.83 more value, uses 10.49 fewer busy steps, and records no unauthorized silent Engages. HOTL and HOOTL capture more raw value but produce about 48 and 53 unauthorized actions per 100 eligible Engages. Phase 2 compares four linear ablations over 10 seeds. Imitation-supported policies retain zero unauthorized actions; REINFORCE is unstable and loses 12.23 return relative to Adaptive. Phase 3 evaluates 10 logistic attent",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Adaptive Human Oversight for Targeting: A Dynamic State Variable Framework",
+          "url": "https://arxiv.org/abs/2612.27429"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-the-cost-of-freezing-the-logging-policy-in-finite-alphabet-p",
+      "date": "2026-12-18",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation",
+      "povzetek_sl": "arXiv:2612.27533v1 Announce Type: new \nAbstract: A policy that minimizes variance with complete records can be arbitrarily costly to use when only a short tag survives until the reward arrives. We determine how many tag symbols suffice to estimate a policy value difference without bias in finite Markov decision processes with known dynamics and complete, pooled outcomes. Matching worst-case bounds separate the cost of precision from an additional cost that grows doubly logarithmically with the largest absolute score. A small change in sampling removes the latter cost. In a two-step family with b rare branches, the optimal full-record policy requires exactly 2b + 3 symbols at relative variance tolerance 1/64. Redistributing at most 1/512 of the occupancy mass achieves the global minimum of five. Across 130 numerical comparisons, redesign reduced worst-case variance by a median of 3.19% at four symbols and saved one bit in seven cases at that tolerance. In a replay of 64,000 randomized email assignments, eight labels instead of 24 cut packed tag storage by 40% at 2.30% higher worst-case variance. At matched precision with an eight-byte key, the modeled saving was 0.67%.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation",
+          "url": "https://arxiv.org/abs/2612.27533"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-acumen-optimizing-package-specific-agentic-skills",
+      "date": "2026-12-18",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "acumen: optimizing package-specific agentic skills",
+      "povzetek_sl": "arXiv:2612.27552v1 Announce Type: new \nAbstract: General-purpose coding agents can use written instructions (agent skills) to acquire package-specific knowledge without modifying model parameters. It remains unclear whether most available skills improve agent performance on relevant tasks or whether agents even decide to load them. Here, we introduce acumen, a framework for developing and optimizing package-specific skills through iterative, quantitative evaluation across agent models. acumen measures task success, skill loading, and execution cost on curated tasks and iteratively refines instructions using feedback from agent failures, optionally supported by wiki-style long-term memory. The best-performing version is selected using validation tasks, evaluated on held-out test instances, and can be distributed with the package. We applied acumen to decoupler, a Python package for enrichment analysis of omics data. We generated and optimized skills independently using Claude Fable 5.1 and GPT-6 Astra, and evaluated them across seven agent models from Anthropic and OpenAI. Skills generated from the codebase with a single prompt, without further optimization, provided no significant",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "acumen: optimizing package-specific agentic skills",
+          "url": "https://arxiv.org/abs/2612.27552"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-offline-abstract-world-model-for-autonomous-racing-from-lida",
+      "date": "2026-12-18",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "Offline Abstract World Model for Autonomous Racing from LiDAR",
+      "povzetek_sl": "arXiv:2612.27239v1 Announce Type: new \nAbstract: Autonomous racing remains challenging due to the difficulty of generalizing learned driving policies to unseen tracks. Conventional approaches often rely on explicit state estimation, which can introduce computational overhead and sensitivity to estimation errors. Although deep reinforcement learning (RL) has shown promising results in autonomous racing, particularly in F1TENTH, online training requires extensive environment interactions and can lead to collisions and vehicle damage. Offline learning offers an alternative by reducing the need for online experimentation. Recent advances in world models have demonstrated their potential for model-based planning and control in robotics. Inspired by recent developments in offline world modeling, this work investigates the application of Online Planning with Offline Skill Models (OPOSM) to autonomous racing. The OPOSM framework is adapted to F1TENTH by modifying its planning procedure and relying exclusively on LiDAR observations, without requiring explicit state estimates. During inference, the learned world model is used to evaluate candidate skill sequences, while the Cross-Entropy Met",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Offline Abstract World Model for Autonomous Racing from LiDAR",
+          "url": "https://arxiv.org/abs/2612.27239"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-online-predictive-coding-for-adaptive-shape-control-of-soft-",
+      "date": "2026-12-18",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "Online Predictive Coding for Adaptive Shape Control of Soft Robots",
+      "povzetek_sl": "arXiv:2612.27250v1 Announce Type: new \nAbstract: Soft robots are well suited to tasks requiring adaptability and safe interaction, but their compliance introduces nonlinear effects that make modeling difficult. Therefore, they are typically controlled with data-driven methods trained offline on fixed data. Prior work has proposed online learning mechanisms to improve controllers without retraining the policy. Inspired by theories of adaptive behavior in biological systems, where prediction-error minimization can be cast as a free-energy-minimizing process, we propose the Predictive Coding Recurrent Neural Network with known Inputs (PC-RNN-I), a bio-inspired online learner that refines its predictions through repeated inference steps and precision learning. We demonstrate it on shape control with a cable-driven soft arm, showing that naively closing the loop around a learned recurrent policy degrades tracking below the open-loop policy itself, a failure not observed for the feedforward policies previously corrected this way, whereas an adaptive reference correction driven by online learners recovers and improves it without an additional offline training dataset. Furthermore, we benc",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Online Predictive Coding for Adaptive Shape Control of Soft Robots",
+          "url": "https://arxiv.org/abs/2612.27250"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-anchornav-long-horizon-3d-game-navigation-with-persistent-me",
+      "date": "2026-12-18",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "AnchorNav: Long-Horizon 3D Game Navigation with Persistent Memory and Waypoint-Conditioned Control",
+      "povzetek_sl": "arXiv:2612.27251v1 Announce Type: new \nAbstract: Recent advances in multimodal agents have steadily improved autonomous game-playing, yet reliable long-range navigation in photorealistic 3D games remains challenging due to open terrain, extended horizons, and the absence of privileged localization. Here we present AnchorNav, a Vision-Language-Navigation framework built around two complementary anchors: a local visual anchor for grounding route-level decisions into short-horizon actions, and a persistent global anchor for maintaining spatial consistency over time. The local anchor projects the next navigation target into the current view as a 2D waypoint, which guides a waypoint-conditioned visuomotor controller together with the language instruction. The global anchor is provided by a persistent topological memory, where visual place recognition periodically re-anchors visual odometry to previously established locations. In photorealistic 3D games, AnchorNav effectively completes long-horizon navigation and remains competitive on RxR under the VLN-CE protocol. A demonstration website is available at https://tencent.github.io/AnchorNavPage/.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "AnchorNav: Long-Horizon 3D Game Navigation with Persistent Memory and Waypoint-Conditioned Control",
+          "url": "https://arxiv.org/abs/2612.27251"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-18-amortizing-both-levels-of-hierarchical-jepa-planning-with-le",
+      "date": "2026-12-18",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "Amortizing Both Levels of Hierarchical JEPA Planning with Learned Macro-Action Proposals and Action Decoders",
+      "povzetek_sl": "arXiv:2612.27272v1 Announce Type: new \nAbstract: Two-level H-JEPA (Zhang et al., 2026) learns a separate latent space per level and pla ns via top-down gradient-based MPC. However, iterative gradient search at both levels is slow (25 s/task on an H200 GPU for Push-T s42, 68% in level-2 search) and can explo it world-model errors. To our knowledge (literature checked Oct 2026), prior hierarchi cal amortization replaces only upper-level subgoal generation on shared-latent models while keeping low-level gradient search, and neither a low-level action decoder nor du al-level amortization has been tested on H-JEPA. We amortize both levels of a frozen t wo-level H-JEPA model with two residual MLPs trained offline on the training split wit hout environment interaction: (1) an upper proposal network (~10.1 M parameters) mappi ng start/goal level-2 latents and horizon to 32 macro-action plans, scored with a shif ted warm-start plan by the planner's exact level-2 cost (0 gradient steps); and (2) a lower action decoder (~9.5 M parameters) mapping level-1/2 latents, subgoal, and macro -action to 16 primitive-action plans scored by the exact level-1 cost. Both are traine d via relaxed winner-ta",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Amortizing Both Levels of Hierarchical JEPA Planning with Learned Macro-Action Proposals and Action Decoders",
+          "url": "https://arxiv.org/abs/2612.27272"
+        }
+      ]
+    }
+  ]
+}
