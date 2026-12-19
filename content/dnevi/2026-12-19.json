@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-19",
+  "naslov_dneva": "Surovi zadetki (brez sintaze)",
+  "recap": null,
+  "kartice": [
+    {
+      "id": "2026-12-19-is-spatial-attention-rhythmic-no-evidence-for-behavioral-osc",
+      "date": "2026-12-19",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "Is spatial attention rhythmic? No evidence for behavioral oscillations in sensitivity, criterion, or response time",
+      "povzetek_sl": "The question of how spatial attention is distributed over time has long been of interest in cognitive psychology and neuroscience. In contrast to the traditional notion that spatial attention is sustained over time at a relevant location, recent studies have observed theta (3-8 Hz) rhythmic fluctuations in attentional performance, suggesting that spatial attention rhythmically samples prioritized and de-prioritized locations. However, rhythmic theories of attention have been met with some controversy due to unsuccessful replications, an inconsistent array of conditions, behavioral measures, and frequency ranges over which attentional rhythms do or do not manifest, and ongoing debate about the appropriate statistical approach to quantifying behavioral rhythmicity. Here we tested for behavioral rhythms in a standard spatial cueing paradigm in two separate experiments (n=30 each) using signal detection measures to tease apart potential effects of sensitivity or criterion with a large trial count (1,600-1,800 trials per participant). We observed replicable effects of attention on task performance (sensitivity and response time) in both experiments, but found no significant rhythmicity",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Is spatial attention rhythmic? No evidence for behavioral oscillations in sensitivity, criterion, or response time",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773770v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-higher-order-information-in-brain-functional-connectivity-an",
+      "date": "2026-12-19",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "Higher-order information in brain functional connectivity and its association with cognitive state and adolescent development.",
+      "povzetek_sl": "Understanding how the structure of brain activity changes during adolescence promises to provide key insights into the emergence of complex cognition. While considerable work in computational and cognitive neuroscience has gone into modeling these changes, existing approaches based on functional connectivity networks and manifold learning fail to capture the structure of higher-order, multipartite interactions between sets of three or more brain regions (known as ``synergistic\" information). We hypothesized that adolescent development would be associated with changes in the distribution of synergistic information over the cortex, and that states of rest and task would show differential expression of synergistic interactions. Using a simulated annealing analysis to find maximally synergistic collections of brain regions, and applying it to the Adolescent Brain Cognitive Development Study (ABCD Study) fMRI data, we explored how synergistic information changed over time and in different cognitive states. We find that adolescent development is associated with global changes in the distribution of synergistic information during both rest and task: from ages 9 to 16, the intensity of syn",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Higher-order information in brain functional connectivity and its association with cognitive state and adolescent develo",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774242v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-saltenpep-sandwich-strategy-based-expression-and-systems-bio",
+      "date": "2026-12-19",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "SaltEnPep: Sandwich Strategy-based Expression and Systems Biology-guided Evaluation of Saltiness-Enhancing Peptides",
+      "povzetek_sl": "Excess dietary sodium remains a major contributor to hypertension, cardiovascular disease, and renal dysfunction, yet reformulation is difficult because salt simultaneously governs taste, preservation, texture, and processing performance. Saltiness-enhancing peptides could preserve perceived salt intensity at lower sodium concentrations, but conventional recovery from protein hydrolysates requires multiple purification steps, whereas direct recombinant expression of short peptides is limited by degradation, translational stress, and potential truncation during purification. We developed SaltEnPep, an integrated synthetic biology and process-engineering platform for producing defined saltiness-enhancing peptides in Escherichia coli. Two reported peptides, Pep_1 (EDEGEQPRPF) and Pep_2 (NQITKPNDVY), and a tandem fusion, Pep_3 (EDEGEQPRPFNQITKPNDVY), were embedded between Sce VMA1 and Mxe GyrA intein modules carrying chitin-binding domains, creating a dual-intein sandwich architecture designed for affinity purification and tagless peptide release. Molecular validation by NdeI/XhoI restriction analysis and Sanger sequencing of the full expression cassettes confirmed the expected inserts",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "SaltEnPep: Sandwich Strategy-based Expression and Systems Biology-guided Evaluation of Saltiness-Enhancing Peptides",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774123v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-deepgenefinder-a-fast-accurate-gene-caller-for-prokaryotes-a",
+      "date": "2026-12-19",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "DeepGeneFinder: a fast, accurate gene caller for prokaryotes and metagenomes",
+      "povzetek_sl": "Identifying protein-coding genes in DNA is a key step in analyzing prokaryotic genomes and metagenomes. As sequencing expands, accurate, high-throughput gene prediction becomes increasingly important. We present DeepGeneFinder, a gene caller based on a compact neural network. It uses only short windows around each start codon and shares upstream features across overlapping candidates. Across 100 held-out bacterial genomes, it predicted start sites of curated Swiss-Prot proteins more accurately than Prodigal and GeneMarkS-2. It also achieved the highest accuracy on starts mapped experimentally in Escherichia coli. On the CAMI II metagenomic benchmark, F1 reached 0.876, versus 0.861 for MetaGeneMark-2 and 0.846 for metagenomic Prodigal. DeepGeneFinder's throughput was 3.7 and 76.3 times that of Prodigal and MetaGeneMark-2, respectively. A faster variant, with accuracy comparable to MetaGeneMark-2, reached 341 Mbp per second, 24 times that of Prodigal. Although trained only on bacteria, the model generalized to archaea. DeepGeneFinder enables accurate annotation and re-annotation of large prokaryotic genome and metagenome collections on a single laptop GPU.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "DeepGeneFinder: a fast, accurate gene caller for prokaryotes and metagenomes",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773494v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-rapid-and-robust-pairwise-genome-alignment-with-high-sensiti",
+      "date": "2026-12-19",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "Rapid and robust pairwise genome alignment with high sensitivity",
+      "povzetek_sl": "Pairwise whole-genome alignments are fundamental for comparative genomics, but generating sensitive, high-quality alignments at scale remains computationally demanding. Here, we present hspZ, a GPU engine for the seed-and-filter stage of LASTZ. Through several algorithmic improvements, including more efficient seed indexing and a two-stage ungapped extension procedure, hspZ increases GPU utilization and reduces computational overhead, identifying high-scoring segment pairs 50-times faster than KegAlign. We integrate hspZ into make_lastz_chains, a containerized Nextflow pipeline that automates high-quality pairwise genome alignment generation. The pipeline combines sensitive alignment parameters with methods that provide robustness to incompletely-masked repeats, improve alignment specificity, and recover additional repeat-overlapping alignments. We show that make_lastz_chains increases alignment coverage across 92 mammalian genomes, with median gains of 1.58% in exons and 3.17% genome-wide, and enables alignments of diverse eukaryotes, including genomes as large as 82 Gb. Finally, we demonstrate its scalability by generating 7,661 pairwise alignments against eight vertebrate T2T re",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Rapid and robust pairwise genome alignment with high sensitivity",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.12.773488v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-iterfold-v0-8-accurate-biomolecular-interaction-prediction-f",
+      "date": "2026-12-19",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "IterFold-v0.8: Accurate Biomolecular Interaction Prediction for Protein Design and Virtual Cell Modeling",
+      "povzetek_sl": "Protein design and the assembly of cellular machines both depend on the geometry of binding interfaces, yet predicting this geometry accurately from sequence remains challenging. Here we introduce IterFold-v0.8, a biomolecular structure predictor that achieves a top-ranked success rate of 77.4% on the FoldBench antibody-antigen benchmark (DockQ [&ge;] 0.23), compared with 75.6% for IsoDDE and 70.0% for OpenDDE. IterFold-v0.8 predicts 43.1% of interfaces with high accuracy (DockQ [&ge;] 0.80), substantially outperforming the other leading models evaluated at this threshold. We used these more accurate interface predictions to guide the de novo design of single-domain antibodies (VHHs) against four challenging human G protein-coupled receptors (GPCR), achieving a first-round hit rate of 56.0% (65 of 116 designs). Binding hit rates were approximately 6 times the published Chai-2 rate for CXCR4 and 20 times that for CXCR6, which lacked an experimental structure at the time of design. Large protein assemblies translate molecular interactions into cellular behavior by coordinating the activities of their constituent proteins in space and time. We therefore extended IterFold-v0.8 to recon",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "IterFold-v0.8: Accurate Biomolecular Interaction Prediction for Protein Design and Virtual Cell Modeling",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.12.769985v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-epigenetic-attenuation-and-tuning-of-gene-expression-on-the-",
+      "date": "2026-12-19",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "Epigenetic attenuation and tuning of gene expression on the human inactive X chromosome",
+      "povzetek_sl": "In human somatic cells, Chr X exists in two epigenetically distinct states: Xa (active) and Xi (inactive). While hundreds of Xa-expressed genes are silenced on Xi, 60 or more genes are expressed there, but at reduced levels compared with Xa. Seeking mechanistic explanations for these lower levels, we characterized Xa and Xi chromatin quantitatively, at high resolution, using our linear modeling/sex chromosome aneuploidy (LM/SCA) platform. We tracked the activating mark H3K4me3, the repressive mark H3K27me3, and the boundary element CTCF. On Xi, H3K4me3 and CTCF marked the promoters of Xi-expressed but not Xi-silent genes, and among Xi-expressed genes the level of promoter H3K4me3 correlated with the strength of Xi expression. Nonetheless, H3K4me3 and CTCF were consistently lower at Xi-expressed promoters compared to the same promoters on Xa. Conversely, H3K27me3 was systemically elevated on Xi compared to Xa, even at Xi-expressed genes. Unlike Xi, the chromatin profile of Xa closely resembled those of autosomes. Taken together, our findings reveal that activating and repressive chromatin modifications are engaged in attenuating Xi gene expression systemically and tuning its level g",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Epigenetic attenuation and tuning of gene expression on the human inactive X chromosome",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.774638v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-helicase-assisted-crispr-editing-of-a-giant-dinoflagellate-g",
+      "date": "2026-12-19",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "Helicase-assisted CRISPR editing of a giant dinoflagellate genome establishes sxtA4 as required for saxitoxin synthesis",
+      "povzetek_sl": "Reverse genetics is now routine across the eukaryotic tree, yet many lineages remain untouched. Dinoflagellates are among the largest of these gaps. They are keystone marine primary producers, coral endosymbionts, and the agents of most toxic algal blooms, but their giant genomes, permanently condensed nucleosome-poor chromosomes, and extensive gene duplication have defeated every attempt at targeted editing, even as CRISPR became standard in co-occurring diatoms and green algae. Here we show that the limiting barrier is physical access to the target inside the dinoflagellate nucleus. Editing of the approximately 56-Gb genome in the bloom-forming, saxitoxin-producing dinoflagellate Alexandrium catenella occurred only when Cas12a ribonucleoproteins (RNPs) were co-delivered with the DNA helicase UvrD directly into individual nuclei by nanoscale microinjection. Neither cytosolic delivery nor nuclear delivery without UvrD yielded a detectable edit across a 240-fold range of RNP concentration, although viable cells were recovered under every condition. Under permissive conditions we disrupted sxtA4, present in more than 100 genomic copies, and recovered clonal lineages with background-c",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Helicase-assisted CRISPR editing of a giant dinoflagellate genome establishes sxtA4 as required for saxitoxin synthesis",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.13.773625v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-author-correction-mitofusin-2-tethers-endoplasmic-reticulum-",
+      "date": "2026-12-19",
+      "teme": [
+        "medicina",
+        "fizika"
+      ],
+      "naslov": "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
+      "povzetek_sl": "Nature, Published online: 18 December 2026; doi:10.1038/s41586-026-11216-w Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Author Correction: Mitofusin 2 tethers endoplasmic reticulum to mitochondria",
+          "url": "https://www.nature.com/articles/s41586-026-11216-w"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-magical-leaves-and-dug-up-poetry-books-in-brief",
+      "date": "2026-12-19",
+      "teme": [
+        "medicina",
+        "fizika"
+      ],
+      "naslov": "Magical leaves and dug-up poetry: Books in brief",
+      "povzetek_sl": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04046-3 Andrew Robinson reviews five of the best science picks.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Magical leaves and dug-up poetry: Books in brief",
+          "url": "https://www.nature.com/articles/d41586-026-04046-3"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-author-correction-fractional-high-chern-insulator-in-twisted",
+      "date": "2026-12-19",
+      "teme": [
+        "medicina",
+        "fizika"
+      ],
+      "naslov": "Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
+      "povzetek_sl": "Nature, Published online: 18 December 2026; doi:10.1038/s41586-026-11410-w Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Author Correction: Fractional high-Chern insulator in twisted rhombohedral graphene",
+          "url": "https://www.nature.com/articles/s41586-026-11410-w"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-19-briefing-chat-what-s-in-store-for-ai-in-2027",
+      "date": "2026-12-19",
+      "teme": [
+        "medicina",
+        "fizika"
+      ],
+      "naslov": "Briefing Chat: What's in store for AI in 2027?",
+      "povzetek_sl": "Nature, Published online: 18 December 2026; doi:10.1038/d41586-026-04172-y We hear what scientists at the NeurIPS AI conference think the next year holds.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Briefing Chat: What's in store for AI in 2027?",
+          "url": "https://www.nature.com/articles/d41586-026-04172-y"
+        }
+      ]
+    }
+  ]
+}
