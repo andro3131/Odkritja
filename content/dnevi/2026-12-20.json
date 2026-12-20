@@ -1,0 +1,260 @@
+{
+  "date": "2026-12-20",
+  "naslov_dneva": "Surovi zadetki (brez sintaze)",
+  "recap": "Tedenski recap watchlista:\nZapadle napovedi: Starship Flight 14 poleti najkasneje 30. 9. 2026 (NET 15. 9. drži kot tla, ne ko; TCMV 6. 10. 2026 ne bo dal FSD Supervised za vseh 27 držav (premalo prebivalstva",
+  "kartice": [
+    {
+      "id": "2026-12-20-eeg-microstate-development-in-early-childhood-tracks-the-spa",
+      "date": "2026-12-20",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "EEG Microstate Development in Early Childhood Tracks the Spatial Reorganization of a Maturing Brain Rhythm",
+      "povzetek_sl": "EEG microstates, brief periods of quasi-stable scalp topography, are increasingly used to study brain development, but whether their development reflects maturing brain states or the maturing EEG spectrum is unknown. We examined microstates in 1,875 children from the YOUth Cohort Study, recorded during social and nonsocial passive viewing at three visits (mean ages 5.4 months, 10.3 months and 3.6 years). Five maps appeared at every age in full-sample templates, and four replicated across independent halves of the sample at every age. Split-half replication at matched sample sizes also identified an infant-specific map at 5 months and a seventh map at 3 years. The Infant map declined after 10 months, three maps increased toward 3 years, all maps shortened with age, and social viewing reduced the Infant map, especially in infancy. These effects were robust and occurred within children. Meanwhile, the dominant rhythm accelerated from 6.1 to 8.7 Hz. Surrogate data preserving only each recording's multichannel cross-spectrum reproduced the microstate measures and almost all their development, and in simulations, the test detected discrete switching of about 7.5% of the signal in the med",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "EEG Microstate Development in Early Childhood Tracks the Spatial Reorganization of a Maturing Brain Rhythm",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775182v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-aging-reshapes-brain-variability-gradients-and-their-cogniti",
+      "date": "2026-12-20",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "Aging Reshapes Brain Variability Gradients and Their Cognitive-Health Implications in 36,861 Adults",
+      "povzetek_sl": "The brain's capacity to flexibly adapt to environmental demands is critical for survival but is highly susceptible to aging. Here, we analyzed resting-state fMRI data from 36,861 participants aged 44-82 years from the UK Biobank to characterize age-related changes in brain connectivity variability using time-varying functional connectivity analysis. We identified two distinct aging-related patterns: increased sensorimotor connectivity fluctuations (Vpos, positively correlated with age) and decreased frontoparietal flexibility (Vneg, negatively correlated with age). Vpos was associated with cortical atrophy, inflammation, fatigue, depression and physical illnesses. In contrast, higher Vneg was linked to better cognitive performance, higher frontoparietal myelination, and a healthier physiological state, suggesting preserved frontoparietal flexibility as a hallmark of successful aging. Genome-wide association and plasma proteomic analyses implicated an intergenic chromosome 2q14.1 locus near PAX8 (rs62158168, P = 2.14e-11) and circulating prokineticin 1 (PROK1, P = 4.35e-6) in Vpos. In prospective survival analyses (median follow-up 4.34 years), higher Vpos predicted incident anxiety",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Aging Reshapes Brain Variability Gradients and Their Cognitive-Health Implications in 36,861 Adults",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775136v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-when-graphs-become-maps-evidence-for-spatial-biases-in-relat",
+      "date": "2026-12-20",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "When graphs become maps: Evidence for spatial biases in relational inference",
+      "povzetek_sl": "Relational memory may be organized as a graph, capturing only patterns of connectivity; or as a map, embedding items in a continuous and low-dimensional Euclidean space. Because these formats support distinct inferences and predict different forms of generalization and error, we ask whether they coexist in human memory and whether spatial structure shapes non-spatial, graph-based reasoning implicitly. Across two behavioral experiments, we show that reasoning about path lengths in a learned graph is systematically biased by the two-dimensional layout space from which it was learned even though space was irrelevant and---in approximately half of the trials---detrimental to task performance. In the first experiment, this bias emerged despite random rotations of the graph layout during learning trials, which preserved  pairwise spatial distances while preventing a stable reference frame. In the second experiment, the bias persisted even when spatial layouts varied randomly across trials preventing any consistent spatial input. Both experiments further suggested that the spatial structure was subject-specific to a considerable extent. These findings demonstrate that spatial representati",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "When graphs become maps: Evidence for spatial biases in relational inference",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.775198v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-phylogeny-and-diversification-of-cranes-gruiformes-gruidae-b",
+      "date": "2026-12-20",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "Phylogeny and Diversification of Cranes (Gruiformes: Gruidae) Based on Whole Genome Markers",
+      "povzetek_sl": "Cranes (Gruidae) are a globally distributed family of large birds associated primarily with wetlands and open habitats. Although relationships within Gruidae have been studied using mitochondrial genomes, the placement of several major lineages within Gruinae has remained difficult to resolve. Here, we use ultraconserved element (UCE) data from all 15 extant crane species and two outgroups to estimate a nuclear phylogeny, infer divergence times, and reconstruct the broad biogeographic history of cranes. Most analyses recovered a strongly supported topology that agreed with the mitochondrial phylogeny in recovering the \"Pacific Rim\" clade (the Brolga, Sandhill, White-naped, and Sarus Cranes) but differed in the placement of the Anthropoides species group (the Blue, Demoiselle, and Wattled Cranes). In our nuclear topology, the Anthropoides species group was sister to the Pacific Rim clade rather than to the Americana species group. Concordance analyses indicate substantial gene-tree discordance along the gruine backbone, consistent with rapid early diversification and incomplete lineage sorting. Divergence-time estimation the split between Balearicinae and Gruinae near 21 Ma, and the",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Phylogeny and Diversification of Cranes (Gruiformes: Gruidae) Based on Whole Genome Markers",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.773036v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-tidytracks-an-expressive-and-efficient-grammar-for-reproduci",
+      "date": "2026-12-20",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "tidytracks: An expressive and efficient grammar for reproducible animal-tracking analyses",
+      "povzetek_sl": "1. Modern biologging technologies generate large, high-resolution animal-movement datasets, but routine preprocessing and exploratory analysis commonly require switching between several R packages with different data structures, obscuring analytical decisions and increasing opportunities for error. 2. We present tidytracks, an R package that provides an expressive, tidyverse-friendly grammar for processing, analysing, and visualising animal-tracking data. Built on move2 objects and the sf spatial framework, tidytracks stores spatiotemporal events together with linked track-level metadata, and organises operations according to whether they act on events, tracks, or complete tracking datasets. 3. We describe the package philosophy and demonstrate its application including data cleaning and preprocessing, summarising, mapping, and animating tracks, and estimating home-ranges. tidytracks verbs compose naturally with dplyr and ggplot2, allowing complete workflows to be expressed as readable pipelines. Functions are optimised for performance, allowing fast exploration of large datasets. 4. By joining a stable data representation to a coherent grammar of functions, tidytracks makes the st",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "tidytracks: An expressive and efficient grammar for reproducible animal-tracking analyses",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.18.774525v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-a-developmental-transcriptomic-atlas-of-a-paper-wasp-reveals",
+      "date": "2026-12-20",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "A developmental transcriptomic atlas of a paper wasp reveals when, where, and in which sex odorant receptors are expressed",
+      "povzetek_sl": "Paper wasps are models for social behavior, communication, and cognition, but the temporal and spatial dynamics of their gene expression are largely undescribed. Here, we leverage a developmental transcriptomic atlas of Polistes fuscatus, spanning first-instar larvae to adult gynes and males across multiple body segments, to explore patterns of gene expression across development. Genes annotated only as uncharacterized proteins were more tissue- and stage-specific than annotated genes and were over-represented among genes upregulated during metamorphosis, indicating that functional annotation is least complete for this developmental period. As a contrast to uncharacterized genes discovered through automated annotation, we examined when, where, and in which sex the manually-annotated odorant receptor is expressed. Given the importance of this gene family for mediating many behaviors in social insects, substantial work has focused on OR evolution and less on its expression patterns. Larvae expressed few ORs, suggesting limited olfactory capabilities. Most ORs and the co-receptor Orco sharply increase expression just before the pupal molt. OR expression was primarily restricted to the",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "A developmental transcriptomic atlas of a paper wasp reveals when, where, and in which sex odorant receptors are express",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.16.774538v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-icow-enables-an-atlas-of-genome-scale-metabolic-models-acros",
+      "date": "2026-12-20",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "iCow enables an atlas of genome-scale metabolic models across bovine tissues and cell types",
+      "povzetek_sl": "Improving nutrient use in cattle requires understanding the metabolic capabilities of individual tissues. Here, we present iCow, a curated genome-scale reconstruction of Bos taurus metabolism that integrates genomic evidence with mammalian biochemical knowledge. We refined the reconstruction to support essential cellular functions and integrated it with transcriptomic data to generate an atlas of 60 tissue and cell models. These models preserve their assigned functions and share a core of metabolic genes, while differing in retained pathway content across tissue contexts. Together, iCow and its atlas provide a framework for investigating tissue-associated metabolic dependencies and developing testable hypotheses about how nutrient availability and genetic perturbations could affect bovine metabolism.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "iCow enables an atlas of genome-scale metabolic models across bovine tissues and cell types",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.15.774350v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-evolutionary-diversification-of-the-phycoerythrin-i-associat",
+      "date": "2026-12-20",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "Evolutionary diversification of the phycoerythrin-I-associated linker facilitates cyanobacterial light adaptation",
+      "povzetek_sl": "Cyanobacteria of the Synechococcus/Cyanobium lineage, known as cluster 5, are significant contributors to primary production across diverse aquatic environments. Their worldwide distribution is thought to be facilitated by variation in the composition of the light-harvesting phycobiliproteins that form rod structures of phycobilisomes (PBSs). The phycobiliproteins, such as phycocyanin (PC) and phycoerythrin-I (PE-I), are known to be connected by their respective specific linker proteins. However, we previously found that cpeC, which encodes a PE-I-associated linker, is expressed in cluster 5 cyanobacteria whose PBS rods lack PE-I, suggesting a role of CpeC beyond its conventional association with PE-I. Here, we show that, in cluster 5, CpeC acquired the ability to connect PC, which absorbs red light. Comparative genomic analysis of 168 strains indicated that, throughout cluster 5, cpeC was retained whereas genes encoding a canonical PC-associated linker were absent. Characterization of PBS isolated from Cyanobium sp. NIES-981 demonstrated that CpeC proteins were actually incorporated into PBS with rods consisting solely of PC. The PC-connecting CpeC arose from gene duplication in t",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Evolutionary diversification of the phycoerythrin-I-associated linker facilitates cyanobacterial light adaptation",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.17.775045v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-100-years-of-attenborough-a-festive-song-by-i-nature-i",
+      "date": "2026-12-20",
+      "teme": [
+        "medicina",
+        "fizika"
+      ],
+      "naslov": "100 Years of Attenborough: a festive song by <i>Nature</i>",
+      "povzetek_sl": "Nature, Published online: 19 December 2026; doi:10.1038/d41586-026-04164-y To celebrate the 100th birthday of David Attenborough, this science song showcases the many things that have been named after the naturalist.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "100 Years of Attenborough: a festive song by <i>Nature</i>",
+          "url": "https://www.nature.com/articles/d41586-026-04164-y"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-apod-2026-december-20-solstice-a-year-of-california-sunsets",
+      "date": "2026-12-20",
+      "teme": [
+        "spacex"
+      ],
+      "naslov": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+      "povzetek_sl": "APOD Science APOD APOD: 2026 December 20 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Solstice: A Year [&#8230;]",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-apod-2026-december-19-pinhole-panorama-solargraph",
+      "date": "2026-12-20",
+      "teme": [
+        "spacex"
+      ],
+      "naslov": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+      "povzetek_sl": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. originalannotated Pinhole Panorama [&#8230;]",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-tilt-wing-test-rig-test-1-twtr1-performance-data",
+      "date": "2026-12-20",
+      "teme": [
+        "spacex"
+      ],
+      "naslov": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+      "povzetek_sl": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due [&#8230;]",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+          "url": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/"
+        }
+      ]
+    }
+  ]
+}
