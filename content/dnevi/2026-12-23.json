@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-23",
+  "naslov_dneva": "Surovi zadetki (brez sintaze)",
+  "recap": null,
+  "kartice": [
+    {
+      "id": "2026-12-23-artificial-intelligence-in-wargaming-and-the-future-of-opera",
+      "date": "2026-12-23",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
+      "povzetek_sl": "arXiv:2612.35591v1 Announce Type: new \nAbstract: The automation of course of action development is well advanced. The automation of the wargame that tests those options against a thinking enemy is less discussed, and this article argues that it is the more consequential half, because of the recent advances the intelligent adversary is the one that matters most to a planner today. A language model can take in doctrine, intelligence reporting and commander's intent as plain text, then act within a wargame as an opposing force whose behaviour reflects the doctrinal character of the force it has read, with each move linked to the clause the model cites. Two further advances make this practical. Geospatial reasoning grounds a plan in real terrain rather than an abstract grid, and a two-level command structure lets a senior commander set the intent while junior commanders plan for individual units. The article reviews these developments, identifies the operational weaknesses that benchmarking exposes, and uses an internal testbed to show how doctrinal input shapes the AI commander that emerges. Nothing above platoon level has been run.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
+          "url": "https://arxiv.org/abs/2612.35591"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-copack-agents-zero-swap-memory-reclamation-and-phase-aware-k",
+      "date": "2026-12-23",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
+      "povzetek_sl": "arXiv:2612.35695v1 Announce Type: new \nAbstract: Running dozens or hundreds of stateful AI agents alongside a local open-weights LLM on a single tight-RAM Linux host exposes three concrete bottlenecks in stock Linux and stock vLLM 0.35.0. First, Linux swap keeps idle microVMs alive as host processes; inside a strict 5.0 GiB cgroup v2 cap, even 32 GiB of NVMe swap hits OOM at N=905 calibrated VMs. Second, vLLM's LRU offload policy ignores agent lifecycle state. Third, vLLM's static priority queue never re-ages waiting requests, allowing continuous streams of short turns to starve long-context Turn-0 agents. We present CoPack-Agents (v0.0.1), an open-source Linux prototype that coordinates zero-swap sandbox reclamation, tiered KV eviction, request scheduling, and shared NVMe I/O. Under memory pressure, CoPack-Agents merges only dirty 4 KiB guest pages into a sparse NVMe delta file and exits the idle VM process completely. A quantized ETA eviction policy (auto_belady) uses observed queue-wait and tool-duration EWMAs, while Virtual Finish Time (VFT) deadlines bound arrival cut-in. Because GCP L4 instances lack nested /dev/kvm, we evaluate Firecracker KVM density and live NVIDIA L4 GPU",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
+          "url": "https://arxiv.org/abs/2612.35695"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-hermes-a-pre-trained-foundation-model-for-intraday-forecasti",
+      "date": "2026-12-23",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "HERMES: A Pre-trained Foundation Model for Intraday Forecasting",
+      "povzetek_sl": "arXiv:2612.35709v1 Announce Type: new \nAbstract: Forecasts of intraday volatility and volume are central to trade execution and risk control, and one-minute bars are the most widely available data for such forecasts. At the same time, the price levels, volatility and volume of different stocks differ by orders of magnitude and their statistical properties change over time, which commonly leads to stock-specific or task-specific models. In this paper, we introduce HERMES, a Transformer encoder pre-trained on 22.5 years of one-minute bars of the 500 most traded US stocks. It uses a scale-free input window representation and a daily context token, which allow a single model to serve nearly 2,000 stocks without stock-specific calibration, and learns quantiles of path functionals (the highest high, the lowest low, the close, the volume and the realized volatility) over horizons of 5 to 60 minutes. In our experiments on intraday volatility and volume forecasting over a chronologically held-out 17-month period, we show that fine-tuned HERMES is better than its competition on next-hour forecasts, and it has the lowest error among the supervised methods on rest-of-day forecasts.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "HERMES: A Pre-trained Foundation Model for Intraday Forecasting",
+          "url": "https://arxiv.org/abs/2612.35709"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-three-arm-evaluation-of-the-cliniatlas-agentic-harness-on-th",
+      "date": "2026-12-23",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark",
+      "povzetek_sl": "arXiv:2612.35713v1 Announce Type: new Abstract: Structured clinical harnesses are a promising way to improve large language model reliability in medicine, as standalone completions frequently omit safety boundaries, accept flawed premises, or lack verifiable citations. We evaluated the nested three-arm progression of the CliniAtlas agentic harness across all 525 HealthBench Professional cases and four model backbones (DeepSeek V4.1 Flash, Gemini 3.8 Flash, Qwen4-35B-A3B, and Inkling-2-Mini). Each model ran as a standalone Base Model (Alone), with the foundational Harness Policy Layer (Rules), and within the Full CliniAtlas Harness (Pipeline), which adds adaptive routing, live multi-source medical retrieval, conditional structured review, and citation validation. All 525 cases were graded once per arm using Amazon Bedrock Claude Sonnet 5.5 (low reasoning), with a random 20% sample ($n = 105$) independently re-graded by GPT-5.4. Pooled length-adjusted scores increased monotonically from 45.0% (Alone) to 57.6% (Rules; $+12.7$ percentage points [pp], $p < 0.0001$) and 60.7% (Pipeline; $+3.0$ pp over Rules, $p = 0.0127$; $+15.7$ pp cumulative, $p < 0.0001$), with 75% of the total gain d",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark",
+          "url": "https://arxiv.org/abs/2612.35713"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-finmas-evaluating-indirect-prompt-injection-in-financial-mul",
+      "date": "2026-12-23",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
+      "povzetek_sl": "arXiv:2612.35728v1 Announce Type: new \nAbstract: LLM agents are increasingly deployed as teams, in which some agents read untrusted external data while more privileged agents take consequential actions. We ask how this division of labor changes a system's exposure to indirect prompt injection, where an attacker hides an instruction in the data an agent reads. We introduce FinMAS, a financial multi-agent-system security benchmark: 57 realistic agent tasks across five areas of finance, each paired with injection attacks and scored by a deterministic change in environment state. Every task runs over a single agent and three multi-agent topologies. To explain its results rather than only compare configurations, we factor attack success into reach, whether the injected instruction arrives at the privileged agent, and obedience, whether the agent then acts on it. Moving to a delegated team changes both: it lowers reach but raises obedience, because a relayed instruction arrives as a trusted colleague's request rather than as external data. On Claude Sonnet 4 this raises attack success from 36% to 73%. The obedience rise holds for two of the three models from different vendors (the third",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
+          "url": "https://arxiv.org/abs/2612.35728"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-towards-a-broad-view-on-meaningful-data-context-for-agentic-",
+      "date": "2026-12-23",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Towards a Broad View on Meaningful Data Context for Agentic AI",
+      "povzetek_sl": "arXiv:2612.35735v1 Announce Type: new \nAbstract: Large Language Models have introduced powerful capabilities for developing AI agents that are able to reason and operate autonomously. However, they also come with non-deterministic, unpredictable and hallucinatory behavior and do not have knowledge of the specific data sources or of other characteristics of the organizational setting. This study introduces a broad perspective on meaningful data-related context that grounds AI agents in the setting they operate in. The theoretical view features three levels of data context, namely 1) raw data, 2) metadata and prepped data, and 3) contextualized data. In addition, three context management patterns are introduced, i.e. the top-down, bottom-up and self-managed patterns.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Towards a Broad View on Meaningful Data Context for Agentic AI",
+          "url": "https://arxiv.org/abs/2612.35735"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-does-quantum-advantage-survive-classical-baseline-tuning-ecg",
+      "date": "2026-12-23",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Does Quantum Advantage Survive Classical Baseline Tuning? ECG and Collider Anomaly Detection",
+      "povzetek_sl": "arXiv:2612.35740v1 Announce Type: new \nAbstract: Quantum kernels are sometimes reported to outperform classical methods, but some comparisons rely on untuned classical baselines or random data splits. We test this claim on ECG and Collider anomaly detection. A convolutional autoencoder compresses each heartbeat into a latent vector, an eight-qubit feature map embeds it, and the resulting fidelity kernel is used in a one-class support vector machine trained on normal beats only. We use the MIT-BIH and PTB-XL databases with patient-disjoint training, validation and test sets. The hyperparameters of every detector are chosen on the validation patients, using their labelled anomalies. Following the default setting of the released code of Belis et al., the test patients are then scored once, after an earlier exploratory run, on a balanced sample of 720 events in five folds, for five repeats with different random-number-generator (RNG) seeds. On MIT-BIH the best quantum kernel reaches an AUC of 0.821 (95% CI 0.728 to 0.898). This is not distinguishable from the best-tuned classical kernel (difference-0.003, CI-0.038 to 0.034). We detect no effect of entangling gates on either dataset, al",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Does Quantum Advantage Survive Classical Baseline Tuning? ECG and Collider Anomaly Detection",
+          "url": "https://arxiv.org/abs/2612.35740"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-demandkv-learned-sparse-attention-with-tiered-kv-caching-for",
+      "date": "2026-12-23",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving",
+      "povzetek_sl": "arXiv:2612.35756v1 Announce Type: new \nAbstract: Multi-turn LLM applications such as coding agents, tool-use workflows, and document assistants accumulate large key-value (KV) caches that routinely overflow GPU HBM. Offloading full KV histories to host DRAM provides ample capacity, but dense attention stalls on much slower PCIe links. Sparse attention can decouple active BF16 KV residency and PCIe traffic from context length, yet existing sparse methods lose accuracy on real multi-turn, coding, and agent tasks. We present DemandKV, a serving system that unites learned sparse attention on frozen weights with demand-paged host-GPU KV caching. DemandKV retains the complete KV history in host DRAM and keeps only a compact 68 B per-KV-head routing index per token in GPU HBM (6.6%-13.3% of BF16 KV). To preserve full accuracy without fine-tuning the model, the router models token meaning apart from relative position, allocates larger budgets to sensitive layers, and restores unselected background tokens using a running value mean. As adjacent decode steps reuse most active tokens, a small HBM hot cache serves most reads locally; GPU kernels fetch the few missed pages directly from host DR",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving",
+          "url": "https://arxiv.org/abs/2612.35756"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-scaling-reinforcement-learning-in-world-models-for-generalis",
+      "date": "2026-12-23",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "Scaling Reinforcement Learning in World Models for Generalist Embodied Agents",
+      "povzetek_sl": "arXiv:2612.35592v1 Announce Type: new \nAbstract: We investigate whether scaling reinforcement learning (RL) in a world model improves robot policy generalization to unseen real-world tasks. We begin by fine-tuning Omni, a pretrained unified multimodal model, on egocentric human video, UMI recordings, and real-robot trajectories to predict multi-view observations from visual histories and robot actions for closed-loop rollouts on novel tasks. To supply diverse training tasks at scale, we build an agent-driven task construction pipeline that grounds manipulation tasks in recorded robot videos, expands initial-scene diversity through image editing, and validates candidates via world-model rollouts. Across this task pool, our model-based RL system collects parallel rollouts in the world model and optimizes a vision-language-action (VLA) policy with PPO using feedback from a VLM reward model. Scaling from 16 to 64, 256, and 1,024 tasks with 16,384 initial scenes yields consistent gains on 228 unseen real-robot tasks, raising success from 41.58% before RL to 70.70%. Beyond higher success rates, RL improves instruction following and accelerates execution, making the VLA a more reliable lo",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Scaling Reinforcement Learning in World Models for Generalist Embodied Agents",
+          "url": "https://arxiv.org/abs/2612.35592"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-reactive-control-for-discrete-action-vision-language-navigat",
+      "date": "2026-12-23",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "Reactive Control for Discrete Action Vision-Language Navigation: Bridging CoT-VLN Planners and Safe Execution",
+      "povzetek_sl": "arXiv:2612.35640v1 Announce Type: new \nAbstract: Discrete vision-language navigation systems face a critical planning-execution gap as planners predict action chunks while agents execute commands step-by-step, unable to respond to obstacles appearing during execution. This problem is amplified in modern Chain-of-Thought Vision-Language Navigation (VLN) systems where inference takes several seconds. We address this with a hierarchical architecture that inserts a learned low-level controller between a frozen Vision-Language Model (VLM) planner (FantasyVLN) and the Habitat simulator. The controller operates at every action step, receiving depth observations and VLM commands, deciding whether to execute, override, or hold position. Our compact CNN policy (144K parameters) trains with Proximal Policy Optimisation (PPO) using offline replay that pre-records VLM sequences, eliminating inference overhead for single-GPU training. The reward combines intent-following, intent-miss penalty, collision penalty, and proximity shaping. On Habitat Matterport 3D (HM3D) minival across 100 episodes, our controller achieves 22% collision-free navigation with 99% task completion and 86.6% VLM intent rat",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Reactive Control for Discrete Action Vision-Language Navigation: Bridging CoT-VLN Planners and Safe Execution",
+          "url": "https://arxiv.org/abs/2612.35640"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-continuous-force-torque-sensor-bias-estimation-integrated-wi",
+      "date": "2026-12-23",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "Continuous Force-Torque Sensor Bias Estimation Integrated With Payload Identification",
+      "povzetek_sl": "arXiv:2612.35689v1 Announce Type: new \nAbstract: Force-torque (FT) sensing is critical for precise, contact-rich robotic applications. Six-axis FT sensors are commonly attached to the wrist of robot manipulators to measure the external wrenches acting on the robot end-effector. However, FT sensors exhibit a bias that drifts over time due to thermal and mechanical stresses, among other factors. The bias is commonly modelled as a constant offset, although this assumption does not hold for long-duration tasks. We propose a framework that continuously estimates the FT sensor bias, its drift, and the payload inertial parameters from estimated sensor motion. We validate our framework in simulation and on real hardware, including two real robots and three FT data sources. Our experimental results demonstrate that the gripper and object inertial parameters can be identified simultaneously, with both the sensor kinematics estimator and the bias-payload estimator being essential for accurate identification. We provide open-source ROS 2 packages of our framework's implementation at http://tiny.cc/ft_unbias.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Continuous Force-Torque Sensor Bias Estimation Integrated With Payload Identification",
+          "url": "https://arxiv.org/abs/2612.35689"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-development-and-field-evaluation-of-a-single-antenna-rtk-gns",
+      "date": "2026-12-23",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "Development and Field Evaluation of a Single-Antenna RTK-GNSS Navigation System for an Over-the-Row UGV in Cotton Fields",
+      "povzetek_sl": "arXiv:2612.35759v1 Announce Type: new \nAbstract: Preharvest plastic contamination in cotton fields creates a need for autonomous ground vehicles capable of navigating crop rows and supporting robotic retrieval. This study developed and field-evaluated a single-antenna real-time kinematic global navigation satellite system (RTK-GNSS) navigation framework for a modified over-the-row unmanned ground vehicle (UGV). A controller combining cross-track error (XTE), the lateral deviation from the reference path, with proportional-derivative (PD) feedback, low-pass filtering (LPF), trajectory-derived heading feedback, steering constraints, and an adaptive-speed approach to predefined target positions (waypoints) was implemented. Straight-line guidance was evaluated on nominal 111 m reference paths at commanded speeds of 0.50, 0.75, and 1.00 m/s at Site A (gravel road) and Site B (cotton field). Waypoint navigation was evaluated at 4, 8, and 16 m spacing. The median absolute unfiltered (raw) XTE was 1.2 cm at Site A and 1.1 cm at Site B, with corresponding 95th-percentile errors of 5.5 and 3.5 cm, respectively. The mean radial waypoint acceptance distances, measured from the UGV position whe",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Development and Field Evaluation of a Single-Antenna RTK-GNSS Navigation System for an Over-the-Row UGV in Cotton Fields",
+          "url": "https://arxiv.org/abs/2612.35759"
+        }
+      ]
+    }
+  ]
+}
