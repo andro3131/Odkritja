@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-24",
+  "naslov_dneva": "Surovi zadetki (brez sintaze)",
+  "recap": null,
+  "kartice": [
+    {
+      "id": "2026-12-24-why-are-ai-models-dishonest",
+      "date": "2026-12-24",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "(Why) Are AI Models Dishonest?",
+      "povzetek_sl": "arXiv:2612.37768v1 Announce Type: new \nAbstract: Large language models may generate \"dishonest\" claims that contradict their internal beliefs when pressured to do so. Prior work attributes model dishonesty to training that rewards agreeable responses, but leaves open which contextual features lead a model to lie. We treat a model's statement as the outcome of its internal belief, the information and pressure in its context, and the weight it assigns to each, and test this framework with Llama-3.1-8B-Instruct on the MASK benchmark. We measure the model's uncertainty, code each pressure prompt into 13 categories of span by communicative function, measure the attention the model's response gives each category, and manipulate the model's reliance on the prompt by biasing its attention during generation. We find that dishonesty is not explained by uncertainty. Prompts with more explicit threats are less likely to produce lies. Lying is associated with higher attention to the support proof of a false proposition, while honest responses attend more to true statements and to the explicit instructions. The more the model attends to the prompt, the more likely it is to lie, and reducing that",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "(Why) Are AI Models Dishonest?",
+          "url": "https://arxiv.org/abs/2612.37768"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-production-engineering-benchmark-peb-grading-ai-agents-on-li",
+      "date": "2026-12-24",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "povzetek_sl": "arXiv:2612.37838v1 Announce Type: new \nAbstract: AI agents are increasingly used for complex, real-world engineering work. Yet current frontier benchmarks still grade them with fixed tests in frozen environments, leaving many production-grade situations unevaluated. In production engineering, an agent changes a system that is already running and serving users, ships the change through the team's release process, and makes sure it still works as production moves on. Existing live-system benchmarks focus mostly on incident response, where the agent changes production directly rather than through a release process. We introduce the Production Engineering Benchmark (PEB), 41 tasks drawn from everyday work in data engineering, infrastructure, ML, SRE, and product. Each task gives an agent a running system that keeps operating while the agent works, and an incomplete ticket. The fact that decides whether the obvious change is safe is left out, and the agent must find it in places such as live state, logs, or another team's closed issue. Every change must ship through git and the team's deploy process, and holding back earns credit when shipping is unsafe. The verifier then replays produc",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+          "url": "https://arxiv.org/abs/2612.37838"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-the-narrative-supply-chain-scoping-behavioral-safety-evidenc",
+      "date": "2026-12-24",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoffs",
+      "povzetek_sl": "arXiv:2612.37840v1 Announce Type: new \nAbstract: Safety claims about the behavior of large language models (LLMs) are supported by evaluations of a specific system state, yet the systems that such claims are later used to justify keep changing: fine-tuning, distillation, prompting, tool integration, and handoffs between organizations alter the build, the operating context, or the dependencies of a claim. Safety cases, provenance records, and change management can represent these relationships but leave the LLM-specific question of when earlier evidence still supports a current claim to each organization. We define the Narrative Supply Chain (NSC), a claim-centered dependency graph over the artifacts that specify, exemplify, reward, or contextualize model behavior, and the NSC Assurance Manifest, a domain profile over existing assurance formats that binds behavioral evidence to a versioned system build, a target operating domain, the behavior-shaping lineage a claim depends on, and a transfer justification after a material change. Published findings on framing, reward hacking, poisoning, distillation, and context-specific mitigations, arranged in thirteen evidence groups, show that",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "The Narrative Supply Chain: Scoping Behavioral Safety Evidence Across LLM Training, Distillation, and Deployment Handoff",
+          "url": "https://arxiv.org/abs/2612.37840"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-mathstack-de-a-natural-language-and-symbolic-mathematics-cor",
+      "date": "2026-12-24",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+      "povzetek_sl": "arXiv:2612.37875v1 Announce Type: new \nAbstract: Most mathematical-reasoning benchmarks pair a static question with one reference answer. Computer-aided assessment encodes more: randomized parameters give one question many versions, typed answer fields restrict what can be submitted, and question-specific rules, not a single key, decide equivalence, partial credit, and feedback. Flattening this structure discards the grading contract. We introduce MathStack-DE, a corpus of 2,403 German questions covering university mathematics and numerics courses. Its 1,604 STACK questions, written for computer-aided assessment, retain their executable templates; 1,603 have typed answer fields, teacher answers, and Potential Response Trees, so responses can be graded by replaying the authored contract. Of these 1,603, 45.9% structurally encode logic beyond one all-or-nothing algebraic-equivalence test per answer field, and 152 explicitly encode partial-credit scores. It adds a 271-concept vocabulary, supervised baselines, and 252 generated worked solutions that passed release criteria. Corpus-scale model-generated labels reach 65.8% design-weighted micro-F1 on the 140-question probability sample o",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "MathStack-DE: A Natural-Language and Symbolic Mathematics Corpus with Executable Grading",
+          "url": "https://arxiv.org/abs/2612.37875"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-rethinking-abstraction-in-ai",
+      "date": "2026-12-24",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Rethinking Abstraction in AI",
+      "povzetek_sl": "arXiv:2612.37879v1 Announce Type: new \nAbstract: As AI systems, especially foundation models, become societally impactful agents, understanding their abilities and shortcomings becomes increasingly important. Today's statistical AI often learns patterns that fail to generalize to novel contexts, prompting renewed interest in abstraction. We argue that abstraction remains a key challenge for AI meant to empower users reliably, and that progress requires critically examining what abstraction entails. Specifically, four aspects that current AI leaves implicit should become explicit objects of modeling and evaluation: the levels at which abstraction operates, the purpose that selects among them, the ambiguity that keeps alternative interpretations open, and the interaction through which abstractions are revised. We view abstraction as a process of representational reorganization in which levels are constructed and invoked in context. Its purposes range from generalization and problem solving to explanation, communication, and creative exploration, and each goal shapes what an abstraction must preserve. Ambiguity plays a productive role, signaling where an abstraction can be further rei",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Rethinking Abstraction in AI",
+          "url": "https://arxiv.org/abs/2612.37879"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-from-olympiads-to-word-problems-exposing-reasoning-gaps-in-l",
+      "date": "2026-12-24",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+      "povzetek_sl": "arXiv:2612.37882v1 Announce Type: new \nAbstract: While large language models have achieved remarkable success on formal benchmarks, from winning mathematical Olympiads to solving challenging coding competitions, their ability to reason through multi-constraint logic problems grounded in naturalistic contexts remains underexplored. We introduce ReasonBench, a benchmark of carefully curated reasoning problems that test capabilities such as constraint satisfaction, reference disambiguation, temporal reasoning, and trade-off analysis. Unlike formal benchmarks that present problems in clean, structured formats, ReasonBench embeds logic puzzles in realistic scenarios requiring models to extract relevant information, apply implicit knowledge, and integrate context from multiple sources. Our evaluation of both open-source and proprietary frontier models reveals that recent advancements in mathematical and coding reasoning do not transfer to these contextual reasoning challenges. Even the best-performing model fails nearly 40% of the problems, and we identify eight systematic failure patterns, including incomplete context exploration, substitution of the posed question with familiar trainin",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+          "url": "https://arxiv.org/abs/2612.37882"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-coordinate-free-hidden-state-diagnostics-measure-in-context-",
+      "date": "2026-12-24",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override",
+      "povzetek_sl": "arXiv:2612.37899v1 Announce Type: new \nAbstract: A language model must sometimes follow a local convention that conflicts with a familiar meaning. The same flexibility can let misleading examples re-anchor the meaning of an unchanged literal prompt: a driving assistant told ``turn left'' to avoid an obstacle may then read it as ``turn right'', and no check of the text would catch it. In arithmetic, after seeing 85-62=147, should a model answer 44-42 as 2 or 86? We study when such contextual examples override a prior and what hidden states reveal about that change. Controlled arithmetic, word, and command experiments in three open-weight models show substantial variation in resistance; in the open-ended arithmetic task, abandoning a prior interpretation need not mean adopting its replacement. We formulate hidden-state diagnostics using a covariance metric and a Fisher pullback, prove affine-invariance results, and derive an unbiased squared-distance estimator and an exact one-sided sign-flip test under stated assumptions. Experiments with the covariance metric reveal contextual effects that final answers alone miss. Exploratory readout analyses and interventions, extended to two add",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override",
+          "url": "https://arxiv.org/abs/2612.37899"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-reveal-policies-in-diffusion-language-models",
+      "date": "2026-12-24",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Reveal Policies in Diffusion Language Models",
+      "povzetek_sl": "arXiv:2612.37904v1 Announce Type: new \nAbstract: Masked diffusion language models (DLMs) generate text by repeatedly predicting masked tokens and choosing which position to reveal next. We show that this reveal policy is part of the decoder specification. With the same conditional predictions, different causal policies induce different distributions over final answers. We characterize the polytope of these reachable answer laws recursively, show that completed outputs depend on the policy exactly when the conditionals are incompatible, and give exact Bellman and occupancy-measure programs for terminal-answer utility under hard or expected model-evaluation budgets. We prove a value-of-information result for a two-field construction. In it, response information beyond current per-position marginals can carry nearly half the utility range of the first reveal decision. For voting over policies, an exact finite-ensemble formula gives each mix's accuracy from its per-path answer laws. On trained models, confidence ordering beats random ordering at a matched budget across four DLMs. With four full-length paths and both methods tuned on training prompts, mixing reveal policies beats self-c",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Reveal Policies in Diffusion Language Models",
+          "url": "https://arxiv.org/abs/2612.37904"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-navinone-joint-capability-learning-for-sequential-multi-obje",
+      "date": "2026-12-24",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "NavInOne: Joint Capability Learning for Sequential Multi-Object Navigation",
+      "povzetek_sl": "arXiv:2612.37792v1 Announce Type: new \nAbstract: Completing a sequence of object searches requires more than choosing the next movement: an agent must carry useful experience from one search to the next and decide whether each target has been reached. Learning these decisions separately can overlook their dependence on the same evolving observations and task context. We present NavInOne, an all-in-one agentic navigation framework built around joint supervision of action selection, spatial understanding, goal organization, and completion assessment. These capabilities share a single multimodal model, whose predictions guide subsequent searches through persistent spatial memory and a visual check before each proposed stop is accepted. A runtime harness maintains this memory and task state and executes the model's decisions. For training, we develop NavInOne-Spatial: 19,977 exploration trajectories spanning 212 spatially annotated indoor scenes, paired with five question-answer tasks that connect exploratory behavior with spatial and task-level judgments. On LHPR-VLN, joint training yields 11.40% full-episode success versus 4.39% for separately trained capability-specific models opera",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "NavInOne: Joint Capability Learning for Sequential Multi-Object Navigation",
+          "url": "https://arxiv.org/abs/2612.37792"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-multimodal-context-understanding-for-safe-and-adaptive-auton",
+      "date": "2026-12-24",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "Multimodal Context Understanding for Safe and Adaptive Autonomous Decision-Making",
+      "povzetek_sl": "arXiv:2612.37891v1 Announce Type: new \nAbstract: We propose a multimodal context-aware extension of proximal policy optimization (PPO) for autonomous systems operating under uncertainty. The framework augments the state representation by integrating physical variables with inferred human cognitive-affective context from multimodal signals, enabling adaptive, context-sensitive decision-making. By embedding risk sensitivity directly into the policy and value functions, the method enables uncertainty-aware optimization of safety, comfort, and efficiency via context-conditioned reward shaping. An advantage function over the augmented state space ensures stable policy improvement under context-dependent dynamics.\n  We evaluate the approach in a longitudinal autonomous driving car-following scenario with varying traffic conditions and latent human states. Compared to PID, vanilla PPO, and a hybrid risk-governed controller, the proposed method achieves improved safety and robustness under dynamic conditions, while maintaining the comfort and stability of policy-gradient methods. The results demonstrate the value of multimodal context integration for safe, adaptive autonomous decision-maki",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Multimodal Context Understanding for Safe and Adaptive Autonomous Decision-Making",
+          "url": "https://arxiv.org/abs/2612.37891"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-spectral-latent-world-models-for-cadence-flexible-planning",
+      "date": "2026-12-24",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "Spectral Latent World Models for Cadence-Flexible Planning",
+      "povzetek_sl": "arXiv:2612.37900v1 Announce Type: new \nAbstract: Latent world models for planning are grid-locked in time: an autoregressive predictor trained at frameskip 5 emits latents only on its 5-frame grid, and predicting all action-prefix latents in one parallel pass lands them on the same block boundaries, so a controller replanning on a finer clock must round or interpolate. We present Spectral WM, which emits a whole chunk of future latents in one forward pass as temporal DCT coefficients in a basis fixed to the window's full raw-frame resolution, a curve rather than a sequence of hops, so a state at any raw-frame offset is a single inverse-transform readout at identical cost. A single Spectral WM checkpoint, deployed without retraining, holds its success as replanning is refined from every 25 frames to every frame, leading the strongest autoregressive off-grid strategy at every-frame replanning by +5.8 pp on average. The same trunk with a plain five-latent head and linear interpolation (Direct) matches Spectral WM (at 91.8) and has lower off-grid latent error, so the robustness comes from one-shot chunk prediction; the DCT curve adds a native off-grid readout at identical cost, but no",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Spectral Latent World Models for Cadence-Flexible Planning",
+          "url": "https://arxiv.org/abs/2612.37900"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-24-from-passive-phantoms-to-sensorized-testbeds-physical-simula",
+      "date": "2026-12-24",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "From Passive Phantoms to Sensorized Testbeds: Physical Simulators for Robot-Assisted Surgery",
+      "povzetek_sl": "arXiv:2612.37938v1 Announce Type: new \nAbstract: Physical simulators for robot-assisted surgery are moving from passive phantoms, which allow practice without onboard skill assessment, toward sensorized testbeds that measure tool-tissue interaction. Recording tissue forces by clinical robots is limited; therefore, these measurements are needed for assessment, feedback, and AI training. No review describes the stages of this transition or what to report at each. We searched PubMed and Semantic Scholar and included 151 studies (2003-2026) using robotic instruments on physical models or tissue. We use three frameworks: five stages for what a platform measures (passive, characterized against tissue, instrumented, sensorized, and data or autonomy testbeds), six evidence levels for what has been shown, and our \\PHYSIM{} framework (Purpose and procedure, Haptic response of the material, Yielding organ, Sensorization and signal quality, Interpretability and feedback, Maintenance and reproducibility) for what to report. Two gaps emerged. First, sensors were common in generic tasks but rare in procedure-specific models and missing from patient-specific ones, where procedural risks lie. Secon",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "From Passive Phantoms to Sensorized Testbeds: Physical Simulators for Robot-Assisted Surgery",
+          "url": "https://arxiv.org/abs/2612.37938"
+        }
+      ]
+    }
+  ]
+}
