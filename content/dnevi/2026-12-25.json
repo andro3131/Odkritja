@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-25",
+  "naslov_dneva": "Surovi zadetki (brez sintaze)",
+  "recap": null,
+  "kartice": [
+    {
+      "id": "2026-12-25-what-language-model-agents-can-infer-from-the-weights-of-dna",
+      "date": "2026-12-25",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+      "povzetek_sl": "arXiv:2612.39780v1 Announce Type: new \nAbstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contributed sequences, which task it learned and which motifs it recognises. We tested five large language models (LLMs), two frontier and three open-weight, in a Python sandbox that prohibited forward passes and Internet access. We scrambled each target's weights without changing its function and varied the information available to the agent. From weights alone, Opus 5.5 correctly ordered checkpoints in all 54 attempts and identified the type of edit in 69 of 72. Given eight unlabelled references, Opus 5.5 and Fable 5.2 always found both DNA models from the target's training clade but named the clade correctly in only 13 of 36 and 7 of 12 attempts, respectively. Across the five LLMs, clade accuracy rose from 6-50% with transformer blocks alone to 92-100% with one labelled reference per clade. Fable 5.2 recovered the sequence period of all ten models trained with period 5 or 7, and when provi",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
+          "url": "https://arxiv.org/abs/2612.39780"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-safe-automated-research",
+      "date": "2026-12-25",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Safe Automated Research",
+      "povzetek_sl": "arXiv:2612.39815v1 Announce Type: new \nAbstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems. The key insight is that solving this more immediate challenge enables us to multiply our research capacity by orders of magnitude, transforming our ability to address harder alignment problems. Through three complementary multi-agent approaches, we develop practical frameworks for ensuring automated researchers remain aligned with their intended purpose. First, we introduce Shaper, which demonstrates how less capable systems can influence more sophisticated ones through strategic interaction, achieving 45% higher collective rewards in complex environments. Second, we develop debate protocols that enable verification of AI-generated research outputs, allowing non-expert judges to achieve 88% accuracy in evaluating expert conclusions despite lacking domain knowledge. Finally, we create adapti",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Safe Automated Research",
+          "url": "https://arxiv.org/abs/2612.39815"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-design-and-analysis-of-nano-medical-foundation-models",
+      "date": "2026-12-25",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Design and Analysis of Nano Medical Foundation Models",
+      "povzetek_sl": "arXiv:2612.39824v1 Announce Type: new \nAbstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generation, architectural hyperparameter tuning, and a three-level evaluation methodology measuring training-set memorization, paraphrase generalization, and knowledge-based generalization. A synthetic dataset of approximately 318,000 samples was generated using Qwen3-14B as the teacher model, and hyperparameter tuning led to the selection of a 51.5-million-parameter architecture. Evaluated on a gold-standard dataset using ChatGPT-5, the proposed model correctly answered 38% of questions, compared to 13% achieved by BioGPT (347M parameters), demonstrating that a tailored small model can outperform a domain-specific model nearly seven times its size. Across all capability levels, English fluency and grammatical correctness consistently exceeded 90%. To demonstrate practical utility for local, low-resource inference, the model was deployed onto a ROBOTIS OP3 humanoid robot for on-device medical QA. Overall, the propos",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Design and Analysis of Nano Medical Foundation Models",
+          "url": "https://arxiv.org/abs/2612.39824"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-incremental-observation-opportunity-generation-for-rolling-s",
+      "date": "2026-12-25",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
+      "povzetek_sl": "arXiv:2612.39826v1 Announce Type: new \nAbstract: Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as automatic identification system (AIS) reports and imaging requests change. This letter develops dependency-aware incremental maintenance (DAIM) for geometric visibility windows and request-constrained execution envelopes. Pair-specific dependency signatures identify visibility states requiring recomputation, while compatible pairs reuse cached evaluations at shared absolute timestamps. Under consistent deterministic prediction, propagation, sampling, and refinement, DAIM produces the same opportunities as full recomputation within the discrete geometric model. Experiments using AIS-based orbital replay show that the batch observation-opportunity generator (DAIM-G) reduces runtime by 86.03\\%--97.78\\% relative to two adapted interpolation methods. With matched preprocessing, the complete DAIM pipeline reduces update runtime by 4.07\\% while maintaining identical candidate opportunities.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
+          "url": "https://arxiv.org/abs/2612.39826"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-can-scalability-laws-extrapolate-a-cross-domain-benchmark-of",
+      "date": "2026-12-25",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+      "povzetek_sl": "arXiv:2612.39836v1 Announce Type: new \nAbstract: Scalability laws appear under different names across disciplines, from Amdahl's law to interference models in swarm robotics. These traditions remain largely disconnected, particularly where an optimum is followed by declining performance. We ask whether data-driven selection of a functional form predicts this optimum beyond measured scales or merely describes the measured regime. We assemble, to our knowledge, the first cross-disciplinary benchmark of retrograde performance curves and one model-selection pipeline. Remarkably, three functional forms give near-best fits on all curves across ten fields. Yet no form is preferred on most curves. Before the observed optimum, selected fits often remain increasing beyond the fitting window. Letting their recommended sizes extend farther can increase performance loss. On this corpus, a close fit alone does not reliably predict the optimum. We release the corpus, function library, and pipeline as a reproducible foundation for mechanism-based universality classes that explain when, why, and how systems scale.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+          "url": "https://arxiv.org/abs/2612.39836"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-material-a-virtual-characterization-engineer-for-short-fiber",
+      "date": "2026-12-25",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+      "povzetek_sl": "arXiv:2612.39837v1 Announce Type: new \nAbstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can derive most of its agentic value from physics rather than from model scale, and we test this by presenting MateriAl, a virtual characterization engineer for short fiber-reinforced composites. MateriAl pairs a locally deployed mixture-of-experts language model with differentiable micromechanics surrogates, a staged physics-constrained inverse solver, and a Fisher Information Matrix-based identifiability analysis. The language model only selects tools and reports results, while all scientific inference is carried out by the physics layer. MateriAl takes in limited experimental data, estimates the missing microstructural and material properties, recommends the next best experiment, and stores every value with provenance metadata in a traceable material card, with no external API calls. Across forward and inverse benchmarks, MateriAl achieved 100 percent tool routing accuracy, with mean absolu",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+          "url": "https://arxiv.org/abs/2612.39837"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-bv-sala-savings-layer-verifiable-measurement-of-cost-savings",
+      "date": "2026-12-25",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
+      "povzetek_sl": "arXiv:2612.39856v1 Announce Type: new \nAbstract: Cost claims for large language model (LLM) applications require an explicit workload, cost basis and counterfactual. BV-SALA is an open-core SDK and gateway integrating established optimization mechanisms with usage accounting. We specify provider usage as disjoint billable categories, distinguish observed costs from reference-valued and estimated counterfactuals, and separate mechanism diagnostics from experimental attribution. Recomputing public September 2026 artifacts yields a pooled list-price cost reduction of 31.50% (percentile family bootstrap interval 25.74-36.75%) on gpt-4o-mini, and 75.08% (69.31-79.60%) on claude-sonnet-5. The corresponding equal-family means are 22.88% and 70.71%; these answer different questions. Approximately 41.08 percentage points of the Anthropic pooled result correspond to a descriptive net cache-pricing contrast, not an independently identified causal effect. Additional public November summaries report cost reductions from prefix reordering, response reuse and a model cascade; these are exploratory and do not establish quality non-inferiority. We identify explicit limits of line-based prefix reord",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
+          "url": "https://arxiv.org/abs/2612.39856"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-gram-graph-aware-relation-conditioned-multimodal-retrieval-f",
+      "date": "2026-12-25",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation",
+      "povzetek_sl": "arXiv:2612.39857v1 Announce Type: new \nAbstract: Prevailing dense retrievers for multimodal knowledge graphs apply fixed additive fusion to isolated triplets, ignoring two graph-specific signals: the candidate's relation, which dictates evidence modality, and its local topology, which disambiguates generic candidates. We present Graph-Aware Relation-Conditioned Multimodal Retrieval (GRAM), a training-free, parameter-free framework that injects these signals purely through score composition over frozen CLIP encoders. GRAM defines a modular design space in which retrieval can be enriched via Structural Context Verbalization (jointly encoding one-hop neighborhoods), arbitrated via Relation-Conditioned Cross-Modal Alignment (a query-relation affinity gate), and refined via Graph-Constrained Reranking (neighborhood consistency). A validation-selection protocol identifies the operative subset of these mechanisms for each graph. The design provably recovers static late fusion as a special case and degrades gracefully under missing modalities. On two benchmarks, the selected configuration improves NDCG@5 over the strongest baseline by up to 9.3% relative on MKG-RAG-Bench-G and 3.2% on a 31",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation",
+          "url": "https://arxiv.org/abs/2612.39857"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-ssparc-stable-streaming-parallel-text-to-motion-humanoid-rob",
+      "date": "2026-12-25",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller",
+      "povzetek_sl": "arXiv:2612.39819v1 Announce Type: new \nAbstract: Natural language offers an intuitive interface for controlling humanoid robots, yet real-world interaction demands more than executing isolated prompts: a robot must incorporate newly arriving instructions on the fly while concurrently coordinating independent actions across body parts. However, existing generator-tracker approaches still face two key limitations: kinematic motion generators struggle to jointly support streaming and multi-track composition directly in robot space without retargeting artifacts, while whole-body controllers often degrade on unfamiliar generated compositions and lack autonomous recovery from falls. We present Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller (SSPARC), a unified framework that translates online multi-track language timelines directly into physically executable whole-body humanoid motion. Our generator operates natively in humanoid motion space via a part-aware causal autoencoder and an interval-aware rectified-flow denoiser, refined with root-smoothness fine-tuning to suppress token-boundary discontinuities. To close the distribution gap between generated references and",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller",
+          "url": "https://arxiv.org/abs/2612.39819"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-decision-guided-adaptive-data-sampling-for-autonomous-drivin",
+      "date": "2026-12-25",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "Decision-Guided Adaptive Data Sampling for Autonomous Driving Model Training",
+      "povzetek_sl": "arXiv:2612.39849v1 Announce Type: new \nAbstract: Large-scale driving datasets are widely used to expose autonomous driving models to diverse scenes. However, real-world datasets often contains redundant scenes, creating biased distributions in which safety-critical scenarios are highly rare. This limits models' exposure to safety-relevant scenarios and degrades their performance on safety-critical scenarios. Moreover, the optimal balance between the long tail and common driving scenes cannot be determined in advance because it depends on the definition of rarity, training stability, and model characteristics. To address this problem, we propose a training framework that dynamically optimizes model experience through ontology-based data sampling. The ontology represents driving decisions and their causal factors, allowing scenes to be evaluated not only by model performance but also by driving-relevant events. Using this representation, the framework updates the training dataset according to the learning status of the models. Our experiments show that our method improves the data-efficiency of training and performance in rare driving scenarios.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Decision-Guided Adaptive Data Sampling for Autonomous Driving Model Training",
+          "url": "https://arxiv.org/abs/2612.39849"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-trustworthy-agentic-ai-for-high-fidelity-multidisciplinary-d",
+      "date": "2026-12-25",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "Trustworthy Agentic AI for High-fidelity Multidisciplinary Design Optimization of Aircraft",
+      "povzetek_sl": "arXiv:2612.39850v1 Announce Type: new \nAbstract: This paper proposes a trustworthy agentic AI framework that bounds agent behavior through four principles: narrowly scoped agents for specific design tasks, strictly constrained agent actions, robust review and correction mechanisms, and fully transparent and reproducible workflows. The proposed framework enables end-to-end agentic design workflows that are initiated by user prompts and autonomously execute geometry modification, mesh generation, numerical simulation, optimization, and post-processing. The agent achieves near-100\\% success rates in reproducibility and reliability tests, and its performance is insensitive to the LLM provider and version, with comparable reliability attained even by locally hosted LLMs. Other salient features include compatibility with remote computing environments, interactive visualization without transferring simulation data, extensibility to proprietary or in-house tools and applications, expert-guided design reasoning, and low LLM costs (only a few cents per task). The framework is demonstrated on a broad range of agent-automated analysis, design, and optimization tasks involving airfoils, wings,",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Trustworthy Agentic AI for High-fidelity Multidisciplinary Design Optimization of Aircraft",
+          "url": "https://arxiv.org/abs/2612.39850"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-25-a-robust-slam-system-enhanced-for-degenerate-motion-scenario",
+      "date": "2026-12-25",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "A Robust SLAM System Enhanced for Degenerate Motion Scenarios via Semantic Filtering and Bayesian Motion Consistency",
+      "povzetek_sl": "arXiv:2612.39860v1 Announce Type: new \nAbstract: Dynamic SLAM methods based on epipolar constraints provide a simple and efficient solution for distinguishing dynamic features. However, such constraints tend to fail under geometrically degenerate motion scenarios, such as pure rotation, long-range linear motion, or coplanar scene structures, leading to misclassification of dynamic features, trajectory drift, and inaccurate map reconstruction. To address these challenges, a parallel SLAM framework is proposed, integrating semantic guidance, degeneracy-aware dynamic feature discrimination, and robust keyframe selection to handle degenerate motions. Without requiring inertial measurements, the proposed method relies solely on visual information to enable dynamic feature removal, avoiding IMU drift. Specifically, a lightweight object detection module is introduced using the fast and compact YOLO-FASTEST model, enabling efficient semantic perception to provide prior information for dynamic point removal. Furthermore, a multi-frame Bayesian motion consistency criterion is proposed that jointly considers camera motion priors and observation residuals of feature points to enable dynamic fe",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "A Robust SLAM System Enhanced for Degenerate Motion Scenarios via Semantic Filtering and Bayesian Motion Consistency",
+          "url": "https://arxiv.org/abs/2612.39860"
+        }
+      ]
+    }
+  ]
+}
