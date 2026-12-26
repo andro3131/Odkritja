@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-26",
+  "naslov_dneva": "Surovi zadetki (brez sintaze)",
+  "recap": null,
+  "kartice": [
+    {
+      "id": "2026-12-26-sex-chromosome-variation-across-500-million-years-of-vertebr",
+      "date": "2026-12-26",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "Sex chromosome variation across 500 million years of vertebrate evolution",
+      "povzetek_sl": "Studying sex chromosomes offers a unique opportunity to investigate convergent evolution at deep timescales. As part of the Vertebrate Genome Project (VGP) Phase I, we validate assigned sex chromosomes across the dataset and identify 11 putatively novel sex chromosome systems. We show that the VGP dataset represents the largest set of sex chromosomes across [~]500 million years of evolution. We further show that the unique biology of sex chromosomes continue to make them consistently difficult to assemble and identify across vertebrates. Across these data, we find (1) although sex-shared (X/Z) chromosomes are typically larger than sex-limited (Y/W), the size ratio between the sex-shared and sex-limited chromosomes varies extensively across clades - likely driven by lineage-specific transposable element activity, (2) no evidence for previous observations of a correlation between repeat density and sex-limited chromosome size, (3) a refugium pattern of sex-specific transposable element activity in sauropsids and ray-finned fishes, and (4) the evolution of the pseudoautosomal regions in mammals and birds display unique evolutionary trajectories in gene and repeat content. Lastly, we i",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Sex chromosome variation across 500 million years of vertebrate evolution",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776442v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-cryptokoinomonas-orifelis-gen-nov-sp-nov-a-pigment-forming-b",
+      "date": "2026-12-26",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "Cryptokoinomonas orifelis gen. nov., sp. nov., a pigment-forming bacterium isolated from the oral cavity of a domestic cat",
+      "povzetek_sl": "A bacterial strain forming diffusible brown pigment was isolated from the oral cavity of a domestic cat. Designated HSC-16F19T, the strain was affiliated with the family Neisseriaceae, shared 97.41% or lower 16S rRNA gene sequence identity with characterized forms, and >99% identity with homologs from three feline oral microbiome taxa. HSC-16F19T is Gram-negative, non-motile, facultatively anaerobic, bacilli, with optimum growth at 0.5% NaCl, 37 {degrees}C and pH 7-8. Weak anaerobic growth occurs after 12 days. HSC-16F19T is oxidase and catalase-positive, capable of glucose fermentation, starch hydrolysis and nitrate reduction. The most common fatty acids are 18:1 {omega}7c, 16:0, and 16:1 {omega}7c; most abundant polar lipids are diphosphatidylglycerol, phosphatidylethanolamine and phosphatidylglycerol; predominant respiratory ubiquinone is Q-8, and most abundant polyamines are cadaverine, and putrescine. The HSC-16F19T genome is 2.65 Mbp, is predicted to have 2,608 genes, three CRISPR arrays, one plasmid, six provirus regions and a G + C content of 57.10%. It shares <24% digital DNA-DNA hybridization with Neisseriaceae type strains, plus a maximum of 75.43% average amino acid ide",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Cryptokoinomonas orifelis gen. nov., sp. nov., a pigment-forming bacterium isolated from the oral cavity of a domestic c",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776514v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-apod-2026-december-26-starry-night-by-jean-francois-millet",
+      "date": "2026-12-26",
+      "teme": [
+        "spacex"
+      ],
+      "naslov": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+      "povzetek_sl": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Starry Night by [&#8230;]",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-26-apod-2026-december-25-star-forming-region-s106-the-celestial",
+      "date": "2026-12-26",
+      "teme": [
+        "spacex"
+      ],
+      "naslov": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+      "povzetek_sl": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Star Forming Region [&#8230;]",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"
+        }
+      ]
+    }
+  ]
+}
