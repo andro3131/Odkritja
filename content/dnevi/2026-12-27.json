@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-27",
+  "naslov_dneva": "Surovi zadetki (brez sintaze)",
+  "recap": "Tedenski recap watchlista:\nZapadle napovedi: Starship Flight 14 poleti najkasneje 30. 9. 2026 (NET 15. 9. drži kot tla, ne ko; TCMV 6. 10. 2026 ne bo dal FSD Supervised za vseh 27 držav (premalo prebivalstva",
+  "kartice": [
+    {
+      "id": "2026-12-27-beyond-firing-rate-stable-and-flexible-organization-of-neuro",
+      "date": "2026-12-27",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "Beyond firing rate: stable and flexible organization of neuronal communities across the mouse brain",
+      "povzetek_sl": "How the brain keeps a stable functional organization while staying flexible to behavioural demands is unclear. Beyond what neurons are and encode, they can be grouped by the partners they fire with. We introduce temporal multiplex tracking to follow these functional communities over time, separately from firing-rate changes, in 942 electrophysiology sessions, mainly from mice. Communities were distinct from response tuning and shaped, but not defined, by anatomy, synaptic wiring and cell type. They partly persisted but drifted over tens of minutes. Communities reorganized reproducibly with running across brain regions, beyond changes in firing rate. Neurons differed in how firmly they kept their partners, and the most stable neurons carried the strongest behaviour-related signals. Within sessions, neurons that switched communities shifted their responses specifically towards their new community. Neuronal populations thus combine a stable core with a flexible periphery, which may let them stay organized while regrouping with behaviour.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Beyond firing rate: stable and flexible organization of neuronal communities across the mouse brain",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775879v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-transcriptomic-features-of-limbic-striatal-circuits-associat",
+      "date": "2026-12-27",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "Transcriptomic features of limbic/striatal circuits associate with learning in hyperactive Myt1l haploinsufficient mice",
+      "povzetek_sl": "MYT1L haploinsufficiency causes MYT1L Syndrome, characterized by broad neurodevelopmental delays and significant challenges for patients/families due to emotional dysregulation, inattention, hyperactivity, and impulsivity. Here, using a comprehensive activity and learning pipeline on MYT1L Syndrome model mice and littermate controls, we demonstrate that individual mice exhibit stable, trait-like behavioral patterns across multiple tasks, revealing an interconnected axis of activity, learning, and behavioral regulation. Further, Myt1l haploinsufficiency profoundly impacts this trait, driving substantial home-cage hyperactivity and deficits in accuracy on learning tasks - tasks thought to be associated with limbic function. To understand the links between behavior and brain development, we collected >2 million single-cell and spatial transcriptomic profiles across >30 mice comparing limbic and non-limbic regions, and related molecular features to individualistic behavior in a substantial subset of these mice. We found that the hippocampus, not cortex, carries the largest transcriptional burden in this model. Further, integrated analysis of transcriptomics and behavioral outcomes reve",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Transcriptomic features of limbic/striatal circuits associate with learning in hyperactive Myt1l haploinsufficient mice",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776228v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-the-glial-cation-chloride-cotransporter-ncc69-regulates-heat",
+      "date": "2026-12-27",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "The glial cation-chloride cotransporter Ncc69 regulates heat- and bang-induced seizure susceptibility across distinct life stages in Drosophila melanogaster",
+      "povzetek_sl": "The nervous system must employ homeostatic processes to effectively adapt to environmental challenges, such as fluctuations in temperature, allowing organisms to maintain critical behavioral and physiological stability. Here we demonstrate that in Drosophila melanogaster, the glial cation-chloride cotransporter Ncc69 impacts susceptibility to heat-induced and bang-induced seizures due to function in neuropil ensheathing glia (EGN). Studies utilizing a temperature-sensitive Gal80 reveal that the impact of Ncc69 on these two adult seizure susceptibility assays is due to its functions during distinct life stages, with a role in adulthood affecting bang-induced seizure susceptibility, and a developmental role, specifically during pupation, affecting heat-induced seizure susceptibility. While EGN have previously been shown to have phagocytic functions, our results indicate that manipulation of EGN Ncc69 has no impact on axonal clearance following adult nerve injury. Rather, we find that EGN knockdown of Ncc69 increases adult brain volume, a mechanism that may contribute to the impact of Ncc69 on seizure susceptibility. Our findings highlight crucial developmental and adult functions of",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "The glial cation-chloride cotransporter Ncc69 regulates heat- and bang-induced seizure susceptibility across distinct li",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776101v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-multiresolution-spatial-transcriptomics-reveals-niche-specif",
+      "date": "2026-12-27",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "Multiresolution spatial transcriptomics reveals niche-specific interferon responses to plaque-directed TREM2 modulation",
+      "povzetek_sl": "Clinical trials of TREM2-targeting antibodies in Alzheimer's disease have faced setbacks due to lack of efficacy or safety concerns. Here, we investigate an Fc-silenced TREM2/A{beta} bispecific antibody designed to preferentially engage plaque-associated microglia. It enabled A{beta}-coated beads uptake and activated the TREM2 signaling pathway in cell culture. While acute in vivo dosing enhanced amyloid uptake, chronic administration yielded a region-specific reduction in thalamic plaque burden without altering cortical or hippocampal load. Combining multiresolution spatial transcriptomics with immunostaining for amyloid plaques, we uncover that TREM2/A{beta} antibody-mediated modulation triggers an acute, spatially restricted interferon-stimulated program within microglia-enriched plaque niches. This localized neuroimmune response features interacting interferon-responsive microglia, astrocytes, and oligodendrocytes within focal microenvironments containing sparse T cells. These findings reveal a spatially concentrated immune axis driven by TREM2 modulation on plaque-associated microglia, emphasizing the necessity of resolving local cellular states when evaluating microglia-targe",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Multiresolution spatial transcriptomics reveals niche-specific interferon responses to plaque-directed TREM2 modulation",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776424v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-what-do-neuronal-engulfment-sites-reveal-about-individual-mi",
+      "date": "2026-12-27",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "What do neuronal engulfment sites reveal about individual microglia in the developing brain?",
+      "povzetek_sl": "During brain development, microglia engulf dying neurons at their branches or cell body (soma). When branch engulfments decrease and soma engulfments increase, how many individual cells must show both changes? In this exploratory reanalysis, we compared six cell records per hour in each of three developing zebrafish before and during photoactivation of PST-1, a microtubule destabilizer. Across fish, branch engulfments fell from 42 to 15 and soma engulfments rose from 15 to 38. Both changes occurred in each fish. We enumerated possible matches across hours within each fish. If the same 18 cells were recorded twice, five to 14 had to show both changes. If 13 appeared twice and only 11 engulfed neurons in both hours, it was possible for none to show both changes. If all 13 engulfed neurons in both hours, at least two had to show both changes. We identified six records whose continuity, still unverified, would guarantee at least five cells with both changes. Counts can guide which cells to track. Assessing tissue clearance also requires measuring how long dying neurons await removal.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "What do neuronal engulfment sites reveal about individual microglia in the developing brain?",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.26.776855v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-slit1-promotes-dendritic-branching-and-increases-the-density",
+      "date": "2026-12-27",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "SLIT1 promotes dendritic branching and increases the density of overlapping HOMER1 and VGLUT1 puncta in cultured mouse hippocampal neurons",
+      "povzetek_sl": "Axon guidance cues have long been known to regulate axonal growth and pathfinding. Less is known about how they shape dendritic arbors or influence transitions between immature and mature spine morphologies. This study examined how SLIT1 affects dendritic growth in developing mouse hippocampal neurons and the density of overlapping excitatory synaptic markers along mature dendrites in culture. In the mouse primary somatosensory cortex, the Slit receptor Roundabout 1 (ROBO1) localized to apical dendrites at all five ages examined between postnatal days 8 and 36. In cultured mouse hippocampal neurons, ROBO1 was enriched at the tips of multiple neurites at 2 days in vitro (DIV2). Across two independent cultures, SLIT1 treatment from DIV2 to DIV8 increased mean total dendritic length by 143 m and mean branch number by 3.19 per neuron relative to controls. Sholl analysis showed the greatest increases in complexity at proximal and intermediate distances from the soma. At DIV17, the mean spine-to-shaft fluorescence ratio was higher for ROBO1 than for green fluorescent protein in each of the five neurons examined (overall means, 1.77 vs. 0.70). The ROBO1 ratio was higher in 29 of the 30 in",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "SLIT1 promotes dendritic branching and increases the density of overlapping HOMER1 and VGLUT1 puncta in cultured mouse h",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776051v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-apod-2026-december-27-geminid-meteors-over-the-mangyu-waterf",
+      "date": "2026-12-27",
+      "teme": [
+        "spacex"
+      ],
+      "naslov": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+      "povzetek_sl": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Geminid Meteors over [&#8230;]",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-27-spacexs-falcon-9-rocket-launches-27-starlink-satellites-from",
+      "date": "2026-12-27",
+      "teme": [
+        "spacex"
+      ],
+      "naslov": "SpaceX’s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays",
+      "povzetek_sl": "After an abort caused by an errant aircraft and a pause for the holidays, SpaceX launched a Falcon 9 rocket from Vandenberg Space Force Base Saturday to add another 27 satellites to the company’s Starlink constellation. Liftoff occurred at 2:28 p.m. PST (5:28 p.m. EST / 2228 UTC).",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "SpaceX’s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays",
+          "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/"
+        }
+      ]
+    }
+  ]
+}
