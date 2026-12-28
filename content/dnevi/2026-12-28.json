@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-28",
+  "naslov_dneva": "Surovi zadetki (brez sintaze)",
+  "recap": null,
+  "kartice": [
+    {
+      "id": "2026-12-28-how-graph-cycles-shape-ecosystem-stability",
+      "date": "2026-12-28",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "How graph cycles shape ecosystem stability",
+      "povzetek_sl": "Ever since the works of Robert May, it has been understood that ecosystem stability is linked to the notion of complexity in the species' interactions. However, it is still difficult to relate complexity to precise interaction structures. A possible advancement to characterizing the link between stability and interaction structure is in the feedback, which is known to play a major role in the behavior of dynamical systems. We propose a theoretical reinterpretation of stability through feedback, with a particular focus on how it is shaped by graph cycles. We then show, using 117 empirical network datasets, that the cycle strengths of food webs are limited, which limits feedback and favors stability. Finally, we use the graph cycles framework to decouple the influence of specific cycles, allowing us to estimate the stability of the empirical datasets with only a subset of the structure. This provides a theoretical correction to known proxies for stability, shows the dominance of 2- and 3-cycles in determining stability, and also shows that weak cycles longer than 3 species play a major role in fine-tuning the stability of ecosystems.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "How graph cycles shape ecosystem stability",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.775339v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-intertrophic-and-intratrophic-timescales-of-community-variab",
+      "date": "2026-12-28",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "Intertrophic and intratrophic timescales of community variability",
+      "povzetek_sl": "Ecosystem dynamics are mediated by trophically structured ecological communities. Communities within trophic levels (intratrophic) interact and compete for resources whereas communities across trophic levels (intertrophic) exchange mass and cycle resources. However, many ecosystem models ignore intratrophic dynamics and focus on intertrophic processes described by aggregated bulk nutrient and biomass fluxes. Here we explicitly separate intratrophic and intertrophic timescales to study how intratrophic interactions impact emergent ecosystem dynamics. We leverage random community matrices and stochastic vector autoregressive models to study how trophically structured communities respond to stochastic perturbations. Using random matrix ensembles, we show how ecosystem dynamics depend on a balance of intratrophic and intertrophic timescales and how intratrophic timescales create non-Markovian ecosystem memory. We further show how food web structure, the number of trophic levels, and consumer generalism alter the balance of intratrophic and intertrophic timescales. These results have implications for modeling ecosystem dynamics, suggesting that intratrophic dynamics are critical for acc",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Intertrophic and intratrophic timescales of community variability",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776117v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-enveloped-delivery-vehicles-enable-efficient-genome-editing-",
+      "date": "2026-12-28",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "Enveloped delivery vehicles enable efficient genome editing of human pancreatic islets",
+      "povzetek_sl": "Genetic engineering of human stem cell-derived pancreatic islets (SC-islets) enables mechanistic studies of beta cell biology and disease, but conventional approaches require laborious modification of stem cells before differentiation. Here, we used Enveloped Delivery Vehicles (EDVs) to deliver CRISPR-Cas9 directly into terminally differentiated islet cells. This allowed multiple genes to be targeted in parallel from a single differentiation batch, with high editing efficiency and minimal toxicity. In SC-islets, we generated functional knockouts of INS, NKX6-1 and the beta cell disallowed gene SLC16A1 and used adenine base editing to introduce hyperinsulinism variants in ABCC8 and KCNJ11 and to correct a diabetes-causing KCNJ11 variant. The same approach achieved near-complete ABCC8 editing in a human beta cell line and primary human islets, enabling functional validation within one week. EDVs thus offer a rapid, efficient and scalable route to engineering human islets, accelerating disease modelling and the study of islet biology.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Enveloped delivery vehicles enable efficient genome editing of human pancreatic islets",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776146v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-fatal-toxoplasmosis-in-geographically-distinct-north-america",
+      "date": "2026-12-28",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "Fatal toxoplasmosis in geographically distinct North American porcupines (Erethizon dorsatum) mediated by avirulent Toxoplasma gondii strains",
+      "povzetek_sl": "Toxoplasma gondii is a widespread obligate intracellular parasite capable of infecting nearly all warm-blooded vertebrates; however, parasite virulence varies considerably by host species. Here we report fatal disseminated toxoplasmosis in two geographically distinct North American porcupines (Erethizon dorsatum), one a free-ranging animal found dead in New Hampshire, and the second a zoo-maintained animal that died following acute systemic illness at Amerika-Tierpark Limbach-Oberfrohna in Germany, both in 2021. Histopathology of liver, spleen, heart, and lung from both animals revealed extensive disseminated T. gondii infection, with intracytoplasmic tissue cysts identified across multiple organ systems. To characterize the T. gondii isolates implicated in these cases, genomic DNA from both animals was subjected to whole-genome sequencing and PCR targeting four virulence loci: SAG1, GRA7, ROP18, and ROP33. Phylogenetic analysis of genome-wide single nucleotide polymorphisms from 63 T. gondii isolates against ME49 placed both strains within ancestral Clade D. The NH strain clustered in haplogroup 12 alongside the dominant North American wildlife lineage, while the German strain clu",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Fatal toxoplasmosis in geographically distinct North American porcupines (Erethizon dorsatum) mediated by avirulent Toxo",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776433v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-neutrophil-platelet-clusters-in-endometriotic-lesions-and-in",
+      "date": "2026-12-28",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "Neutrophil-platelet clusters in endometriotic lesions and integrin-defined extracellular vesicle subpopulations in peritoneal fluid: a pilot study",
+      "povzetek_sl": "Extracellular vesicles (EVs) from peritoneal fluid and endometriotic lesions carry signatures of neutrophil and platelet activation, consistent with a role for neutrophil-platelet crosstalk in endometriosis-associated inflammation. Whether these cells engage through the MAC-1 integrin (CD11b/CD18) within lesions, and whether this interaction can be read out on single EVs, is unknown. We first analysed endometriotic biopsies by multiplex immunohistochemistry for CD11b, CD18 and the platelet marker CD61, and by immunofluorescence for PSGL-1 and P-selectin. CD11b+ and CD18+ neutrophils and CD61+ platelet elements clustered in the perivascular stroma, where PSGL-1+ leukocytes were apposed to P-selectin+ structures. We then profiled EVs from isolated and co-cultured neutrophils and platelets as a descriptive reference: CD41a capture preferentially retrieved platelet-derived EVs, and CD18+ particles on CD41a capture were scarce in platelet monocultures but increased with neutrophils. Finally, in an exploratory pilot (12 samples per group), we used Single-Particle Interferometric Reflectance Imaging Sensor (SP-IRIS) to profile CD11b, CD18 and CD41a co-expression on peritoneal fluid EVs fr",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Neutrophil-platelet clusters in endometriotic lesions and integrin-defined extracellular vesicle subpopulations in perit",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776339v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-reconstruction-of-innate-lymphoid-cell-development-informed-",
+      "date": "2026-12-28",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "Reconstruction of Innate Lymphoid cell development Informed by an In Vitro Diffeerentiation Model",
+      "povzetek_sl": "As innate lymphoid cells (ILCs) arise from rare ILC progenitors (ILCp) that develop asynchronously, the progenitor pool is, at any given time, a mixture of developmental stages that the surface markers identifying progenitors capture only as snapshots, and a continuous reference against which these snapshots could be staged has been lacking. Through overexpression of Id2 in immortalized bone-marrow-derived early progenitors and co-culture with Notch-ligand-expressing stromal cells, we establish an in vitro ILC differentiation system that reproduces ILC development with remarkable fidelity. Upon adoptive transfer into lymphopenic hosts, generated cells gave rise exclusively to ILCs, confirming their bona fide ILCp identity. Single-cell transcriptome analysis of regularly sampled cultures reconstructed the complete ILCp developmental branch, from undifferentiated progenitors at its root to mature ILCp. The trajectory revealed a common ILC/DC progenitor stage, whereas ex vivo all-lymphoid progenitors (ALPs) showed no substantial overlap with it, indicating that, within this system, ILCp specification proceeds largely independently of an ALP/CLP-like transcriptional state. The reconstr",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Reconstruction of Innate Lymphoid cell development Informed by an In Vitro Diffeerentiation Model",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776297v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-dedicated-cryptanalysis-safeguards-for-gemini",
+      "date": "2026-12-28",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Dedicated cryptanalysis safeguards for Gemini",
+      "povzetek_sl": "Dedicated cryptanalysis safeguards for Gemini. Vir je RSS/inbox brez modela — to ni poln slovenski opis, samo sled. Odpri povezavo.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Dedicated cryptanalysis safeguards for Gemini",
+          "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-apod-2026-december-28-moon-corona-halo-and-arcs-over-manitob",
+      "date": "2026-12-28",
+      "teme": [
+        "spacex"
+      ],
+      "naslov": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+      "povzetek_sl": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Moon Corona, Halo, [&#8230;]",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+          "url": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-counting-down-to-2027-four",
+      "date": "2026-12-28",
+      "teme": [
+        "spacex"
+      ],
+      "naslov": "Counting Down to 2027: Four",
+      "povzetek_sl": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Counting Down to 2027: Four",
+          "url": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday",
+      "date": "2026-12-28",
+      "teme": [
+        "spacex"
+      ],
+      "naslov": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
+      "povzetek_sl": "It took a jury-rigged MacGyver-like effort using vise grips and a small wrench in tight quarters to carry out the impromptu space station surgery, but it all worked as planned to resolve a potentially major problem.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Astronauts install spare pump; third spacewalk on tap Tuesday to wrap up repair",
+          "url": "https://spaceflightnow.com/2026/12/27/astronauts-install-spare-pump-third-spacewalk-on-tap-tuesday-to-wrap-up-repair/"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-28-as-it-happened-spacewalk-frees-stuck-clamp-that-slowed-criti",
+      "date": "2026-12-28",
+      "teme": [
+        "spacex"
+      ],
+      "naslov": "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair",
+      "povzetek_sl": "Live blog coverage as NASA astronaut Anil Menon and Canadian Space Agency astronaut Joshua Kutryk performed a spacewalk to free a stuck clamp that held up work to replace a failed coolant pump at the space station.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "As it happened: spacewalk frees stuck clamp that slowed critical coolant system repair",
+          "url": "https://spaceflightnow.com/2026/12/27/emergency-spacewalk-frees-stuck-clamp-that-slowed-critical-coolant-system-repair/"
+        }
+      ]
+    }
+  ]
+}
