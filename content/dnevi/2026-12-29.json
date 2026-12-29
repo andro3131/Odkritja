@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-29",
+  "naslov_dneva": "Surovi zadetki (brez sintaze)",
+  "recap": null,
+  "kartice": [
+    {
+      "id": "2026-12-29-rebound-readout-aware-boundary-pruning-for-efficient-mamba-p",
+      "date": "2026-12-29",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+      "povzetek_sl": "arXiv:2612.41482v1 Announce Type: new \nAbstract: Mamba language models make autoregressive decoding efficient, but prefill still processes every prompt token through every layer. We propose ReBound, a training-free readout-aware boundary pruning method that runs the selected Mamba layer at full length and then removes low-impact boundary representations before downstream layers. Its score combines channel-mean $\\Delta$, selective-update energy, and proximity to the final autoregressive readout, while a calibration-only KL sweep selects the earliest behaviorally safe pruning layer. At 10% FLOP reduction on Mamba-1 2.8B, ReBound reaches 68.0% average lm-evaluation-harness accuracy, only 0.62 points below baseline, and raises WikiText-103 continuation perplexity by only 0.61%. A complete seven-way score ablation shows that the full $\\Delta+E+P$ score is best, and calibration generalizes across architectures, with sharp safe-layer transitions at L44 for Mamba-1 2.8B and L52 for Mamba-2 2.7B. On five LongBench tasks, ReBound preserves long-context quality substantially better than $\\Delta$-only DTP on both architectures. Measured hardware performance at a separate, approximately 14.8% p",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "ReBound: Readout-Aware Boundary Pruning for Efficient Mamba Prefill",
+          "url": "https://arxiv.org/abs/2612.41482"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-penelope-chess-two-paths-to-victory",
+      "date": "2026-12-29",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Penelope Chess: Two Paths to Victory",
+      "povzetek_sl": "arXiv:2612.41516v1 Announce Type: new \nAbstract: Penelope Chess, originally introduced as Kiss Chess on 14 February 2013, is a chess variant in which the initial positions of the queens are exchanged, the queens are non-capturing and invulnerable, and a queen's mobility depends on its distance from the opposing king. In addition to ordinary checkmate, a player wins by legally reuniting their own king and queen on adjacent squares, an outcome called Kissmate. This paper specifies the original rules and a relaxed alternative for entry into captivity, and reports a preliminary computational study of 4,300 games (2,150 matched pairs) using a fixed-depth alpha-beta engine. Under the original rules, 80.33% of games ended in Kissmate, 6.47% in checkmate, and 13.21% in draws; White scored 48.93%, counting a draw as half a point. The relaxed rule produced 79.58% Kissmates, 6.05% checkmates, and 14.37% draws. We position the game relative to Chivalry, Kiss the Queen, and other related variants, and discuss its strategic mechanisms in light of published game-balance research. An additional 16-game higher-budget pilot confirms that reunion victories remain possible with deeper search. Exhausti",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Penelope Chess: Two Paths to Victory",
+          "url": "https://arxiv.org/abs/2612.41516"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-an-exact-positivstellensatz-certificate-equality-characteriz",
+      "date": "2026-12-29",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Case Study of Capability-Driven Upgrades to the DMVK Verificat",
+      "povzetek_sl": "arXiv:2612.41536v1 Announce Type: new \nAbstract: We present a rigorous proof of the cyclic inequality (x+y)/(4+yz) + (y+z)/(4+xz) + (x+z)/(4+xy) >= 3/2 for nonnegative reals x, y, z satisfying x^2+y^2+z^2=12. The proof uses a constrained Positivstellensatz certificate after normalizing to the first octant of the sphere. We obtain exact rational Gram matrices and multiplier polynomials whose denominators divide 20000, and prove that equality holds if and only if x=y=z=2 through the exact positive definiteness of the reduced quadratic form of the free SOS block. We also describe targeted upgrades to the DMVK verification kernel, including a multi-block exact rational Positivstellensatz verifier and a Lean 4 source exporter, and fix a Windows Mathlib import fallback issue. The same certificate is cross-checked by complementary exact checking paths: DMVK exact rational Schur-complement verification, Lean 4 kernel proofs of both the cleared polynomial form and the original fractional statement (using only propext, Classical.choice, and Quot.sound, with no sorryAx), and a standard-library Python verifier. All certificates, sources, supplementary material, and pinned links are provided, w",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "An Exact Positivstellensatz Certificate, Equality Characterization, and Lean 4 Formal Proof of a Cyclic Inequality: A Ca",
+          "url": "https://arxiv.org/abs/2612.41536"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-ai-assisted-personalized-yoga-challenges-and-opportunities-f",
+      "date": "2026-12-29",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health",
+      "povzetek_sl": "arXiv:2612.41541v1 Announce Type: new \nAbstract: In this blue sky paper, we identify challenges and opportunities for AI researchers to make a significant impact in healthcare with Yoga - a globally recognized practice that combines postures, breathing, and meditation for holistic well-being. However, discovering Yoga information and personalizing it to one's own needs remains challenging because practitioners must select, adapt, and substitute suitable items as their goals, abilities, and health conditions evolve. We frame personalized Yoga as an AI decision-support problem involving multimodal sensing, temporal activity modeling, safety-aware and privacy-preserving recommendation, and human-centered feedback. Using Surya Namaskar (SN) as a case study, we identify key challenges in knowledge representation, personalization and evaluation. We outline a multidisciplinary approach that integrates ontology, wearable and vision-based sensing, recommender systems, knowledge- and data- guided personalization, and HCI to support scalable individualized guidance, and provide resources (ontology, sensor data) that researchers can use and contribute to. By treating Yoga personalization as a",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "AI Assisted Personalized Yoga - Challenges and Opportunities for Improving Holistic Individual and Public Health",
+          "url": "https://arxiv.org/abs/2612.41541"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-multi-level-ensemble-learning-with-large-language-models-for",
+      "date": "2026-12-29",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Liver Disease: A Bagging and Meta-Learning Framework",
+      "povzetek_sl": "arXiv:2612.41563v1 Announce Type: new \nAbstract: Background: Systematic literature screening is labor-intensive. Although large language models (LLMs) show potential for automating screening, ensemble strategies across multiple prompts and LLMs remain underexplored.\n  Objective: To develop and evaluate a meta-learning- and bagging-enhanced LLM ensemble (MLBE-LLM) framework for literature screening using non-alcoholic fatty liver disease (NAFLD) as a case study.\n  Materials and Methods: A benchmark of 999 records was constructed from a systematic review of serum ferritin and NAFLD, with 20 few-shot examples and 979 evaluation records. Four local LLMs were evaluated using self-verification and multi-prompt bagging. The framework incorporated hierarchical multi-LLM aggregation and eight meta-learning classifiers trained on 32 bag-level predictions and evaluated using nested cross-validation.\n  Results: Multi-prompt bagging improved precision, specificity, F1-score, and F2-score across all LLMs, reducing workload by 68.9-77.5%. Multi-LLM aggregation achieved a recall of 0.950 versus 0.800-0.900 for single-LLM bagging, reducing workload by 58.6%. Meta-learning improved precision (0.129-",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Multi-Level Ensemble Learning with Large Language Models for Systematic Literature Screening in Non-Alcoholic Fatty Live",
+          "url": "https://arxiv.org/abs/2612.41563"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-a-tractable-circuit-zoo",
+      "date": "2026-12-29",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "A Tractable Circuit Zoo",
+      "povzetek_sl": "arXiv:2612.41599v1 Announce Type: new \nAbstract: Representations of Boolean functions are subject to a tradeoff between their succinctness and tractability for queries and transformations. There has been much progress in our understanding in recent years with the introduction of new representation languages and powerful techniques for their analysis, but results in the area remain scattered with no unified picture of the state of things. We present an online Tractable Circuit Zoo, a website cataloging known representations and giving a systematic view of their relations in terms of succinctness and tractability. The Zoo is complete with thorough references to the literature, performs simple automated reasoning (e.g., using the transitivity of succinctness), and has an interface for open-source contributions. While building the Zoo, we found that a number of open problems may be solved using known techniques. Specifically, we prove unconditionally that (i) numerous languages do not support polynomial-time bounded conjunction, bounded disjunction, or existential quantification, (ii) fixing a vtree can lead to an exponential increase in the size of structured decomposable circuits, (i",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "A Tractable Circuit Zoo",
+          "url": "https://arxiv.org/abs/2612.41599"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-cputalks-implementing-speech-and-language-pipelines-on-cpu-a",
+      "date": "2026-12-29",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a GPU",
+      "povzetek_sl": "arXiv:2612.41603v1 Announce Type: new \nAbstract: Mobile and embedded CPUs are now fast enough to run voice activity detection, speech recognition, speaker verification, and small language models in real time, without a GPU or NPU delegate. This guide collects the practical techniques that make CPU-only inference viable for an always-on, privacy-preserving speech pipeline: cascaded detection so expensive models only run on real speech; conditional, mixed-strength audio cleaning rather than full denoising; model selection scored on CPU real-time factor and RAM, not accuracy alone; quantization and thread-count tuning for the actual chip a pipeline will run on; and routing identity decisions to a cheap, purpose-built classifier instead of an LLM. Each technique is explained from first principles and supported by two kinds of evidence: published research on speech enhancement, quantization, and small-model behavior, and real measurements from an end-to-end CPU-only pipeline (CPUTalks, built for a personal memory-capture application, Hemory), most of them measured on a mid-range Android phone and one (speaker verification) on x86 server hardware pending an on-device timing pass. Where t",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "CPUTalks: Implementing Speech and Language Pipelines on CPU --- A Practitioner's Guide to On-Device Inference Without a ",
+          "url": "https://arxiv.org/abs/2612.41603"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-curriculum-learning-for-combinatorial-optimizations-over-gra",
+      "date": "2026-12-29",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Curriculum Learning for Combinatorial Optimizations over Graphs Using K-spin Ising Model",
+      "povzetek_sl": "arXiv:2612.41617v1 Announce Type: new \nAbstract: Combinatorial optimization problems on graphs are frequently NP-hard, with the prevalence of numerous local optima posing a significant challenge to identifying high-quality solutions. This paper introduces a curriculum learning approach that leverages the k-spin Ising model to decompose a single, complex optimization problem into a sequence of simpler sub-problems. First, we propose a generalized K-spin Ising model and a method to minimize its Hamiltonian, thereby searching for the system's ground state. This framework is well-suited for NP-complete problems and effectively guides a policy network to converge towards superior local optima. Second, we develop general k-spin Ising formulations for this class of problems and present detailed implementations for two canonical examples: graph maxcut and tensor network contraction ordering (TNCO). The performance is further enhanced by integrating techniques such as curriculum learning, coordinate-wise optimization, and massively parallel sampling.\n  We conducted extensive evaluations that demonstrate the efficacy and efficiency of our proposed method. For the graph max-cut problem on syn",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Curriculum Learning for Combinatorial Optimizations over Graphs Using K-spin Ising Model",
+          "url": "https://arxiv.org/abs/2612.41617"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-trust-rules-as-explicit-mpc-three-thresholds-match-receding-",
+      "date": "2026-12-29",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "Trust Rules as Explicit MPC: Three Thresholds Match Receding-Horizon Control of Drone Search Fleets",
+      "povzetek_sl": "arXiv:2612.41474v1 Announce Type: new \nAbstract: A drone fleet searching a forest for a lost person must keep deciding whom to trust. An alarm may be the person or a jacket-coloured rock, and a silent teammate may have crashed or only be out of radio range. The goal is the fastest find with no forest left unsearched when drones fail. We give each drone three trust rules it checks on its own: slow down for a few seconds over a weak alarm to re-check it before calling a ground team (the slowed burst); take over a silent teammate's unsearched area only when that beats its own route (the value gate); and let exactly one drone claim each such area (the registry). In a field-calibrated forest simulator, a fleet using the burst finds the person 16.4-17.0 min sooner than the field threshold L1, the detector setting used in practice, on held-out worlds at every tested fleet size; at 65 drones the mean time to find, capped at two hours, falls from 83.6 to 66.6 min. The rules were found post hoc on development worlds, and no myopic sequential test, learned residual policy or per-condition tuned rule improves on the burst. Read as control, the rules can do the work of an online receding-horizo",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Trust Rules as Explicit MPC: Three Thresholds Match Receding-Horizon Control of Drone Search Fleets",
+          "url": "https://arxiv.org/abs/2612.41474"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-lyapevolve-recursive-llm-self-improvement-via-feedback-promp",
+      "date": "2026-12-29",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "LyapEvolve: Recursive LLM Self-Improvement via Feedback Prompting for Lyapunov-Based Control Synthesis",
+      "povzetek_sl": "arXiv:2612.41600v1 Announce Type: new \nAbstract: Synthesizing Lyapunov functions and stabilizing controllers that maximize certified regions of attraction (ROAs) remains a fundamental challenge in nonlinear control. Existing methods often suffer from limited interpretability and high verification costs or struggle to generalize across nonlinear dynamics. We propose LyapEvolve, a verification-guided adaptive framework that leverages recursive self-improvement (RSI) with large language models (LLMs) to jointly synthesize analytical Lyapunov functions and stabilizing controllers for continuous-time, discrete-time, and hybrid systems. LyapEvolve iteratively generates certificate-controller pairs from an LLM proposer, employs a hierarchical evaluator to falsify, refine, and formally verify them, and uses feedback-based prompting with an adaptive archive to feed verification diagnostics back into subsequent prompts, progressively enlarging certified ROAs. Across 20 nonlinear systems, LyapEvolve improves the certified ROA region over representative baselines by 314%. 41%, and 200% on average for continuous-time, discrete-time, and hybrid systems, respectively. Notably, on an 8D LiDAR-base",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "LyapEvolve: Recursive LLM Self-Improvement via Feedback Prompting for Lyapunov-Based Control Synthesis",
+          "url": "https://arxiv.org/abs/2612.41600"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-nonlinear-periodic-dynamics-of-magnetic-soft-robotic-structu",
+      "date": "2026-12-29",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "Nonlinear Periodic Dynamics of Magnetic Soft Robotic Structures via Discrete Differential Geometry and Harmonic Balance Method",
+      "povzetek_sl": "arXiv:2612.41612v1 Announce Type: new \nAbstract: Magnetically actuated flexible structures and soft robots exhibit rich nonlinear dynamic behaviors arising from large deformations, geometric nonlinearities, and time-varying magnetic excitation. Accurately characterizing their periodic responses, bifurcations, and stability is essential for understanding their dynamic behavior and improving robotic performance. In this work, we develop a unified computational framework combining discrete differential geometry (DDG) and the harmonic balance method (HBM) for analyzing the nonlinear periodic dynamics of magnetically actuated flexible structures and soft robots. The framework incorporates geometrically nonlinear structural models and magneto-mechanical coupling into HBM through an alternating frequency--time procedure. Pseudo-arclength continuation and Floquet analysis are further employed to trace nonlinear frequency-response branches and evaluate their stability. The proposed framework is first demonstrated through four representative structural examples, including a planar magnetic rod, a spatial helical rod, a magnetic plate, and a two-dimensional continuum joint. The results reveal",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Nonlinear Periodic Dynamics of Magnetic Soft Robotic Structures via Discrete Differential Geometry and Harmonic Balance ",
+          "url": "https://arxiv.org/abs/2612.41612"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-29-3dprogramworld-learning-programmatic-world-models-for-dense-",
+      "date": "2026-12-29",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "3DProgramWorld: Learning Programmatic World Models for Dense 3D Dynamics",
+      "povzetek_sl": "arXiv:2612.41623v1 Announce Type: new \nAbstract: Predicting 3D point motion under robot actions is essential for anticipating and planning physical interactions. Neural world models learn these dynamics implicitly from large-scale interaction data, including physical and geometric relationships that are already known. We instead study programmatic world models: executable programs that map 3D observations and robot actions to future point positions. We propose 3DProgramWorld, to our knowledge, the first such framework for dense, action-conditioned 3D dynamics. A large language model (LLM) leverages its physical knowledge to write the program, including its own learning algorithm, which fits the program to thousands of recorded clips beyond the LLM's context. The program encodes physical and geometric rules and learns from data which objects move and how they move. The LLM refines the program by analyzing its errors and designing targeted physical experiments. On BEHAVIOR-1K, the program achieves a lower mean error than PointWorld, a neural world model trained on approximately two million trajectories, while learning from substantially less data and running on a CPU without an LLM o",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "3DProgramWorld: Learning Programmatic World Models for Dense 3D Dynamics",
+          "url": "https://arxiv.org/abs/2612.41623"
+        }
+      ]
+    }
+  ]
+}
