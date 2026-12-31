@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-31",
+  "naslov_dneva": "Surovi zadetki (brez sintaze)",
+  "recap": null,
+  "kartice": [
+    {
+      "id": "2026-12-31-benchmarks-skills-and-workflows-agentic-ai-for-materials-sim",
+      "date": "2026-12-31",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+      "povzetek_sl": "arXiv:2612.47202v1 Announce Type: new \nAbstract: Artificial intelligence (AI) agents can now autonomously perform tasks of varying complexity, from advanced software engineering tasks to frontier mathematical problems. We assess the capabilities needed in computational condensed-matter physics and materials science, with the goal of predicting material properties from first principles and ultimately launching autonomous materials discovery campaigns. We underscore the need for dedicated benchmarks that test agents' limits in both routine and advanced simulations and introduce one that measures how accurately and efficiently agents calculate electronic band structures and phonon frequencies. To help agents choose simulation parameters and coordinate multiple steps without additional reinforcement learning, we provide domain-specific skills and executable recipes from a conventional workflow engine. We find that agents can already estimate many properties with high accuracy, whereas the efficiency of these calculations still requires improvement for application in frontier materials simulations.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+          "url": "https://arxiv.org/abs/2612.47202"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-contextual-probability-from-semantic-minimality-exact-inform",
+      "date": "2026-12-31",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+      "povzetek_sl": "arXiv:2612.47203v1 Announce Type: new \nAbstract: How does the requirement of semantic minimality constrain the probabilistic representation of decision systems? We investigate this question using a shared-resource decision model in which different preparation procedures can have identical operational meaning. By combining the relative-score structure of the tug-of-war (TOW) principle for efficient decision-making with generalized noncontextuality and information theory, we derive two exact information-cost functions that quantify how much preparation information a classical representation must retain to reproduce the decision statistics. We show that preserving operational equivalences can force a classical representation to retain information about a preparation axis that is invisible to every permitted readout after sign randomization, and determine exactly how relaxing a measurement equivalence reduces that cost. A reward-driven learning protocol demonstrates how this representational obstruction emerges through adaptation, while a physical realization illustrates the removal of redundant distinctions without altering decision statistics. These findings establish semantic minima",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Contextual Probability from Semantic Minimality: Exact Information Costs in Decision Making",
+          "url": "https://arxiv.org/abs/2612.47203"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-executable-guideline-graphs-improve-large-language-model-dec",
+      "date": "2026-12-31",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+      "povzetek_sl": "arXiv:2612.47207v1 Announce Type: new \nAbstract: Objective: To evaluate how large language models translate clinical knowledge into case-specific assessments and management recommendations, and whether executable guideline support improves this knowledge-to-action fidelity. Methods: We developed AMLbench, a 165-question guideline-grounded benchmark, and Guideline2Action, an executable guideline tool separating clinical findings, decision rules and actions. Seven large language models were studied under five workflows, including retrieval-augmented generation (RAG) and two Guideline2Action-augmented conditions. Claim-level scoring separated knowledge, clinical assessment, management and safety; stage-wise analyses compared model-derived and expert-annotated inputs, graph outputs and final responses. Results: Across 106 reasoning cases, Guideline2Action-augmented generation achieved 70.6% claim coverage versus 50.2% for unaugmented generation and 60.6% for RAG. Guideline2Action-augmented verification reached 67.7% versus 50.5% with self-verification. Management claims had the lowest coverage (routine cases: 64.2%; complex cases: 38.9%). With expert-annotated inputs, 89.8% of referenc",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia",
+          "url": "https://arxiv.org/abs/2612.47207"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-machine-studying",
+      "date": "2026-12-31",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Machine Studying",
+      "povzetek_sl": "arXiv:2612.47254v1 Announce Type: new \nAbstract: We introduce Machine Studying, a problem in which an AI agent prepares to work in a novel domain using nothing but a raw corpus, and is then tested open-book. Agents can always use inference scaling to turn more compute into higher accuracy, so we define their expertise as how efficiently they convert such compute into accuracy. But how can we measure expertise in a new domain where human experts are not readily available? We leverage three sources of asymmetry (information, structure, and compute) to automatically build StudyBench, an open-book benchmark for measuring expertise across seven code repositories. We then compare simple approaches to studying (reading, memorization, practice, and scaffolding) and find that practice shows the clearest improvement in expertise. Despite that, most of its gains transfer across corpora, suggesting that the agent might largely be learning domain-agnostic open-book skills. Every tested method remains far below the ceiling of StudyBench, leaving Machine Studying an open problem.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Machine Studying",
+          "url": "https://arxiv.org/abs/2612.47254"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-looped-rsi-when-the-consolidated-whole-is-greater-than-the-s",
+      "date": "2026-12-31",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+      "povzetek_sl": "arXiv:2612.47265v1 Announce Type: new \nAbstract: Recursive self-improvement (RSI) increasingly relies on branching search over populations of self-modified agents. We identify two structural limitations of this paradigm. First, useful progress can become fragmented across lineages: a population may accumulate complementary discoveries that are not jointly realized by any individual agent. Second, task capability and self-improvement capability are inherited together even though they require different forms of feedback. We introduce \\textbf{Looped-RSI}, which augments branching self-improvement with periodic population-level consolidation. Rather than selecting only among existing agents, Looped-RSI reasons over the evidence accumulated across the population to construct a successor, while separately consolidating the improver according to the quality of the descendants it produces. Across several interactive environments, using both Qwen and Gemini models, Looped-RSI produces stronger self-improvement trajectories at comparable or lower total inference cost, reaching up to \\textbf{9.9$\\times$} higher best scores than HyperAgent. We further show that consolidation can recover substa",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Looped-RSI: When the Consolidated Whole is Greater Than The Sum of Its parts",
+          "url": "https://arxiv.org/abs/2612.47265"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-semantic-agent-a-framework-for-ontology-engineering-with-llm",
+      "date": "2026-12-31",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+      "povzetek_sl": "arXiv:2612.47277v1 Announce Type: new \nAbstract: Language Models have demonstrated capabilities in ontology engineering and related tasks, including ontology exploration, editing, and alignment. In this work, we present Semantic-Agent, an open-source framework that enables language model agents to work with ontologies within a shared persistent workspace across a range of ontology engineering tasks. Semantic Agents provides 64 tools, a command-line interface (CLI), predefined workflows, and six agents that leverage these capabilities. The framework also supports interactive use through a conversational interface or through a Model Context Protocol (MCP) server that integrates with external agentic tools such as Claude Code, enabling interactive, human-in-the-loop ontology engineering. It also supports a non-interactive mode, allowing external applications to invoke its capabilities programmatically and integrate ontology engineering tasks into automated workflows. To validate the framework, we developed an automated end-to-end functional test suite covering 28 ontology engineering tasks, ranging from ontology matching and concept placement to change review and question answering, u",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Semantic-Agent: A Framework for Ontology Engineering with LLM-based Agents",
+          "url": "https://arxiv.org/abs/2612.47277"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-causalmix-benchmarking-hybrid-causal-discovery-with-language",
+      "date": "2026-12-31",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+      "povzetek_sl": "arXiv:2612.47348v1 Announce Type: new \nAbstract: Classical causal discovery methods infer structure from numerical data. Large language models (LLMs) can also draw on prior knowledge about variables and causal mechanisms. Does combining these sources improve graph recovery? When variable names and samples suggest the same graph, a correct prediction alone cannot reveal which source the model used. We formalize hybrid causal discovery as graph recovery from semantic information, numerical evidence, or both. To measure the contribution of each source, we introduce CausalMix, a simulation and evaluation suite that lets us vary one source while holding the other fixed.\n  We benchmark seven LLMs on 31 causal graphs. Adding samples to metadata raises GPT-6-Astra's mean directed-edge $F_1$ from 53.32% to 62.63%, above the 59.48% achieved by GIES, the strongest data-only method evaluated on every graph. On the 21 graphs where both methods use the same full sample budget, GPT-6-Astra trails GIES with metadata alone (59.18% versus 69.61%) but outperforms it with samples (74.65%). GPT-6-Astra leads on small graphs and rivals classical methods on mid-sized graphs. Its accuracy drops sharply on",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+          "url": "https://arxiv.org/abs/2612.47348"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-qurepair-diagnosis-guided-llm-repair-for-multi-framework-qua",
+      "date": "2026-12-31",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software",
+      "povzetek_sl": "arXiv:2612.47351v1 Announce Type: new \nAbstract: Large language models (LLMs) have shown strong performance in classical program repair, but quantum programs introduce challenges arising from quantum-specific operations, semantics, and programming frameworks. We introduce QuRepair, a structured quantum-aware repair framework in which static linter diagnostics, API evidence, and quantum-semantic rules inform a structured typed diagnosis produced by a decision model (Jev). A separate repair LLM uses this diagnosis and a textual circuit rendering to iteratively repair the program. For controlled evaluation, we also introduce a multi-framework fault-injection methodology spanning Qiskit, Cirq, PennyLane, and OpenQASM. Faults are defined by their intended effect and aligned across frameworks through canonical-source mutation and validated translation, with API faults realized through framework-specific mutations. Real-world Bugs4Q-Robust faults provide an independent external evaluation. Evaluating five general-purpose and quantum-specific baselines, we find that existing methods vary substantially across frameworks and struggle on quantum-semantic faults, especially relative-phase and",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "QuRepair: Diagnosis-Guided LLM Repair for Multi-Framework Quantum Software",
+          "url": "https://arxiv.org/abs/2612.47351"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-what-clean-demonstrations-cannot-teach-identifiability-varia",
+      "date": "2026-12-31",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "What Clean Demonstrations Cannot Teach: Identifiability, Variance, and Contact Stability in Source-Only Bimanual Manipulation",
+      "povzetek_sl": "arXiv:2612.47340v1 Announce Type: new \nAbstract: Vision-language-action (VLA) flow policies trained solely on clean white-table demonstrations degrade sharply under unseen textures, coupled lighting, 3D clutter, and shifted support heights. Adapting a chunked flow policy from clean data alone leaves four failure modes unresolved: constant source height and white tabletops yield zero height-sensitivity gradient or local stereo disparity information; regressing altered views onto uncoupled action targets collapses conditional action variance; independent Gaussian draws across overlapping chunks create seam discrepancies while standardized 6D rotation coordinates penalize redundant Gram-Schmidt directions; and persistent tracking bias contributes quadratically to pre-contact error covariance. We present HY-VLA-Geo, a source-only bimanual flow and control framework that keeps the VLM architecture unchanged. HY-VLA-Geo combines training-only metric 3D losses with minimum-perturbation stereo support-height transport, 10-step Euler trajectory distillation across tabletop appearance and verified 3D clutter, shared-noise cross-chunk alignment, and event-triggered pre-contact horizon switchi",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "What Clean Demonstrations Cannot Teach: Identifiability, Variance, and Contact Stability in Source-Only Bimanual Manipul",
+          "url": "https://arxiv.org/abs/2612.47340"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-topological-root-isolation-on-spherical-polygons-for-exact-c",
+      "date": "2026-12-31",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "Topological Root Isolation on Spherical Polygons for Exact Circular, Elliptical, and Oblique Cylinder Reconstruction",
+      "povzetek_sl": "arXiv:2612.47388v1 Announce Type: new \nAbstract: Fitting cylindrical surfaces to three-dimensional point sets is a fundamental problem in computational geometry, computer-aided reverse engineering, and solid modeling. Because the unknown axis orientation introduces non-linearity into the surface constraints, existing approaches rely on iterative nonlinear optimization, high-degree polynomial solvers that obscure the underlying geometric structure and incur high computational cost, or geometric heuristics that are valid only in special cases. In this study, we formulate a unified, solely geometric and topological framework for exact minimal and multi-point reconstruction of circular, elliptical, and oblique cylinders. For a minimal five-point set, we first establish a necessary and sufficient convex hull test for silhouette admissibility, which confines all candidate cylinder axes to six interior-disjoint antipodal pairs of convex spherical polygons covering part of the unit sphere. For right circular cylinders, we further show that each feasible spherical region may contain zero, one, or multiple real cylinder solutions, which are detected and isolated through boundary contour inte",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Topological Root Isolation on Spherical Polygons for Exact Circular, Elliptical, and Oblique Cylinder Reconstruction",
+          "url": "https://arxiv.org/abs/2612.47388"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-pain-as-a-common-interface-between-failure-models-and-robot-",
+      "date": "2026-12-31",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "Pain as a Common Interface Between Failure Models and Robot Policies",
+      "povzetek_sl": "arXiv:2612.47391v1 Announce Type: new \nAbstract: The joints of robots fail in many ways: motors overheat, gears wear, cracks grow. Today a robot is prepared for each of these failures separately. For example, a thermal model predicts how hot a motor gets, and a walking controller is trained to keep this motor cool. The same controller cannot help when a gear is worn. Nature has one signal for all such problems. Pain tells a human or an animal that a part of the body is in trouble, and helps to protect this part. Inspired by this, we propose pain as a common interface between failure models and robot policies. Every failure model is translated into the same two signals for each joint: (i) dull pain says that the joint is weak and has to be protected, and (ii) sharp pain says that the present movement harms the joint and has to be stopped. In this paper we use the concept of a pain policy: any controller that gets these two signals and changes how it moves to protect the joint that hurts, while it goes on with its task. How much pain the robot accepts is a parameter, the pain tolerance. A high-level controller can change it during the mission, for example raise it in an emergency. We",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Pain as a Common Interface Between Failure Models and Robot Policies",
+          "url": "https://arxiv.org/abs/2612.47391"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-31-one-trajectory-whole-body-control",
+      "date": "2026-12-31",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "One Trajectory, Whole-Body Control",
+      "povzetek_sl": "arXiv:2612.47406v1 Announce Type: new \nAbstract: AI agents increasingly invoke manipulation skills by specifying end-effector trajectories. How much information must an agent provide to control a humanoid? For the motions studied, one timed XYZ path for a wrist or ankle suffices. The agent gives the path in the initial upright frame. The policy tracks the selected endpoint in space and uses the other three as body-relative posture cues. In simulations with ideal proprioception, the robot estimates base displacement from joint and inertial signals without external motion capture. The agent prescribes no gait, base motion, joint trajectories or end-effector orientation. At matched lengths, hand paths sampled before inverse kinematics cover 83.4% and 82.4% of the 5 cm grid cells for the left and right hands, respectively. The simulated G1 writes inscriptions up to 4.45m wide. Of 880,873 frames with targets beyond initial reach, 60.6% pass a fixed-shoulder test for reach extension, but only 16.7% have a wrist error of at most 10 cm. In a diagnostic replay, using simulator base displacement reduces mean error on these frames from 38.95 to 15.50 cm. Tracking accuracy on hardware remains",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "One Trajectory, Whole-Body Control",
+          "url": "https://arxiv.org/abs/2612.47406"
+        }
+      ]
+    }
+  ]
+}
