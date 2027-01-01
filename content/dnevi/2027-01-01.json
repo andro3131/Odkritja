@@ -1,0 +1,263 @@
+{
+  "date": "2027-01-01",
+  "naslov_dneva": "Surovi zadetki (brez sintaze)",
+  "recap": null,
+  "kartice": [
+    {
+      "id": "2027-01-01-slmcoach-context-adaptive-lm-head-caching-with-cross-turn-re",
+      "date": "2027-01-01",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "povzetek_sl": "arXiv:2612.49216v1 Announce Type: new \nAbstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabulary-dependent language modeling head (LM-head) constituting a substantial bottleneck. Existing vocabulary-reduction methods reduce these costs but typically treat queries independently, overlooking the temporal locality inherent in multi-turn interactions and missing opportunities to reuse LM-head rows across turns. To address this limitation, we formulate the cross-turn LM-head caching problem and introduce SLMCoach, a context-adaptive framework for efficient multi-turn SLM inference. By exploiting contextual continuity across dialogue turns, SLMCoach selectively retains LM-head rows with high reuse potential and incrementally updates a budget-constrained cache, reducing redundant parameter movement across consecutive queries. Empirical evaluations on a multi-turn dialogue benchmark demonstrate that SLMCoach reduces the LM-head footprint by 99.2% and peak GPU memory by 51.5% while mainta",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+          "url": "https://arxiv.org/abs/2612.49216"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-an-agent-native-compliance-database-verifiable-records-erasu",
+      "date": "2027-01-01",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "povzetek_sl": "arXiv:2612.49247v1 Announce Type: new \nAbstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the agents (AI Act Art. 14), and report incidents on fixed clocks. This paper evaluates every core feature of ZizkaDB, an agent-native compliance database, against those obligations, with eleven experiments on the released software. Of 17 classes of change by a database writer, the server's own check caught 7, the offline verifier 9, and the offline verifier given an export the auditor kept 15; we state the two attacks no check can catch and why. An erasure removed a person from rows, indexes, vectors, caches, logs and later exports, while their bytes stayed in the database files until VACUUM FULL, in the write-ahead log and in earlier backups; we quantify each. Causal chains and past states were rebuilt exactly in all sampled cases. A suspended agent started no further action in 50 trials and stopped within 5 ms at the median; access ended within 8 ms of an identity provider's deprovisioni",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA a",
+          "url": "https://arxiv.org/abs/2612.49247"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-akili-recognition-of-prior-exposure-under-bounded-language-m",
+      "date": "2027-01-01",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "povzetek_sl": "arXiv:2612.49257v1 Announce Type: new \nAbstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associated value. We derive a storage comparison for idealized addresses and a break-even condition for retrieval under false denials. In preliminary experiments on synthetic English facts, linear probes distinguished supplied from absent facts after exact recall failed. With attention restricted in Qwen3.5-0.8B-Base, probe $\\mathrm{AUROC}$ fell from $0.944$ at $500$ filler tokens to $0.802$ at $2{,}000$. In Mamba-370M, it reached $0.956$ at $8{,}000$ tokens, where the true answer's likelihood alone scored $0.952$. These results support a behavioral distinction between exposure and exact recall. They leave open whether a probe can recognize the association independently of residual information about its value.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+          "url": "https://arxiv.org/abs/2612.49257"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-model-dependent-effects-of-scientific-investigation-protocol",
+      "date": "2027-01-01",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+      "povzetek_sl": "arXiv:2612.49295v1 Announce Type: new \nAbstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across four recordings and compared each pattern with the other three recordings, yielding 207 cases. For each case, agents could request the results of six precomputed tests. We evaluated ten open-weight language models under two protocols (4,140 runs). The Ordinary protocol allowed agents to select tests and decide when to stop. The Scientific protocol also required explicit hypotheses, predictions, and updates. We measured both agreement with a predefined evidence rubric and whether the evidence acquired by the agent uniquely determined the reference level. Under the Scientific protocol, agreement rose by 14.0 percentage points for Qwen3.5-9B and 16.9 points for Qwen3.5-27B. Both models stopped prematurely less often and acquired sufficient evidence more often. For Qwen3.5-2B, observed agreement rose by 6.8 points (95% bootstrap interval, -1.0 to +14.5), while evidence sufficiency fell by 29.5 poi",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrica",
+          "url": "https://arxiv.org/abs/2612.49295"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-on-the-reliability-of-introspective-self-reports-in-language",
+      "date": "2027-01-01",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "On the reliability of introspective self-reports in language models",
+      "povzetek_sl": "arXiv:2612.49305v1 Announce Type: new \nAbstract: Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt. This study evaluates the validity of these reports by comparing contrastive activation addition with norm-matched orthogonal sham interventions, and by independently manipulating textual expectations. The experiments are 4,232 evaluation trials and 24 replay trials, in six factorial blocks and a longer comparison of three model checkpoints over 50 additional topics. For the original Qwen engagement experiment, the expectation cue resulted in a probability contrast of 0.620 in the absence of an activation intervention, compared to a neutral target-minus-sham contrast of 0.0067 (95% confidence interval, -0.00002 to 0.0126). For the 50 additional topics, Qwen 0.5B produced steering and ordinal expectation contrasts of 0.0028 and 0.0137 respectively. This latter contrast was boosted to 0.173 by replacing the ordinal cue with a direct statement of expectation, without changing the tasks or reporting questions. The differences of the quantised Qwen 3B checkpoint in steer",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "On the reliability of introspective self-reports in language models",
+          "url": "https://arxiv.org/abs/2612.49305"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-artifact-driven-metadata-schema-development-a-human-in-the-l",
+      "date": "2027-01-01",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "povzetek_sl": "arXiv:2612.49306v1 Announce Type: new \nAbstract: Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fields must first be established by discovering and reconciling concepts across heterogeneous artifacts without a predefined structure to guide the process. We present an artifact-driven, human-in-the-loop methodology that develops an operational schema through explicit, evidence-preserving semantic transformations connected by intermediate knowledge artifacts. Within this workflow, multimodal large language models (LLMs) support artifact interpretation, semantic synthesis, comparison, and standards research, while human experts retain responsibility for conceptual boundaries, operational design, validation, and final refinement decisions. As a case study, we applied the methodology to 210 data snapshots---individual data artifacts extracted from document pages---and evaluated the initial schema on a separate held-out collection. The validation results provided evidence that the initial field inventory was adeq",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+          "url": "https://arxiv.org/abs/2612.49306"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-rigorous-knowledge-and-efficient-queries-for-trustworthy-ai-",
+      "date": "2027-01-01",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+      "povzetek_sl": "arXiv:2612.49312v1 Announce Type: new \nAbstract: This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (LPOP) Workshop. The workshop was held in Lisbon, Portugal, on July 25, 2026, in conjunction with the Federated Logic Conference (FLOC). The focus of this workshop is Rigorous Knowledge and Efficient Queries for Trustworthy AI, with invited talks by Carla Gomes, Fritz Henglein, Anil Nerode, and Moshe Vardi.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Pr",
+          "url": "https://arxiv.org/abs/2612.49312"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-assayer-aggressive-compilation-conservative-release-for-tool",
+      "date": "2027-01-01",
+      "teme": [
+        "ai"
+      ],
+      "naslov": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "povzetek_sl": "arXiv:2612.49335v1 Announce Type: new \nAbstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to perplexity, throughput and often aggregate accuracy. We present Assayer, an agent compiler whose passes span six layers and whose builds ship only after a statistical release gate on fresh held-out scenarios: a non-inferiority test on task success, a zero-tolerance guardrail on prohibited writes, device budgets and a provenance audit. Across ten preregistered held-out gate runs (8,980 episodes) on an Apple M4 Pro laptop, configuration passes alone trade quality for speed, while passes that change what is computed do not: against the strongest uncompiled baseline, the same 4B model with full reasoning (81.0%), a plan-workflow build of a mixture-of-experts model with 3B active parameters scores 99.7% at 0.21x its median latency, and a distilled 0.8B student 100% at 0.10x. The gate rejected three runs that won on speed and accuracy, and we show that the per-example negative-flip criterion used fo",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+          "url": "https://arxiv.org/abs/2612.49335"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-neso-flash-decoupling-thinking-and-acting-for-fast-robot-use",
+      "date": "2027-01-01",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "Neso-Flash: Decoupling Thinking and Acting for Fast Robot-Use Agent",
+      "povzetek_sl": "arXiv:2612.49170v1 Announce Type: new \nAbstract: Robot-Use Agents (RUAs) extend the agentic capabilities of large language models (LLMs) to robot manipulation, demonstrating promising generalization across objects, scenes, and robot embodiments. Existing RUAs generally follow an observe--think--act loop in which they perform detailed reasoning about visual feedback at the cost of substantial inference latency. To achieve fast action execution while preserving deliberate planning, we introduce Neso-Flash, a unified robot-use agent that integrates a Thinker-Actor paradigm into a single multimodal policy. Neso-Flash plans the task as a main Thinker agent that spawns an Actor subagent for one subtask at a time. Inheriting the Thinker's multimodal context and reasoning trace, the Actor executes closed-loop actions in non-thinking mode using fresh visual feedback and reports back with the latest observation for further planning. We train Neso-Flash from Neso-27B via end-to-end hierarchical reinforcement learning, which combines hierarchical progress-based credit assignment with shared-prefix tree training across forked trajectories. On LIBERO, Neso-Flash achieves $4.17\\times$ higher acti",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Neso-Flash: Decoupling Thinking and Acting for Fast Robot-Use Agent",
+          "url": "https://arxiv.org/abs/2612.49170"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-pivla-physical-interaction-aware-vision-language-action-poli",
+      "date": "2027-01-01",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "PiVLA: Physical-Interaction-aware Vision-Language-Action Policy for Force-Sensitive Manipulation",
+      "povzetek_sl": "arXiv:2612.49205v1 Announce Type: new \nAbstract: Vision-Language-Action (VLA) models produce semantically and geometrically correct motions, yet the same motion can crush or drop an object depending on grasp force. Recent force-aware VLAs treat force as an input or control target but do not represent what interaction a given context calls for. We present PiVLA, a VLA that learns an intermediate physical interaction representation: a dedicated token fusing vision, language, and contact, supervised by per-group distributions of safe demonstrated interaction and recurring interaction prototypes, and used to directly guide a flow-matching action expert. We validate on two real-robot tasks: i) six damage-prone produce categories, each with its own grasp, and ii) appearance-identical cartons with disjoint safe grasp intervals, where the grasp can only be resolved through contact. PiVLA reaches the highest safe success on both tasks against force-agnostic and equal-input force-aware baselines, delivers more cartons of unseen intermediate loads than every baseline, and its readout separates the hidden loads once the object is lifted. Ablations support the combined contribution of physical",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "PiVLA: Physical-Interaction-aware Vision-Language-Action Policy for Force-Sensitive Manipulation",
+          "url": "https://arxiv.org/abs/2612.49205"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-ora-real-time-long-context-robot-intelligence",
+      "date": "2027-01-01",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "Ora: Real-Time, Long-Context Robot Intelligence",
+      "povzetek_sl": "arXiv:2612.49210v1 Announce Type: new \nAbstract: We introduce Ora, a 9B-parameter Realtime Omni Action Model (ROMA), a new paradigm of multimodal, long-context robot foundation models that take text, images, and video as input and autoregressively generate natural-language reasoning and discrete robot actions in a single, interleaved token stream. Rather than bolting a separate action expert, diffusion head, or tool-calling harness onto a vision-language model, Ora absorbs robot demonstrations directly inside Qwen3.5-9B using five fixed discrete FSQ tokens per five-step 30 Hz bimanual chunk, deciding with its first output token at every 6 Hz step whether to reason in camera-grounded text or act within a 166.7 ms budget. Because reasoning and actions share one vocabulary and exact token likelihoods, mid-training on 13.5k hours of grounded embodied reasoning and vision-language data, VLM-supervised Agentic DAgger, and end-to-end on-policy reinforcement learning (Dr. GRPO) run directly on standard LLM infrastructure (Megatron, Miles, and SGLang). From a single generalist checkpoint with no task-specific fine-tuning, Ora follows unseen human video demonstrations in context, recalls obj",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Ora: Real-Time, Long-Context Robot Intelligence",
+          "url": "https://arxiv.org/abs/2612.49210"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-01-self-stiffening-continuum-robots-through-environmental-conta",
+      "date": "2027-01-01",
+      "teme": [
+        "robotika",
+        "ai"
+      ],
+      "naslov": "Self-Stiffening Continuum Robots through Environmental Contact using Contact-Implicit Trajectory Optimization with Elastostatic Models",
+      "povzetek_sl": "arXiv:2612.49235v1 Announce Type: new \nAbstract: Continuum robots must be compliant enough not to damage their environment, yet stiff enough to apply process forces and to operate without excessive oscillation or deflection. This conflict is usually resolved in hardware through additional stiffening mechanisms or larger cross-sections, which is not an option whenever the accessible workspace dictates a slender design. This paper shows that the same robot can stiffen itself without any hardware modification, by actively exploiting contact with its environment. A contact-implicit trajectory optimization problem is formulated to determine, over an entire motion, at which time steps the robot establishes which contacts and how strongly it loads them. Neither the number nor the locations of the contacts are prescribed. Both follow from the solution of the optimization problem. The robot is described by a first-order dynamics model with tendon forces as inputs and contact by complementarity conditions and regularized Coulomb friction. The resulting problem is solved with a staged Gauss-Newton scheme, and the stiffness of the resulting poses is evaluated with strictly enforced contact con",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Self-Stiffening Continuum Robots through Environmental Contact using Contact-Implicit Trajectory Optimization with Elast",
+          "url": "https://arxiv.org/abs/2612.49235"
+        }
+      ]
+    }
+  ]
+}
