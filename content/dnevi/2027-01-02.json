@@ -1,0 +1,133 @@
+{
+  "date": "2027-01-02",
+  "naslov_dneva": "Surovi zadetki (brez sintaze)",
+  "recap": null,
+  "kartice": [
+    {
+      "id": "2027-01-02-data-driven-model-demonstrates-that-the-background-firing-ra",
+      "date": "2027-01-02",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "Data-driven model demonstrates that the background firing rate of dopaminergic neurons shapes stimulation-induced dopamine release",
+      "povzetek_sl": "The dopamine system plays key roles in regulating arousal, movement, memory, and reward-driven behaviors. Electrical brain stimulation (EBS) is an important tool for investigating dopamine circuits and developing treatments for conditions linked to reward pathways, such as addiction, depression, and schizophrenia. However, little is known how the background firing activity and D2 autoreceptor activation shape stimulus-evoked dopamine dynamics. Using fast-scan cyclic voltammetry (FSCV), we measured dopamine responses in the nucleus accumbens evoked by medial forebrain bundle stimulation in anesthetized rats. The magnitude of the dopamine responses to the identical stimulation pattern differed by up to 50%, indicating that latent baseline dynamics strongly influence evoked release. To investigate the source of this variability, we developed a model that captures the observed fluctuations in dopamine response by incorporating background firing rate (BFR) and presynaptic D2 autoreceptor (D2AR) inhibition to the model of Montague et al. (2004). Our model reveals that modest increases in BFR can produce only small increases in baseline dopamine concentration while substantially altering",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Data-driven model demonstrates that the background firing rate of dopaminergic neurons shapes stimulation-induced dopami",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.22.776145v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-learning-curves-for-phage-infection-prediction-on-fixed-bact",
+      "date": "2027-01-02",
+      "teme": [
+        "medicina"
+      ],
+      "naslov": "Learning curves for phage infection prediction on fixed bacterial strain panels",
+      "povzetek_sl": "How much does infection prediction improve as more phages are assayed against a fixed panel of bacterial strains? We compared 6-mer composition with frozen Nucleotide Transformer 50M, Evo 1 and Evo 2 embeddings across four public panels comprising 447 phage records, 433 distinct genome sequences and 115,576 binary labels derived from source assays. We held out groups of related phages and compared all four representations using the same predictor. From the smallest to the largest training size, pooled ROC-AUC rose for all four representations on three panels. On the Escherichia panel at the largest training size, 6-mers had a higher observed pooled ROC-AUC than the strain-susceptibility baseline (0.779 versus 0.691). When strains were ranked separately for each held-out phage, the baseline had the higher observed mean ROC-AUC (0.775 versus 0.754). When phages were ranked for a fixed strain within a fold, all four representations had mean ROC-AUC above 0.5 on three panels. Only folds with both outcomes for that strain contributed. Frozen Evo 2 showed no consistent advantage over 6-mers. On Escherichia at the largest training size, the pooled ROC-AUC difference (Evo 2 minus 6-mers) w",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "Learning curves for phage infection prediction on fixed bacterial strain panels",
+          "url": "https://www.biorxiv.org/content/10.64898/2026.12.23.776328v1?rss=1"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-apod-2027-january-2-galaxies-in-space",
+      "date": "2027-01-02",
+      "teme": [
+        "spacex"
+      ],
+      "naslov": "APOD: 2027 January 2 – Galaxies in Space",
+      "povzetek_sl": "APOD Science APOD APOD: 2027 January 2 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Galaxies in [&#8230;]",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "APOD: 2027 January 2 – Galaxies in Space",
+          "url": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-apod-2027-january-1-an-atlas-of-the-southern-summer-sky",
+      "date": "2027-01-02",
+      "teme": [
+        "spacex"
+      ],
+      "naslov": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+      "povzetek_sl": "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated An [&#8230;]",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+          "url": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-2027-and-still-counting",
+      "date": "2027-01-02",
+      "teme": [
+        "spacex"
+      ],
+      "naslov": "2027 and Still Counting",
+      "povzetek_sl": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "2027 and Still Counting",
+          "url": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/"
+        }
+      ]
+    },
+    {
+      "id": "2027-01-02-nasa-applauds-president-trump-signing-bipartisan-2026-author",
+      "date": "2027-01-02",
+      "teme": [
+        "spacex"
+      ],
+      "naslov": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "povzetek_sl": "On Dec. 30 President Donald J. Trump signed the bipartisan NASA Authorization Act of 2026 into law, providing legislative direction and authorizing funding levels for the agency for fiscal year 2027. The legislation advances American leadership in space exploration, science, aeronautics, and space technology, and directly supports national space policy priorities, including returning American astronauts [&#8230;]",
+      "zakaj_je_vazno": "Brez LLM sintaze (ni API ključa).",
+      "status": "paper",
+      "zaupanje": 2,
+      "watch_id": null,
+      "viri": [
+        {
+          "tip": "rss",
+          "handle": null,
+          "naslov": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+          "url": "https://www.nasa.gov/news-release/nasa/"
+        }
+      ]
+    }
+  ]
+}
